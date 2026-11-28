@@ -6,7 +6,7 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4534-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-313-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-148-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--11--26-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4538-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-313-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-148-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--11--28-555?style=for-the-badge)
 
 </div>
 
@@ -29,7 +29,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🍄 Nintendo
 
-[NES / Famicom](#nes--famicom) <sub>112</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>378</sub> · [GameCube](#gamecube) <sub>188</sub> · [Wii](#wii) <sub>110</sub> · [Wii U](#wii-u) <sub>28</sub> · [Nintendo Switch](#nintendo-switch) <sub>156</sub> · [Game Boy](#game-boy) <sub>73</sub> · [Game Boy Color](#game-boy-color) <sub>52</sub> · [Game Boy Advance](#game-boy-advance) <sub>136</sub> · [Nintendo DS](#nintendo-ds) <sub>90</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>37</sub> · [Virtual Boy](#virtual-boy) <sub>4</sub>
+[NES / Famicom](#nes--famicom) <sub>112</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>378</sub> · [GameCube](#gamecube) <sub>189</sub> · [Wii](#wii) <sub>110</sub> · [Wii U](#wii-u) <sub>28</sub> · [Nintendo Switch](#nintendo-switch) <sub>156</sub> · [Game Boy](#game-boy) <sub>73</sub> · [Game Boy Color](#game-boy-color) <sub>52</sub> · [Game Boy Advance](#game-boy-advance) <sub>136</sub> · [Nintendo DS](#nintendo-ds) <sub>90</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>38</sub> · [Virtual Boy](#virtual-boy) <sub>4</sub>
 
 ### 🔵 Sega
 
@@ -37,7 +37,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🎮 Sony
 
-[PlayStation](#playstation) <sub>332</sub> · [PlayStation 2](#playstation-2) <sub>260</sub> · [PlayStation 3](#playstation-3) <sub>69</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>43</sub>
+[PlayStation](#playstation) <sub>332</sub> · [PlayStation 2](#playstation-2) <sub>261</sub> · [PlayStation 3](#playstation-3) <sub>69</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>43</sub>
 
 ### 🟢 Microsoft
 
@@ -45,7 +45,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 💻 Computer, mobile, and web
 
-[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>16</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>9</sub> · [PC / DOS](#pc--dos) <sub>541</sub> · [Mobile](#mobile) <sub>111</sub> · [Web / Flash](#web--flash) <sub>4</sub>
+[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>16</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>9</sub> · [PC / DOS](#pc--dos) <sub>541</sub> · [Mobile](#mobile) <sub>112</sub> · [Web / Flash](#web--flash) <sub>4</sub>
 
 ### 🕹️ Arcade, other hardware, and tools
 
@@ -723,7 +723,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## GameCube
 
-> 📦 **188 projects**
+> 📦 **189 projects**
 
 - **Aggressive Inline** — [Spaced1127/Aggressive-Inline-Static-Recomp](https://github.com/Spaced1127/Aggressive-Inline-Static-Recomp) — *Static recompilation.*
 - **Amazing Island** — [EltaleLibrarian/Amazing](https://github.com/EltaleLibrarian/Amazing)
@@ -868,6 +868,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Sonic Riders (Tournament Edition)** — [RidersBoulevard/sonicriderste](https://github.com/RidersBoulevard/sonicriderste)
 - **Sonic the Hedgehog CD (Sonic Gems Collection version)** — [~benoitren/soniccddecompilation](https://git.sr.ht/~benoitren/soniccddecompilation)
 - **Soulcalibur II** — [jackpoison-prog/RingOut](https://github.com/jackpoison-prog/RingOut)
+- **Spawn: Armageddon (Spawn-Armageddon-PC)** — [ErasedSin/Spawn-Armageddon-PC](https://github.com/ErasedSin/Spawn-Armageddon-PC) — *Static recompilation of the US GameCube release for Windows.*
 - **SpongeBob SquarePants (SpongeBobRecomp)** — [Spaced1127/SpongeBobRecomp](https://github.com/Spaced1127/SpongeBobRecomp) — *Static recompilation.*
 - **The Spongebob Squarepants Movie** — [decomp.dev](https://decomp.dev/bfbbdecomp/tssm)
 - **The SpongeBob SquarePants Movie** — [bfbbdecomp/tssm](https://github.com/bfbbdecomp/tssm)
@@ -1612,7 +1613,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Nintendo 3DS
 
-> 📦 **37 projects**
+> 📦 **38 projects**
 
 - **3DS games for Linux handhelds (pocket-native)** — [whovian64/pocket-native](https://github.com/whovian64/pocket-native) — *Static recompilation.*
 - **Animal Crossing: New Leaf** — [AlgebraManiacABC/acnlwa-decomp](https://github.com/AlgebraManiacABC/acnlwa-decomp)
@@ -1641,6 +1642,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **New Super Mario Bros. 2** — [T3CHNOLOG1C/BigRed](https://github.com/T3CHNOLOG1C/BigRed)
 - **Ocarina of Time 3D (TriAevum Recomp)** — [coccofresco/TriAevum](https://github.com/coccofresco/TriAevum)
 - **Paper Mario: Sticker Star** — [darxoon/leaflitter](https://github.com/darxoon/leaflitter)
+- **Paper Mario: Sticker Star (Project Glitterstar)** — [Kaito-Shirakumo/Project-Glitterstar-Recompiled](https://github.com/Kaito-Shirakumo/Project-Glitterstar-Recompiled) — *Experimental static recompilation for Windows.*
 - **Persona Q2 (Android)** — [Brandon04Gonzalez/pq2-android](https://github.com/Brandon04Gonzalez/pq2-android) — *Static recompilation.*
 - **Pilotwings Resort** — [thefixinhixon/woohoo-flight-school](https://github.com/thefixinhixon/woohoo-flight-school) — *Static recompilation.*
 - **Pokémon Moon** — [gradenGnostic/pokemoon](https://github.com/gradenGnostic/pokemoon)
@@ -2163,7 +2165,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 2
 
-> 📦 **260 projects**
+> 📦 **261 projects**
 
 - **.hack//IMOQ** ✦ — [dothacktranslate/dothack-decompilation](https://github.com/dothacktranslate/dothack-decompilation)
 - **.hack//Infection (Recompilation)** — [dothacktranslate/dothack-recompilation](https://github.com/dothacktranslate/dothack-recompilation) — *Static recompilation.*
@@ -2355,6 +2357,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Shadow of the Colossus (dylk-sotc-decomp)** — [dylking2381/dylk-sotc-decomp](https://github.com/dylking2381/dylk-sotc-decomp)
 - **Shadow of the Colossus (Recomp)** — [InconspicuousCactus/SotCStaticRecompilation](https://github.com/InconspicuousCactus/SotCStaticRecompilation)
 - **Shadow the Hedgehog** — [nicolasserpa/shadow-the-hedgehog-recomp](https://github.com/nicolasserpa/shadow-the-hedgehog-recomp) — *Static recompilation.*
+- **Shadow Tower Abyss (STAR)** — [crow15669/STAR-Shadow-Tower-Abyss-Recomp](https://github.com/crow15669/STAR-Shadow-Tower-Abyss-Recomp) — *Static recompilation for Windows. Tested with an English-patched Japanese disc.*
 - **Shaun Palmer's Pro Snowboarder** — [Daniel-McCarthy/SPPS](https://github.com/Daniel-McCarthy/SPPS)
 - **Shin Megami Tensei III: Nocturne** — [Megami-Decomps/smt3-decomp](https://github.com/Megami-Decomps/smt3-decomp)
 - **Shin Megami Tensei: Devil Summoner: Raidou Kuzunoha vs. the Soulless Army / King Abaddon** — [Megami-Decomps/raidou-decomp](https://github.com/Megami-Decomps/raidou-decomp)
@@ -4059,7 +4062,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Mobile
 
-> 📦 **111 projects**
+> 📦 **112 projects**
 
 - **After Burner Climax (PS Vita)** — [Rinnegatamante/afterburner-vita](https://github.com/Rinnegatamante/afterburner-vita) — *Port.*
 - **Age of Speed 2** — [Llamaware/age-of-speed2](https://github.com/Llamaware/age-of-speed2)
@@ -4068,6 +4071,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Angry Birds (Slingshot Animals Recomp)** — [Berny23/slingshot-animals-recomp](https://github.com/Berny23/slingshot-animals-recomp) — *Static recompilation of the original Android games.*
 - **Ashen (N-Gage)** — [nenikitov/ashen-decomp](https://github.com/nenikitov/ashen-decomp)
 - **Asphalt 5 HD (Asphalt5-Native)** — [mrbaazzman/Asphalt5-Native](https://github.com/mrbaazzman/Asphalt5-Native) — *Static recompilation.*
+- **Asphalt 6: Adrenaline HD (Asphalt6-Native)** — [mrbaazzman/Asphalt6-Native](https://github.com/mrbaazzman/Asphalt6-Native) — *Static recompilation of Android version 3.7.0 for Windows.*
 - **AstroSmash (J2ME)** — [EXL/AstroSmash](https://github.com/EXL/AstroSmash) — *Port. Inactive or archived.*
 - **Backstab HD (BackStabRecomp (AndroidRecomp))** — [jessicanataliagta/BackStabRecomp](https://github.com/jessicanataliagta/BackStabRecomp) — *Static recompilation.*
 - **Bejeweled Live+ (Windows Phone 7)** — [bognarit80/BejeweledLivePlusDecomp-MonoGame](https://github.com/bognarit80/BejeweledLivePlusDecomp-MonoGame) — *Port.*
