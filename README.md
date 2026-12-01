@@ -3432,6 +3432,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **James Pond 2: Codename RoboCod** — [griches/JamesPond2RobocodRecomp](https://github.com/griches/JamesPond2RobocodRecomp) — *Static recompilation.*
 - **K240** — [tetracorp/k240](https://github.com/tetracorp/k240) — *Disassembly.*
 - **Parasol Stars (parasol-stars-recomp)** — [marioslayer/parasol-stars-recomp](https://github.com/marioslayer/parasol-stars-recomp) — *Static recompilation.*
+- **Rodland** — [idleberg/rodland-port](https://github.com/idleberg/rodland-port) — *Port.*
 - **Sensible World of Soccer 96/97 (OpenSWOS)** — [benbaker76/OpenSWOS](https://github.com/benbaker76/OpenSWOS) — *Port.*
 - **Speedball 2: Brutal Deluxe (speedball2-re-amiga)** — [simon-frankau/speedball2-re-amiga](https://github.com/simon-frankau/speedball2-re-amiga) — *Inactive or archived.*
 - **Spy vs Spy II: The Island Caper** — [hitchhikr/spyvsspy2](https://github.com/hitchhikr/spyvsspy2) — *Disassembly.*
