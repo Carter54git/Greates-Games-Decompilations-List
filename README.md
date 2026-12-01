@@ -6,7 +6,7 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4561-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-316-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-148-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--11--30-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4569-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-316-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-148-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--01-555?style=for-the-badge)
 
 </div>
 
@@ -29,7 +29,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🍄 Nintendo
 
-[NES / Famicom](#nes--famicom) <sub>112</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>378</sub> · [GameCube](#gamecube) <sub>193</sub> · [Wii](#wii) <sub>110</sub> · [Wii U](#wii-u) <sub>28</sub> · [Nintendo Switch](#nintendo-switch) <sub>156</sub> · [Game Boy](#game-boy) <sub>73</sub> · [Game Boy Color](#game-boy-color) <sub>52</sub> · [Game Boy Advance](#game-boy-advance) <sub>136</sub> · [Nintendo DS](#nintendo-ds) <sub>91</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>38</sub> · [Virtual Boy](#virtual-boy) <sub>4</sub>
+[NES / Famicom](#nes--famicom) <sub>113</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>378</sub> · [GameCube](#gamecube) <sub>193</sub> · [Wii](#wii) <sub>111</sub> · [Wii U](#wii-u) <sub>28</sub> · [Nintendo Switch](#nintendo-switch) <sub>157</sub> · [Game Boy](#game-boy) <sub>73</sub> · [Game Boy Color](#game-boy-color) <sub>52</sub> · [Game Boy Advance](#game-boy-advance) <sub>136</sub> · [Nintendo DS](#nintendo-ds) <sub>91</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>38</sub> · [Virtual Boy](#virtual-boy) <sub>4</sub>
 
 ### 🔵 Sega
 
@@ -37,7 +37,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🎮 Sony
 
-[PlayStation](#playstation) <sub>333</sub> · [PlayStation 2](#playstation-2) <sub>264</sub> · [PlayStation 3](#playstation-3) <sub>69</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>44</sub>
+[PlayStation](#playstation) <sub>334</sub> · [PlayStation 2](#playstation-2) <sub>265</sub> · [PlayStation 3](#playstation-3) <sub>69</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>44</sub>
 
 ### 🟢 Microsoft
 
@@ -45,7 +45,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 💻 Computer, mobile, and web
 
-[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>16</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>9</sub> · [PC / DOS](#pc--dos) <sub>546</sub> · [Mobile](#mobile) <sub>112</sub> · [Web / Flash](#web--flash) <sub>4</sub>
+[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>9</sub> · [PC / DOS](#pc--dos) <sub>548</sub> · [Mobile](#mobile) <sub>112</sub> · [Web / Flash](#web--flash) <sub>4</sub>
 
 ### 🕹️ Arcade, other hardware, and tools
 
@@ -59,7 +59,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## NES / Famicom
 
-> 📦 **112 projects**
+> 📦 **113 projects**
 
 - **Adventure Island II** — [Junior-Jones/Adventure-Island-II-NES-Static-Recomp](https://github.com/Junior-Jones/Adventure-Island-II-NES-Static-Recomp)
 - **Atlantis no Nazo** — [Xkeeper0/atlantis-no-nazo](https://github.com/Xkeeper0/atlantis-no-nazo) — *Disassembly.*
@@ -77,6 +77,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Castlevania II: Simon's Quest (SNES port)** — [rumbleminze/castlevania-ii-snes](https://github.com/rumbleminze/castlevania-ii-snes) — *Port.*
 - **Contra** — [vermiceli/nes-contra-us](https://github.com/vermiceli/nes-contra-us/)
 - **Contra (Japan)** — [ZReC/contraj-disasm](https://github.com/ZReC/contraj-disasm) — *Disassembly. Inactive or archived.*
+- **Contra Force (ContraForce-PC-recomp)** — [scandro1d/ContraForce-PC-recomp](https://github.com/scandro1d/ContraForce-PC-recomp) — *Static recompilation.*
 - **Crystalis** — [crystalisdisassembly/crystalisdisassembly](https://github.com/crystalisdisassembly/crystalisdisassembly)
 - **Danny Sullivan's Indy Heat** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Danny%20Sullivan's%20Indy%20Heat)
 - **Donald Land** — [brunovalads/donald-land](https://github.com/brunovalads/donald-land)
@@ -923,9 +924,10 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Wii
 
-> 📦 **110 projects**
+> 📦 **111 projects**
 
 - **Animal Crossing: City Folk** — [ACreTeam/cf-decomp](https://github.com/ACreTeam/cf-decomp)
+- **Animal Crossing: City Folk (CrossingWASM)** — [vmbrz/CrossingWASM](https://github.com/vmbrz/CrossingWASM) — *Recompilation to WebAssembly with a WebGPU renderer.*
 - **Animal Crossing: City Folk (Recomp)** — [rob646464/city-folk-recompiled](https://github.com/rob646464/city-folk-recompiled) — *Static recompilation.*
 - **Ben 10: Protector of Earth** — [pedrohenrique505/relogio-esquisito](https://github.com/pedrohenrique505/relogio-esquisito) — *Static recompilation.*
 - **Big Brain Academy: Wii Degree** — [vabold/bba-wd](https://github.com/vabold/bba-wd)
@@ -1075,7 +1077,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Nintendo Switch
 
-> 📦 **156 projects**
+> 📦 **157 projects**
 
 - **13 Sentinels: Aegis Rim (13SentinelsRecomp)** — [WenVil/13SentinelsRecomp](https://github.com/WenVil/13SentinelsRecomp) — *Static recompilation.*
 - **Animal Crossing: New Horizons (ACNHRecomp)** — [Nycolazs/ACNHRecomp](https://github.com/Nycolazs/ACNHRecomp) — *Static recompilation.*
@@ -1168,6 +1170,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Murder House (Android)** — [Guixs232/MurderHouse-Android-Port](https://github.com/Guixs232/MurderHouse-Android-Port) — *Port.*
 - **New Pokémon Snap** — [finalpantasy/new-pokemon-snap-recomp](https://github.com/finalpantasy/new-pokemon-snap-recomp) — *Static recompilation.*
 - **Orbitals (Switch 2, Liftoff)** — [Dimi-Sama/OrbitalsPCRecomp](https://github.com/Dimi-Sama/OrbitalsPCRecomp) — *Static recompilation for Windows and Linux.*
+- **Paper Mario: The Origami King (PMTOK Recomp)** — [ElKiro1311/pmtok-recompiled](https://github.com/ElKiro1311/pmtok-recompiled) — *Static recompilation.*
 - **Persona 5 Royal (Android)** — [Brandon04Gonzalez/p5r-android](https://github.com/Brandon04Gonzalez/p5r-android) — *Port.*
 - **Pokopia (Desktop Edition)** — [aleksandarsimjanoski/pokopia-desktop-edition](https://github.com/aleksandarsimjanoski/pokopia-desktop-edition) — *Port.*
 - **Pokopia (Pokopia-Recomp-Port)** — [ZuanCrisp/Pokopia-Recomp-Port](https://github.com/ZuanCrisp/Pokopia-Recomp-Port) — *Static recompilation.*
@@ -1832,7 +1835,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation
 
-> 📦 **333 projects**
+> 📦 **334 projects**
 
 - **Ace Combat 3** — [sal063/Ace-Combat-3-static-recompilation](https://github.com/sal063/Ace-Combat-3-static-recompilation)
 - **Ace Combat 3: Electrosphere** — [alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp](https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp)
@@ -2059,6 +2062,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Resident Evil 2 Dual Shock Ver. (bio2-ds)** — [MeganGrass/bio2-ds](https://github.com/MeganGrass/bio2-ds)
 - **Resident Evil 3: Nemesis** — [alexbeavs-ps1-ports/resident-evil-3-recomp](https://github.com/alexbeavs-ps1-ports/resident-evil-3-recomp)
 - **Resident Evil 3: Nemesis** — [BrazilianHobbyist/Project-RE-Visited-RE3](https://github.com/BrazilianHobbyist/Project-RE-Visited-RE3) — *Static recompilation.*
+- **Resident Evil: Director's Cut (the-recreationist)** — [the-recreationist/re1-decomp](https://github.com/the-recreationist/re1-decomp) — *Matching decompilation project for the US release.*
 - **Resident Evil: Director's Cut Dual Shock Ver.** — [ThePerfectVale/Resident-Evil-Directors-Cut-Dualshock-Decompilation](https://github.com/ThePerfectVale/Resident-Evil-Directors-Cut-Dualshock-Decompilation)
 - **Ridge Racer** — [kazuyette/rr-decomp](https://github.com/kazuyette/rr-decomp)
 - **Ridge Racer** — [kazuyette/rr-pc-port](https://github.com/kazuyette/rr-pc-port) — *Port.*
@@ -2172,7 +2176,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 2
 
-> 📦 **264 projects**
+> 📦 **265 projects**
 
 - **.hack//IMOQ** ✦ — [dothacktranslate/dothack-decompilation](https://github.com/dothacktranslate/dothack-decompilation)
 - **.hack//Infection (Recompilation)** — [dothacktranslate/dothack-recompilation](https://github.com/dothacktranslate/dothack-recompilation) — *Static recompilation.*
@@ -2180,6 +2184,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **AirBlade (decomp)** — [Xive080/project-blade-decomp](https://github.com/Xive080/project-blade-decomp)
 - **AirBlade (recomp)** — [Xive080/project-blade-recomp](https://github.com/Xive080/project-blade-recomp) — *Static recompilation.*
 - **Amplitude** — [ieee802dot11ac/amp](https://github.com/ieee802dot11ac/amp)
+- **Ape Escape 3 (Open-Ape)** — [Open-Ape/ae3-decomp](https://github.com/Open-Ape/ae3-decomp) — *Matching decompilation project for the US release.*
 - **Ar tonelico II: Melody of Metafalica** ✦ — [USED255/artonelico2-decomp](https://github.com/USED255/artonelico2-decomp)
 - **Baroque** — [Arch61s/Baroque-Decomp](https://github.com/Arch61s/Baroque-Decomp)
 - **Battle Stadium D.O.N** — [dvilelaf/battlestadium-don](https://github.com/dvilelaf/battlestadium-don) — *Static recompilation.*
@@ -2637,7 +2642,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Saru Get You: Saru Saru Daisakusen** — [jackgllghr/bigmission-recomp](https://github.com/jackgllghr/bigmission-recomp) — *Static recompilation.*
 - **Shin Megami Tensei: Persona 3 Portable (P3P3DS)** — [endercodezz/P3P3DS](https://github.com/endercodezz/P3P3DS) — *Port.*
 - **Star Wars Battlefront: Renegade Squadron** — [GTTeancum/StarWars-RenegadeSquadron-PC](https://github.com/GTTeancum/StarWars-RenegadeSquadron-PC) — *Static recompilation.*
-- **Street Fighter Alpha 3 MAX** — [theweathervane/sfa3max-decomp](https://github.com/theweathervane/sfa3max-decomp)
+- **Street Fighter Alpha 3 MAX** — [theweathervane/a3mx](https://github.com/theweathervane/a3mx)
 - **Tekken 6 (Azazel6, Android)** — [zxyandreay/azazel6](https://github.com/zxyandreay/azazel6) — *Static recompilation.*
 - **Tekken: Dark Resurrection** — [gasparegas/tkdr-recomp](https://github.com/gasparegas/tkdr-recomp) — *Static recompilation.*
 - **Wipeout Pure** — [erreib/pure-recomp](https://github.com/erreib/pure-recomp) — *Static recompilation.*
@@ -3420,7 +3425,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Amiga
 
-> 📦 **16 projects**
+> 📦 **17 projects**
 
 - **Alien Breed** — [hitchhikr/alienbreed](https://github.com/hitchhikr/alienbreed) — *Disassembly.*
 - **Batman: The Movie (MarkyTurtle Batman---Amiga)** — [MarkyTurtle/Batman---Amiga](https://github.com/MarkyTurtle/Batman---Amiga) — *Disassembly.*
@@ -3432,6 +3437,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **James Pond 2: Codename RoboCod** — [griches/JamesPond2RobocodRecomp](https://github.com/griches/JamesPond2RobocodRecomp) — *Static recompilation.*
 - **K240** — [tetracorp/k240](https://github.com/tetracorp/k240) — *Disassembly.*
 - **Parasol Stars (parasol-stars-recomp)** — [marioslayer/parasol-stars-recomp](https://github.com/marioslayer/parasol-stars-recomp) — *Static recompilation.*
+- **Rodland (rodland-port)** — [idleberg/rodland-port](https://github.com/idleberg/rodland-port) — *Native SDL3 port based on a C reconstruction of the Amiga version.*
 - **Sensible World of Soccer 96/97 (OpenSWOS)** — [benbaker76/OpenSWOS](https://github.com/benbaker76/OpenSWOS) — *Port.*
 - **Speedball 2: Brutal Deluxe (speedball2-re-amiga)** — [simon-frankau/speedball2-re-amiga](https://github.com/simon-frankau/speedball2-re-amiga) — *Inactive or archived.*
 - **Spy vs Spy II: The Island Caper** — [hitchhikr/spyvsspy2](https://github.com/hitchhikr/spyvsspy2) — *Disassembly.*
@@ -3527,7 +3533,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PC / DOS
 
-> 📦 **546 projects**
+> 📦 **548 projects**
 
 - **1NSANE (1NSANE Recompiled)** — [AntAir267/1nsane-recompiled](https://github.com/AntAir267/1nsane-recompiled) — *Static recompilation of the Windows game for Linux and Windows. Alpha; requires the GOG release.*
 - **3D Maze** — [x86matthew/Playable3DMaze](https://github.com/x86matthew/Playable3DMaze)
@@ -3552,6 +3558,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Baldur's Gate: Enhanced Edition (EEex)** — [Bubb13/EEex](https://github.com/Bubb13/EEex)
 - **Ballance** ✦ — [doyaGu/Ballanced](https://github.com/doyaGu/Ballanced)
 - **Batman: Arkham Asylum** — [soupskin-b2/asylumdecomp](https://github.com/soupskin-b2/asylumdecomp)
+- **Batman: Arkham Origins (Apple Silicon port)** — [L0nkC/arkham-origins-mac](https://github.com/L0nkC/arkham-origins-mac) — *Static recompilation of the Windows release for Apple Silicon.*
 - **Battlefield 2** — [kiwidoggie/breadflowerdos](https://github.com/kiwidoggie/breadflowerdos)
 - **BattleTech: The Crescent Hawk's Inception** — [Elthial/Reko-Btech](https://github.com/Elthial/Reko-Btech) — *Inactive or archived.*
 - **Beasts and Bumpkins** — [JonMagon/BBTools](https://github.com/JonMagon/BBTools)
@@ -3821,6 +3828,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Need for Speed: Most Wanted (nfsmw-ios)** — [bep1s69/nfsmw-ios](https://github.com/bep1s69/nfsmw-ios) — *Static recompilation.*
 - **Need for Speed: Most Wanted (Recomp)** — [veritr1x/nfsmw-recomp](https://github.com/veritr1x/nfsmw-recomp)
 - **Need for Speed: Most Wanted (vehicle physics)** — [Brawltendo/Most-Wanted-Vehicles-Decomp](https://github.com/Brawltendo/Most-Wanted-Vehicles-Decomp) — *Inactive or archived.*
+- **Need for Speed: Porsche Unleashed (NFS5 Reforged)** — [12dm1/nfs5-web](https://github.com/12dm1/nfs5-web) — *Static recompilation of the PC release to WebAssembly.*
 - **Need for Speed: Underground** — [dbalatoni13/nfsug](https://github.com/dbalatoni13/nfsug)
 - **Need for Speed: Underground** — [codepdbh/nfsu1-recompiled](https://github.com/codepdbh/nfsu1-recompiled) — *Static recompilation.*
 - **Need for Speed: Underground 2 (nfsu2-re)** — [yugecin/nfsu2-re](https://github.com/yugecin/nfsu2-re)
