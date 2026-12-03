@@ -3523,11 +3523,12 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Mac
 
-> 📦 **9 projects**
+> 📦 **10 projects**
 
 - **Beyond Dark Castle** — [r41n60w/bdc_disasm](https://github.com/r41n60w/bdc_disasm) — *Disassembly. Inactive or archived.*
 - **BioShock Infinite (Apple Silicon recomp)** — [bmbowdish/bioshock-infinite-recomp](https://github.com/bmbowdish/bioshock-infinite-recomp) — *Static recompilation of the 2013 Intel Mac release.*
 - **Cyberpunk 2077 (CyPort)** — [Thijs2004/CyPort](https://github.com/Thijs2004/CyPort) — *Port.*
+- **DiRT 3 Complete Edition (Apple Silicon launcher)** — [PipeKnight/dirt3-apple-silicon-launcher](https://github.com/PipeKnight/dirt3-apple-silicon-launcher) — *Compatibility layer using mac32 dynamic recompilation. Requires the original 32-bit Mac release.*
 - **Grand Prix Manager 2 (Mac)** — [brunocastello/GPM2-Mac](https://github.com/brunocastello/GPM2-Mac) — *Port.*
 - **Halo: Combat Evolved (Mac)** — [ChrisNonyminus/halo_mac_decomp](https://github.com/ChrisNonyminus/halo_mac_decomp) — *Inactive or archived.*
 - **Prince of Persia 2 (pop2-port)** — [dmucli/pop2-port](https://github.com/dmucli/pop2-port) — *Port.*
