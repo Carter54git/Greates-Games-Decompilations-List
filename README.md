@@ -6,7 +6,7 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4587-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-317-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-148-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--03-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4595-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-318-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-148-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--04-555?style=for-the-badge)
 
 </div>
 
@@ -37,15 +37,15 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🎮 Sony
 
-[PlayStation](#playstation) <sub>335</sub> · [PlayStation 2](#playstation-2) <sub>266</sub> · [PlayStation 3](#playstation-3) <sub>70</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>46</sub>
+[PlayStation](#playstation) <sub>336</sub> · [PlayStation 2](#playstation-2) <sub>267</sub> · [PlayStation 3](#playstation-3) <sub>70</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>46</sub>
 
 ### 🟢 Microsoft
 
-[Xbox](#xbox) <sub>191</sub> · [Xbox 360](#xbox-360) <sub>464</sub> · [Xbox One](#xbox-one) <sub>1</sub>
+[Xbox](#xbox) <sub>192</sub> · [Xbox 360](#xbox-360) <sub>465</sub> · [Xbox One](#xbox-one) <sub>1</sub>
 
 ### 💻 Computer, mobile, and web
 
-[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>552</sub> · [Mobile](#mobile) <sub>112</sub> · [Web / Flash](#web--flash) <sub>4</sub>
+[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>555</sub> · [Mobile](#mobile) <sub>112</sub> · [Web / Flash](#web--flash) <sub>4</sub>
 
 ### 🕹️ Arcade, other hardware, and tools
 
@@ -53,7 +53,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🧩 Open engines & source ports
 
-[Open-source reimplementations](#open-source-reimplementations) <sub>317</sub> · [Source ports](#source-ports) <sub>148</sub>
+[Open-source reimplementations](#open-source-reimplementations) <sub>318</sub> · [Source ports](#source-ports) <sub>148</sub>
 
 ---
 
@@ -1838,7 +1838,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation
 
-> 📦 **335 projects**
+> 📦 **336 projects**
 
 - **Ace Combat 3** — [sal063/Ace-Combat-3-static-recompilation](https://github.com/sal063/Ace-Combat-3-static-recompilation)
 - **Ace Combat 3: Electrosphere** — [alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp](https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp)
@@ -2086,6 +2086,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Silent Hill** — [Vatuu/silent-hill-decomp](https://github.com/Vatuu/silent-hill-decomp)
 - **Silent Hill** — [Sezzary/SilentEngine](https://github.com/Sezzary/SilentEngine) — *Port.*
 - **Silent Hill** — [nikita600/SHDecompilation](https://github.com/nikita600/SHDecompilation) — *Inactive or archived.*
+- **Silent Hill (Dreamcast port)** — [pedrobatistalopes/silent-hill-dreamcast](https://github.com/pedrobatistalopes/silent-hill-dreamcast) — *Dreamcast port based on the PlayStation decompilation.*
 - **Silent Hill (shdecompilations)** — [shdecompilations/silent-hill-decomp](https://github.com/shdecompilations/silent-hill-decomp)
 - **Silent Hill (silent-hill-decomp)** — [SlickAmogus/silent-hill-decomp](https://github.com/SlickAmogus/silent-hill-decomp)
 - **Silent Hill (silent-hill-pc-nightly)** — [SlickAmogus/silent-hill-pc-nightly](https://github.com/SlickAmogus/silent-hill-pc-nightly)
@@ -2180,7 +2181,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 2
 
-> 📦 **266 projects**
+> 📦 **267 projects**
 
 - **.hack//IMOQ** ✦ — [dothacktranslate/dothack-decompilation](https://github.com/dothacktranslate/dothack-decompilation)
 - **.hack//Infection (Recompilation)** — [dothacktranslate/dothack-recompilation](https://github.com/dothacktranslate/dothack-recompilation) — *Static recompilation.*
@@ -2365,6 +2366,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Road Trip** — [silentsudin/RoadTripAdventure-recomp](https://github.com/silentsudin/RoadTripAdventure-recomp) — *Static recompilation.*
 - **Rogue Galaxy** — [Dorgengoa/RGDecomp](https://github.com/Dorgengoa/RGDecomp)
 - **Rogue Galaxy** — [victor-takai/rogue-galaxy-recomp](https://github.com/victor-takai/rogue-galaxy-recomp) — *Static recompilation.*
+- **Rumble Racing (rumble-racing-ps2-decomp)** — [ChrisCoy/rumble-racing-ps2-decomp](https://github.com/ChrisCoy/rumble-racing-ps2-decomp) — *Decompilation project for the US release.*
 - **Saint Seiya: The Hades** — [matpdev/SaintSeiyaRecomp](https://github.com/matpdev/SaintSeiyaRecomp)
 - **Scooby-Doo! Mystery Mayhem** — [Campfirecrucifix/scooby-doo-mystery-mayhem-pc](https://github.com/Campfirecrucifix/scooby-doo-mystery-mayhem-pc) — *Port.*
 - **Shadow Hearts** — [~benoitren/shadowheartsdecompilation](https://git.sr.ht/~benoitren/shadowheartsdecompilation)
@@ -2663,7 +2665,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Xbox
 
-> 📦 **191 projects**
+> 📦 **192 projects**
 
 - **007: Agent Under Fire (XBE Recomp)** — [hk21x/007-agentunderfire-recomp](https://github.com/hk21x/007-agentunderfire-recomp) — *Static recompilation.*
 - **007: Everything or Nothing (XBE Recomp)** — [hk21x/007eon-recomp](https://github.com/hk21x/007eon-recomp) — *Static recompilation.*
@@ -2753,6 +2755,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Halo: Combat Evolved (warthog-xbox)** — [ChupathingyCE/warthog-xbox](https://github.com/ChupathingyCE/warthog-xbox) — *Port.*
 - **Harry Potter and the Chamber of Secrets** — [MiddleDucky/HP-COS-Xbox-Recomp](https://github.com/MiddleDucky/HP-COS-Xbox-Recomp) — *Static recompilation.*
 - **Harry Potter and the Philosopher's Stone** — [MiddleDucky/HP-PS-Xbox-Recomp](https://github.com/MiddleDucky/HP-PS-Xbox-Recomp) — *Static recompilation.*
+- **I-Ninja (I-Ninja Recompiled)** — [jeremybris/I-Ninja-Recompiled](https://github.com/jeremybris/I-Ninja-Recompiled) — *Static recompilation.*
 - **The Incredible Hulk: Ultimate Destruction** — [lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-](https://github.com/lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-) — *Static recompilation.*
 - **Iron Phoenix** — [godspirit00/IronPhoenix_port](https://github.com/godspirit00/IronPhoenix_port) — *Static recompilation.*
 - **Jade Empire (JadeEmpire-Recompiled)** — [jeremybris/JadeEmpire-Recompiled](https://github.com/jeremybris/JadeEmpire-Recompiled) — *Static recompilation.*
@@ -2861,7 +2864,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Xbox 360
 
-> 📦 **464 projects**
+> 📦 **465 projects**
 
 - **'Splosion Man** — [thefixinhixon/SplosionManRecomp](https://github.com/thefixinhixon/SplosionManRecomp) — *Static recompilation.*
 - **11eyes CrossOver** — [ThePlayer14/project-eleven-recomp](https://github.com/ThePlayer14/project-eleven-recomp) — *Static recompilation.*
@@ -2930,6 +2933,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Cars Race-O-Rama** — [m1ndcrap/Cars-Race-O-Rama-Recompiled](https://github.com/m1ndcrap/Cars-Race-O-Rama-Recompiled) — *Static recompilation.*
 - **Castlevania: Harmony of Despair** — [BLSNCVS/Castlevania-Harmony-of-Despair-Recomp](https://github.com/BLSNCVS/Castlevania-Harmony-of-Despair-Recomp) — *Static recompilation.*
 - **Castlevania: Harmony of Despair (HarmonyRecomp)** — [Wrexxial/HarmonyRecomp](https://github.com/Wrexxial/HarmonyRecomp) — *Static recompilation.*
+- **Child of Eden (child-of-eden-recomp)** — [psyrax/child-of-eden-recomp](https://github.com/psyrax/child-of-eden-recomp) — *Static recompilation for Linux. Work in progress.*
 - **Civilization Revolution** — [ReRevvedRecomp/rerevved](https://github.com/ReRevvedRecomp/rerevved) — *Static recompilation.*
 - **Comic Jumper** — [nathanialf/comic-jumper](https://github.com/nathanialf/comic-jumper)
 - **Comic Jumper: The Adventures of Captain Smiley** — [thefixinhixon/ComicJumperRecomp](https://github.com/thefixinhixon/ComicJumperRecomp) — *Static recompilation.*
@@ -3545,7 +3549,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PC / DOS
 
-> 📦 **552 projects**
+> 📦 **555 projects**
 
 - **1NSANE (1NSANE Recompiled)** — [AntAir267/1nsane-recompiled](https://github.com/AntAir267/1nsane-recompiled) — *Static recompilation of the Windows game for Linux and Windows. Alpha; requires the GOG release.*
 - **3D Maze** — [x86matthew/Playable3DMaze](https://github.com/x86matthew/Playable3DMaze)
@@ -3625,6 +3629,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Commander Keen (MegaRocket)** — [CrossplayGaming/megarocket](https://github.com/CrossplayGaming/megarocket) — *Port.*
 - **Commander Keen in Goodbye, Galaxy! (Keen 4-6 reconstructed source (mirror))** — [sparky4/keen4-6](https://github.com/sparky4/keen4-6) — *Inactive or archived.*
 - **Commander Keen in Goodbye, Galaxy! (keensource456tandy)** — [FrenkelS/keensource456tandy](https://github.com/FrenkelS/keensource456tandy) — *Port. Inactive or archived.*
+- **Cool Spot (Spot HD)** — [wildpacman/Spot-HD](https://github.com/wildpacman/Spot-HD) — *Static recompilation of the DOS release.*
 - **Cosmo's Cosmic Adventure** — [smitelli/cosmore](https://github.com/smitelli/cosmore)
 - **Cosmo's Cosmic Adventure** — [digows/cosmo](https://github.com/digows/cosmo) — *Port.*
 - **Counter-Strike** — [Velaron/cs16-client](https://github.com/Velaron/cs16-client)
@@ -3785,6 +3790,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Lego Racers** — [marijnvdwerf/lego-racers](https://github.com/marijnvdwerf/lego-racers)
 - **Lego Racers (racers)** — [isledecomp/racers](https://github.com/isledecomp/racers)
 - **LEGO Racers (racers-portable)** — [isledecomp/racers-portable](https://github.com/isledecomp/racers-portable)
+- **LEGO Racers 2 (racers2-pc-decomp)** — [Torisutan/racers2-pc-decomp](https://github.com/Torisutan/racers2-pc-decomp) — *Work-in-progress matching decompilation of the Windows release.*
 - **LEGO Rock Raiders** — [ProjectReversio/LegoRockRaiders](https://github.com/ProjectReversio/LegoRockRaiders)
 - **LEGO Rock Raiders (OpenLRR)** — [trigger-segfault/OpenLRR](https://github.com/trigger-segfault/OpenLRR) — *Inactive or archived.*
 - **LEGO Stunt Rally (OpenLSR)** — [OpenLSR/OpenLSR](https://github.com/OpenLSR/OpenLSR)
@@ -4009,6 +4015,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Survarium (Vostok engine)** — [srp-survarium/vostok](https://github.com/srp-survarium/vostok)
 - **Syndicate (SyndicatFX)** — [swfans/syndicatfx](https://github.com/swfans/syndicatfx) — *Disassembly.*
 - **Syndicate Plus** — [Buyukcaglar/synd](https://github.com/Buyukcaglar/synd) — *Static recompilation.*
+- **Taz: Wanted (taz-wanted-recomp)** — [antonio-padalino/taz-wanted-recomp](https://github.com/antonio-padalino/taz-wanted-recomp) — *Static recompilation.*
 - **Team Fortress Classic (tfc-decomp)** — [a-adz-1/tfc-decomp](https://github.com/a-adz-1/tfc-decomp)
 - **The Temple of Elemental Evil (TemplePlus)** — [GrognardsFromHell/TemplePlus](https://github.com/GrognardsFromHell/TemplePlus)
 - **The Terminator (1991, terminator-1991-decomp)** — [RangerXT/terminator-1991-decomp](https://github.com/RangerXT/terminator-1991-decomp) — *C decompilation project targeting the 1991 DOS release.*
@@ -4631,6 +4638,7 @@ These are not matching decompilations. They are open engines written by reading 
 - **RPG Maker 3 (pc-rpgmaker3-resp)** — [Ariasmaze29819/pc-rpgmaker3-resp](https://github.com/Ariasmaze29819/pc-rpgmaker3-resp) — *Engine reimplementation, PlayStation 2.*
 - **Screamer (openscreamer)** — [ItsDanik/openscreamer](https://github.com/ItsDanik/openscreamer) — *Engine reimplementation, PC / DOS.*
 - **Screen Antics: Johnny Castaway (open-scrantic)** — [glauberlima/open-scrantic](https://github.com/glauberlima/open-scrantic) — *Engine reimplementation, PC / DOS.*
+- **Shenmue I & II (New Yokosuka)** — [brynnb/new-yokosuka](https://github.com/brynnb/new-yokosuka) — *Browser multiplayer recreation of the Dreamcast games' worlds. Story progression is in development.*
 - **SimCity 4 (DeSCAi4)** — [CadenKalez/DeSCAi4](https://github.com/CadenKalez/DeSCAi4) — *Engine reimplementation, PC / DOS.*
 - **SkiFree (skifree-wasm)** — [Cbeck527/skifree-wasm](https://github.com/Cbeck527/skifree-wasm) — *Reverse-engineered C reimplementation of the Windows game with native and WebAssembly builds.*
 - **SSI Gold Box games (SilverMachine)** — [DrEvil-TitaniumHelix/silver-machine](https://github.com/DrEvil-TitaniumHelix/silver-machine) — *Engine reimplementation, PC / DOS.*
