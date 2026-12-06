@@ -6,23 +6,23 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4604-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-318-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-149-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--05-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4613-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-318-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-149-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--06-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 5, 2026** · **+9 projects**
+> **December 6, 2026** · **+9 projects**
 
-- [Fallout 3 (f3_decomp)](https://github.com/momusdigital/f3_decomp) · PC / DOS
-- [Conker's Bad Fur Day (sholdee)](https://github.com/sholdee/conker-decomp) · Nintendo 64
-- [Eye of the Beholder (eob-decomp)](https://github.com/episcopus/eob-decomp) · PC / DOS
-- [Legend of Mana (Legend of Mana Native)](https://github.com/celophi/lom-native) · Source ports
-- [Sonic the Hedgehog Pocket Adventure (spa-decomp)](https://github.com/cheviman/spa-decomp) · Other
-- [Fire Emblem: Radiant Dawn (radiant-dawn-decomp)](https://github.com/Cenzo239/radiant-dawn-decomp) · Wii
-- [Magical Starsign (magical-starsign-decomp)](https://github.com/Sunchock/magical-starsign-decomp) · Nintendo DS
-- [Kid Icarus: Uprising (UprisingRecompiled)](https://github.com/Angle-Brackets/UprisingRecompiled) · Nintendo 3DS
-- [Metroid: Other M (Other M Recompiled)](https://github.com/gminustwo/otherm-recomp) · Wii
+- [Sonic 3D Blast (OpenSpindrift)](https://themrmatt.net/projects/openspindrift) · Sega Saturn
+- [Command & Conquer: Red Alert 2 (Steam 1.006 reconstruction)](https://github.com/RobinDigitalPro/ra2-1006-decomp) · PC / DOS
+- [Teeny Titans (TheTeenyRecomp)](https://github.com/eliads144hz/TheTeenyRecomp) · Mobile
+- [DOOM Eternal (DOOM Eternal Recomp)](https://github.com/NightSightProductions/DOOM-Eternal-Recomp) · PC / DOS
+- [Batman: Arkham City GOTY (Android)](https://github.com/Plastiquewind/BatmanArkhamCityRecomp) · PC / DOS
+- [Sonic the Hedgehog 4: Episode I (Sonic 4 Recomp)](https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled) · PlayStation 3
+- [Prey (2017) (Android)](https://github.com/phys-winner/pc_decomp_pr_2k17) · PC / DOS
+- [Tom Clancy's Splinter Cell: Blacklist (Project Blacklist 360)](https://github.com/760hdz-creator/Project-Blacklist-360) · Xbox 360
+- [Max Payne 2 (Max Payne 2 Web)](https://github.com/tanmayhutt/max-payne-2-web) · PC / DOS
 
 ## How to read this list
 
@@ -47,19 +47,19 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🔵 Sega
 
-[Master System](#master-system) <sub>6</sub> · [Sega Genesis / Mega Drive](#sega-genesis--mega-drive) <sub>58</sub> · [Game Gear](#game-gear) <sub>3</sub> · [Sega 32X](#sega-32x) <sub>2</sub> · [Sega CD](#sega-cd) <sub>6</sub> · [Sega Saturn](#sega-saturn) <sub>8</sub> · [Dreamcast](#dreamcast) <sub>26</sub>
+[Master System](#master-system) <sub>6</sub> · [Sega Genesis / Mega Drive](#sega-genesis--mega-drive) <sub>58</sub> · [Game Gear](#game-gear) <sub>3</sub> · [Sega 32X](#sega-32x) <sub>2</sub> · [Sega CD](#sega-cd) <sub>6</sub> · [Sega Saturn](#sega-saturn) <sub>9</sub> · [Dreamcast](#dreamcast) <sub>26</sub>
 
 ### 🎮 Sony
 
-[PlayStation](#playstation) <sub>336</sub> · [PlayStation 2](#playstation-2) <sub>267</sub> · [PlayStation 3](#playstation-3) <sub>70</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>46</sub>
+[PlayStation](#playstation) <sub>336</sub> · [PlayStation 2](#playstation-2) <sub>267</sub> · [PlayStation 3](#playstation-3) <sub>71</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>46</sub>
 
 ### 🟢 Microsoft
 
-[Xbox](#xbox) <sub>192</sub> · [Xbox 360](#xbox-360) <sub>465</sub> · [Xbox One](#xbox-one) <sub>1</sub>
+[Xbox](#xbox) <sub>192</sub> · [Xbox 360](#xbox-360) <sub>466</sub> · [Xbox One](#xbox-one) <sub>1</sub>
 
 ### 💻 Computer, mobile, and web
 
-[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>557</sub> · [Mobile](#mobile) <sub>112</sub> · [Web / Flash](#web--flash) <sub>4</sub>
+[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>562</sub> · [Mobile](#mobile) <sub>113</sub> · [Web / Flash](#web--flash) <sub>4</sub>
 
 ### 🕹️ Arcade, other hardware, and tools
 
@@ -1809,7 +1809,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Sega Saturn
 
-> 📦 **8 projects**
+> 📦 **9 projects**
 
 - **Fighters Megamix** — [tmcleroy/fighters-megamix-recomp](https://github.com/tmcleroy/fighters-megamix-recomp) — *Static recompilation.*
 - **Guardian Heroes (GuardianRPG_Recomp)** — [ZakuroLovingDeath/GuardianRPG_Recomp](https://github.com/ZakuroLovingDeath/GuardianRPG_Recomp) — *Static recompilation.*
@@ -1818,6 +1818,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Panzer Dragoon Saga (Reverse-Engineer-Azel)** — [Aeonitis/Reverse-Engineer-Azel](https://github.com/Aeonitis/Reverse-Engineer-Azel) — *Inactive or archived.*
 - **Saturn Bomberman** — [MauricioSuporte/Saturn-Bomberman-Recomp](https://github.com/MauricioSuporte/Saturn-Bomberman-Recomp) — *Static recompilation.*
 - **Shining Force III Scenario 1** — [mattkuhnQAAI/sfiii-native](https://github.com/mattkuhnQAAI/sfiii-native) — *Static recompilation.*
+- **Sonic 3D Blast (OpenSpindrift)** — [themrmatt.net](https://themrmatt.net/projects/openspindrift) — *Native Windows, Linux and Android port based on a matching Saturn decompilation. Requires a Saturn disc image.*
 - **Virtual Hydlide** — [vs-sr-dev/pc-virtualhydlide](https://github.com/vs-sr-dev/pc-virtualhydlide) — *Static recompilation.*
 
 <p align="right"><a href="#contents">↑ back to top</a></p>
@@ -2474,7 +2475,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 3
 
-> 📦 **70 projects**
+> 📦 **71 projects**
 
 - **3D Dot Game Heroes (Cubic.Heroes)** — [irnutsmurt/Cubic.Heroes](https://github.com/irnutsmurt/Cubic.Heroes) — *Static recompilation for Windows and Linux. Beta.*
 - **Armored Core 4 (AC4-Port)** — [SulphurS16/AC4-Port](https://github.com/SulphurS16/AC4-Port) — *Port.*
@@ -2540,6 +2541,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Shadow of the Colossus** — [sp00nznet/shadowofthecolossus](https://github.com/sp00nznet/shadowofthecolossus) — *Static recompilation.*
 - **The Simpsons Arcade Game** — [sp00nznet/simpsonsarcade-ps3](https://github.com/sp00nznet/simpsonsarcade-ps3) — *Static recompilation.*
 - **Sonic the Hedgehog (2006, Soleanna)** — [DrummingBird1/sonic06-recomp](https://github.com/DrummingBird1/sonic06-recomp) — *Static recompilation.*
+- **Sonic the Hedgehog 4: Episode I (Sonic 4 Recomp)** — [GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled](https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled) — *Alpha static recompilation of the European PS3 release for Windows and Android.*
 - **Tokyo Jungle** — [sp00nznet/tokyojungle](https://github.com/sp00nznet/tokyojungle) — *Static recompilation.*
 - **Twisted Metal** — [franklincg/twisted-metal-2012-ps3-native-port](https://github.com/franklincg/twisted-metal-2012-ps3-native-port) — *Port.*
 - **Twisted Metal** — [sp00nznet/twistedmetal](https://github.com/sp00nznet/twistedmetal) — *Static recompilation.*
@@ -2883,7 +2885,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Xbox 360
 
-> 📦 **465 projects**
+> 📦 **466 projects**
 
 - **'Splosion Man** — [thefixinhixon/SplosionManRecomp](https://github.com/thefixinhixon/SplosionManRecomp) — *Static recompilation.*
 - **11eyes CrossOver** — [ThePlayer14/project-eleven-recomp](https://github.com/ThePlayer14/project-eleven-recomp) — *Static recompilation.*
@@ -3305,6 +3307,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **TMNT: Turtles in Time Re-Shelled** — [saulob/tmnt-turtles-in-time-reshelled-recompiled](https://github.com/saulob/tmnt-turtles-in-time-reshelled-recompiled) — *Static recompilation.*
 - **TNA iMPACT! (PS5)** — [kamb205/TNA-iMPACT-Reloaded-PS5](https://github.com/kamb205/TNA-iMPACT-Reloaded-PS5) — *Static recompilation.*
 - **Tom Clancy's Ghost Recon Advanced Warfighter** — [Juansolo457/graw360-recomp](https://github.com/Juansolo457/graw360-recomp) — *Static recompilation.*
+- **Tom Clancy's Splinter Cell: Blacklist (Project Blacklist 360)** — [760hdz-creator/Project-Blacklist-360](https://github.com/760hdz-creator/Project-Blacklist-360) — *Native Windows static recompilation of the Xbox 360 version.*
 - **Tony Hawk's Project 8** — [theokyr/Project8Recomp](https://github.com/theokyr/Project8Recomp)
 - **Tony Hawk's Project 8** — [SunJaycy/Tony-Hawks-Project-8-Recomp](https://github.com/SunJaycy/Tony-Hawks-Project-8-Recomp) — *Static recompilation.*
 - **Tony Hawk's Project 8 (Project 8 Plus)** — [MaxLeiter/project-8-plus](https://github.com/MaxLeiter/project-8-plus) — *Static recompilation.*
@@ -3568,7 +3571,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PC / DOS
 
-> 📦 **557 projects**
+> 📦 **562 projects**
 
 - **1NSANE (1NSANE Recompiled)** — [AntAir267/1nsane-recompiled](https://github.com/AntAir267/1nsane-recompiled) — *Static recompilation of the Windows game for Linux and Windows. Alpha; requires the GOG release.*
 - **3D Maze** — [x86matthew/Playable3DMaze](https://github.com/x86matthew/Playable3DMaze)
@@ -3593,6 +3596,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Baldur's Gate: Enhanced Edition (EEex)** — [Bubb13/EEex](https://github.com/Bubb13/EEex)
 - **Ballance** ✦ — [doyaGu/Ballanced](https://github.com/doyaGu/Ballanced)
 - **Batman: Arkham Asylum** — [soupskin-b2/asylumdecomp](https://github.com/soupskin-b2/asylumdecomp)
+- **Batman: Arkham City GOTY (Android)** — [Plastiquewind/BatmanArkhamCityRecomp](https://github.com/Plastiquewind/BatmanArkhamCityRecomp) — *Work-in-progress static recompilation of the Steam version for Android ARM64.*
 - **Batman: Arkham Origins (Apple Silicon port)** — [L0nkC/arkham-origins-mac](https://github.com/L0nkC/arkham-origins-mac) — *Static recompilation of the Windows release for Apple Silicon.*
 - **Battlefield 2** — [kiwidoggie/breadflowerdos](https://github.com/kiwidoggie/breadflowerdos)
 - **BattleTech: The Crescent Hawk's Inception** — [Elthial/Reko-Btech](https://github.com/Elthial/Reko-Btech) — *Inactive or archived.*
@@ -3639,6 +3643,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Command & Conquer: Red Alert 2 (Ares)** — [Ares-Developers/Ares](https://github.com/Ares-Developers/Ares) — *Inactive or archived.*
 - **Command & Conquer: Red Alert 2 (Phobos)** — [Phobos-developers/Phobos](https://github.com/Phobos-developers/Phobos)
 - **Command & Conquer: Red Alert 2 (redalert2-recomp)** — [sp00nznet/redalert2-recomp](https://github.com/sp00nznet/redalert2-recomp) — *Static recompilation.*
+- **Command & Conquer: Red Alert 2 (Steam 1.006 reconstruction)** — [RobinDigitalPro/ra2-1006-decomp](https://github.com/RobinDigitalPro/ra2-1006-decomp) — *C++ source reconstruction targeting the unsigned Steam 1.006 executable.*
 - **Command & Conquer: Red Alert 2 - Yuri's Revenge (gagarin)** — [r-melvin/gagarin](https://github.com/r-melvin/gagarin)
 - **Command & Conquer: Red Alert 2 - Yuri's Revenge (ra2-decomp)** — [gibbo101/ra2-decomp](https://github.com/gibbo101/ra2-decomp)
 - **Command & Conquer: Tiberian Sun (ts-patches)** — [CnCNet/ts-patches](https://github.com/CnCNet/ts-patches)
@@ -3683,6 +3688,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Digger (Digger Remastered (sobomax fork))** — [sobomax/digger](https://github.com/sobomax/digger)
 - **Dishonored** — [ectrc/dishonoredrecompiled](https://github.com/ectrc/dishonoredrecompiled)
 - **Doki Doki Literature Club (decompiled scripts)** — [judge2020/DokiDoki-Decompile](https://github.com/judge2020/DokiDoki-Decompile) — *Inactive or archived.*
+- **DOOM Eternal (DOOM Eternal Recomp)** — [NightSightProductions/DOOM-Eternal-Recomp](https://github.com/NightSightProductions/DOOM-Eternal-Recomp) — *Static recompilation of the Windows game for Apple Silicon, with a Metal renderer.*
 - **Doom95 (decomp)** — [anteroul/doom95-decomp](https://github.com/anteroul/doom95-decomp)
 - **DOS and Windows games (SR)** — [M-HT/SR](https://github.com/M-HT/SR) — *Static recompilation.*
 - **DOS demoscene productions (demoscene-recomp)** — [treylorswift/demoscene-recomp](https://github.com/treylorswift/demoscene-recomp) — *Static recompilation.*
@@ -3838,6 +3844,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Max Payne (macOS recomp)** — [aldotoa/max-payne-recomp](https://github.com/aldotoa/max-payne-recomp) — *Static recompilation.*
 - **Max Payne 2 (Android)** — [codepdbh/maxpayne2pc-androidevolved](https://github.com/codepdbh/maxpayne2pc-androidevolved) — *Static recompilation.*
 - **Max Payne 2 (macOS)** — [rv4102/max-payne-2-recomp](https://github.com/rv4102/max-payne-2-recomp) — *Static recompilation.*
+- **Max Payne 2 (Max Payne 2 Web)** — [tanmayhutt/max-payne-2-web](https://github.com/tanmayhutt/max-payne-2-web) — *Translates the Windows game to WebAssembly through C. Requires original game files and a local build.*
 - **MechWarrior 2: 31st Century Combat (demech2)** — [anpage/demech2](https://github.com/anpage/demech2)
 - **Medieval II: Total War (M2TWEOP)** — [EOP-Labs/M2TWEOP-library](https://github.com/EOP-Labs/M2TWEOP-library)
 - **Megami Ibunroku Persona: Digital Collection** — [ACR-GD/persona-digital-collection-recomp](https://github.com/ACR-GD/persona-digital-collection-recomp) — *Static recompilation.*
@@ -3906,6 +3913,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Populous: The Beginning (OpenPopTB-MacOS)** — [iagodemacedo/OpenPopTB-MacOS](https://github.com/iagodemacedo/OpenPopTB-MacOS) — *Static recompilation.*
 - **Portal 1 & 2 and Half-Life 2 (source-recomp)** — [kanapitsas/source-recomp](https://github.com/kanapitsas/source-recomp) — *Static recompilation of Linux x86 versions for Apple Silicon and iPhone.*
 - **Prehistorik 2** — [Buyukcaglar/PreH2](https://github.com/Buyukcaglar/PreH2) — *Static recompilation.*
+- **Prey (2017) (Android)** — [phys-winner/pc_decomp_pr_2k17](https://github.com/phys-winner/pc_decomp_pr_2k17) — *Experimental Android ARM64 static recompilation of the Steam base game.*
 - **Prince of Persia (SDLPoP Android)** — [mgrz18/sdlpop-android](https://github.com/mgrz18/sdlpop-android) — *Port.*
 - **Prince of Persia 2** — [Supermedo/prince-of-persia-2-windows](https://github.com/Supermedo/prince-of-persia-2-windows)
 - **Prince of Persia 2: The Shadow and the Flame (SDLPoP2)** — [ToolAssisted-run/SDLPoP2](https://github.com/ToolAssisted-run/SDLPoP2) — *Port.*
@@ -4132,7 +4140,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Mobile
 
-> 📦 **112 projects**
+> 📦 **113 projects**
 
 - **After Burner Climax (PS Vita)** — [Rinnegatamante/afterburner-vita](https://github.com/Rinnegatamante/afterburner-vita) — *Port.*
 - **Age of Speed 2** — [Llamaware/age-of-speed2](https://github.com/Llamaware/age-of-speed2)
@@ -4235,6 +4243,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Super Cat Tales: PAWS** — [heathercat123/PAWS-Decomp](https://codeberg.org/heathercat123/PAWS-Decomp)
 - **Super Monkey Ball 2: Sakura Edition (PS Vita)** — [Rinnegatamante/smb2se-vita](https://github.com/Rinnegatamante/smb2se-vita) — *Port.*
 - **Swordigo (PS Vita)** — [Rinnegatamante/swordigo-vita](https://github.com/Rinnegatamante/swordigo-vita) — *Port.*
+- **Teeny Titans (TheTeenyRecomp)** — [eliads144hz/TheTeenyRecomp](https://github.com/eliads144hz/TheTeenyRecomp) — *Fan project to build a PC version from the original mobile game files.*
 - **Teeter (HTC)** — [honoz/Teeter](https://github.com/honoz/Teeter)
 - **Temple Run** — [SnesFX/Temple-De-Run](https://github.com/SnesFX/Temple-De-Run)
 - **Thimbleweed Park (PS Vita)** — [Rinnegatamante/thimbleweed-vita](https://github.com/Rinnegatamante/thimbleweed-vita) — *Port.*
