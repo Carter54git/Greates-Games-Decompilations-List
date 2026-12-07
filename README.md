@@ -36,7 +36,7 @@ A game that shipped on several machines is listed under the version the reposito
 > **Work in progress:** many projects are unfinished. Read the repository before treating it as a complete source tree. Bring your own legally obtained game data; this list does not host assets.
 
 <p align="center">
-<a href="https://github.com/SamidyFR/Game-Decompilations/blob/main/CREDITS.md">Credits</a> · <a href="https://github.com/SamidyFR/Game-Decompilations/blob/main/CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/SubmitGame/awesome-decomp-games">awesome-decomp-games</a> · <a href="https://github.com/justxor/awesome-decomp-games-ru">awesome-decomp-games-ru</a> · <a href="https://portedgames.com/recompiled-games/">Daily status tracker</a>
+<a href="https://github.com/SamidyFR/Game-Decompilations/blob/main/CREDITS.md">Credits</a> · <a href="https://github.com/SamidyFR/Game-Decompilations/blob/main/CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/SubmitGame/awesome-decomp-games">awesome-decomp-games</a> · <a href="https://github.com/justxor/awesome-decomp-games-ru">awesome-decomp-games-ru</a> · <a href="https://portedgames.com/recompiled-games/">Daily status tracker</a> · <a href="https://pcportwatch.com">PC port status tracker</a>
 </p>
 
 ## Contents
