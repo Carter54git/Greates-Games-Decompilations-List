@@ -6,23 +6,22 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4613-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-318-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-149-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--06-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4621-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-318-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--07-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 6, 2026** · **+9 projects**
+> **December 7, 2026** · **+8 projects**
 
-- [Sonic 3D Blast (OpenSpindrift)](https://themrmatt.net/projects/openspindrift) · Sega Saturn
-- [Command & Conquer: Red Alert 2 (Steam 1.006 reconstruction)](https://github.com/RobinDigitalPro/ra2-1006-decomp) · PC / DOS
-- [Teeny Titans (TheTeenyRecomp)](https://github.com/eliads144hz/TheTeenyRecomp) · Mobile
-- [DOOM Eternal (DOOM Eternal Recomp)](https://github.com/NightSightProductions/DOOM-Eternal-Recomp) · PC / DOS
-- [Batman: Arkham City GOTY (Android)](https://github.com/Plastiquewind/BatmanArkhamCityRecomp) · PC / DOS
-- [Sonic the Hedgehog 4: Episode I (Sonic 4 Recomp)](https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled) · PlayStation 3
-- [Prey (2017) (Android)](https://github.com/phys-winner/pc_decomp_pr_2k17) · PC / DOS
-- [Tom Clancy's Splinter Cell: Blacklist (Project Blacklist 360)](https://github.com/760hdz-creator/Project-Blacklist-360) · Xbox 360
-- [Max Payne 2 (Max Payne 2 Web)](https://github.com/tanmayhutt/max-payne-2-web) · PC / DOS
+- [The Chronicles of Riddick: Escape from Butcher Bay (Riddick Recompiled)](https://github.com/jeremybris/Riddick-Recompiled) · Xbox
+- [Bud Tucker in Double Trouble (DoubleTroubleRecomp)](https://github.com/Linkatplug/DoubleTroubleRecomp) · PC / DOS
+- [Thrill Kill (Thrill Kill Recompiled)](https://github.com/unbalanced69/ThrillKillRecomp) · PlayStation
+- [Viewtiful Joe (Recompful Joe)](https://github.com/IlluminaeX/Recompful-Joe) · GameCube
+- [Silent Hill 4: The Room (Xbox Recomp)](https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp) · Xbox
+- [International Superstar Soccer Deluxe (ISSD Recomp)](https://github.com/Mabec-games/ISSDRecomp) · PlayStation
+- [Tekken 6 (XEX Recomp)](https://github.com/PotatoRecomp/Tekken6-XEXRecomp) · Xbox 360
+- [Fallout 2 (F2 Touch)](https://github.com/imbaner/fallout2-ce-mobile) · Source ports
 
 ## How to read this list
 
@@ -43,7 +42,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🍄 Nintendo
 
-[NES / Famicom](#nes--famicom) <sub>113</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>379</sub> · [GameCube](#gamecube) <sub>194</sub> · [Wii](#wii) <sub>113</sub> · [Wii U](#wii-u) <sub>28</sub> · [Nintendo Switch](#nintendo-switch) <sub>157</sub> · [Game Boy](#game-boy) <sub>73</sub> · [Game Boy Color](#game-boy-color) <sub>53</sub> · [Game Boy Advance](#game-boy-advance) <sub>136</sub> · [Nintendo DS](#nintendo-ds) <sub>92</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>39</sub> · [Virtual Boy](#virtual-boy) <sub>5</sub>
+[NES / Famicom](#nes--famicom) <sub>113</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>379</sub> · [GameCube](#gamecube) <sub>195</sub> · [Wii](#wii) <sub>113</sub> · [Wii U](#wii-u) <sub>28</sub> · [Nintendo Switch](#nintendo-switch) <sub>157</sub> · [Game Boy](#game-boy) <sub>73</sub> · [Game Boy Color](#game-boy-color) <sub>53</sub> · [Game Boy Advance](#game-boy-advance) <sub>136</sub> · [Nintendo DS](#nintendo-ds) <sub>92</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>39</sub> · [Virtual Boy](#virtual-boy) <sub>5</sub>
 
 ### 🔵 Sega
 
@@ -51,15 +50,15 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🎮 Sony
 
-[PlayStation](#playstation) <sub>336</sub> · [PlayStation 2](#playstation-2) <sub>267</sub> · [PlayStation 3](#playstation-3) <sub>71</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>46</sub>
+[PlayStation](#playstation) <sub>338</sub> · [PlayStation 2](#playstation-2) <sub>267</sub> · [PlayStation 3](#playstation-3) <sub>71</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>46</sub>
 
 ### 🟢 Microsoft
 
-[Xbox](#xbox) <sub>192</sub> · [Xbox 360](#xbox-360) <sub>466</sub> · [Xbox One](#xbox-one) <sub>1</sub>
+[Xbox](#xbox) <sub>194</sub> · [Xbox 360](#xbox-360) <sub>467</sub> · [Xbox One](#xbox-one) <sub>1</sub>
 
 ### 💻 Computer, mobile, and web
 
-[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>562</sub> · [Mobile](#mobile) <sub>113</sub> · [Web / Flash](#web--flash) <sub>4</sub>
+[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>563</sub> · [Mobile](#mobile) <sub>113</sub> · [Web / Flash](#web--flash) <sub>4</sub>
 
 ### 🕹️ Arcade, other hardware, and tools
 
@@ -67,7 +66,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🧩 Open engines & source ports
 
-[Open-source reimplementations](#open-source-reimplementations) <sub>318</sub> · [Source ports](#source-ports) <sub>149</sub>
+[Open-source reimplementations](#open-source-reimplementations) <sub>318</sub> · [Source ports](#source-ports) <sub>150</sub>
 
 ---
 
@@ -739,7 +738,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## GameCube
 
-> 📦 **194 projects**
+> 📦 **195 projects**
 
 - **Aggressive Inline** — [Spaced1127/Aggressive-Inline-Static-Recomp](https://github.com/Spaced1127/Aggressive-Inline-Static-Recomp) — *Static recompilation.*
 - **Amazing Island** — [EltaleLibrarian/Amazing](https://github.com/EltaleLibrarian/Amazing)
@@ -930,6 +929,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Super Smash Bros. Melee (OpenSmash (Melee engine: opensmash-melee-pc))** — [turtlesoupy/opensmash](https://github.com/turtlesoupy/opensmash) — *Port.*
 - **Super Smash Bros. Melee (PS3)** — [Mayo1970/melee-ps3](https://github.com/Mayo1970/melee-ps3) — *Port.*
 - **Super Smash Bros. Melee (YAMPP)** — [sonsegajp/YAMPP](https://github.com/sonsegajp/YAMPP) — *Port.*
+- **Viewtiful Joe (Recompful Joe)** — [IlluminaeX/Recompful-Joe](https://github.com/IlluminaeX/Recompful-Joe) — *Static recompilation of the US GameCube release for Windows.*
 - **Wario World** — [sabishii-bit/wwdcmp](https://github.com/sabishii-bit/wwdcmp)
 - **Wario World (BigSnek9)** — [BigSnek9/wario-world-recomp](https://github.com/BigSnek9/wario-world-recomp) — *Static recompilation.*
 - **Wave Race: Blue Storm** — [ethannicholas/bluestorm-recomp](https://github.com/ethannicholas/bluestorm-recomp) — *Static recompilation.*
@@ -1858,7 +1858,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation
 
-> 📦 **336 projects**
+> 📦 **338 projects**
 
 - **Ace Combat 3** — [sal063/Ace-Combat-3-static-recompilation](https://github.com/sal063/Ace-Combat-3-static-recompilation)
 - **Ace Combat 3: Electrosphere** — [alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp](https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp)
@@ -1999,6 +1999,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Hogs of War / Frontschweine** — [Nero2611/FrontschweineRecomp](https://github.com/Nero2611/FrontschweineRecomp) — *Static recompilation.*
 - **Hybrid** ✦ — [Joshua-1248/Hybrid-PS1-Decompilation](https://github.com/Joshua-1248/Hybrid-PS1-Decompilation)
 - **In Cold Blood** — [alexbeavs-ps1-ports/in-cold-blood-recomp](https://github.com/alexbeavs-ps1-ports/in-cold-blood-recomp) — *Static recompilation.*
+- **International Superstar Soccer Deluxe (ISSD Recomp)** — [Mabec-games/ISSDRecomp](https://github.com/Mabec-games/ISSDRecomp) — *Native PC static recompilation of the European PlayStation release.*
 - **Jersey Devil** — [mstan/JerseyDevilRecomp](https://github.com/mstan/JerseyDevilRecomp) — *Static recompilation.*
 - **Jet Moto 2** — [goodshepherd23/JetMoto2-Recomp](https://github.com/goodshepherd23/JetMoto2-Recomp) — *Static recompilation.*
 - **JoJo's Bizarre Adventure: Heritage for the Future** — [MenuuTUX/jojo-hftf-native](https://github.com/MenuuTUX/jojo-hftf-native) — *Port.*
@@ -2138,6 +2139,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Tenchu 2 (Japan decompilation)** — [Fuuzetsu/tenchu-2-decomp](https://github.com/Fuuzetsu/tenchu-2-decomp) — *Matching decompilation project for the Japanese release.*
 - **Tenchu: Stealth Assassins** — [Heromachine/Tenchu-SA-Recomp](https://github.com/Heromachine/Tenchu-SA-Recomp)
 - **Tenchu: Stealth Assassins** — [Fuuzetsu/tenchu-decomp](https://github.com/Fuuzetsu/tenchu-decomp)
+- **Thrill Kill (Thrill Kill Recompiled)** — [unbalanced69/ThrillKillRecomp](https://github.com/unbalanced69/ThrillKillRecomp) — *Work-in-progress static recompilation of the US PlayStation version for Windows.*
 - **Tobal 2** — [MatheusLeffa/Tobal2Recomp](https://github.com/MatheusLeffa/Tobal2Recomp) — *Static recompilation.*
 - **Tokimeki Memorial: Forever with You** — [CosmicScribe64/tokimemo-ps1-decomp](https://github.com/CosmicScribe64/tokimemo-ps1-decomp)
 - **Tokimeki Memorial: Forever with You** — [cdakotabrown/toki1-decomp](https://github.com/cdakotabrown/toki1-decomp)
@@ -2686,7 +2688,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Xbox
 
-> 📦 **192 projects**
+> 📦 **194 projects**
 
 - **007: Agent Under Fire (XBE Recomp)** — [hk21x/007-agentunderfire-recomp](https://github.com/hk21x/007-agentunderfire-recomp) — *Static recompilation.*
 - **007: Everything or Nothing (XBE Recomp)** — [hk21x/007eon-recomp](https://github.com/hk21x/007eon-recomp) — *Static recompilation.*
@@ -2726,6 +2728,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Call of Duty 2: Big Red One (native loader)** — [SmokeDoggy044/CoD2-BRO-Native-Loader](https://github.com/SmokeDoggy044/CoD2-BRO-Native-Loader) — *Port.*
 - **Call of Duty: Finest Hour (Finest Hour Remastered)** — [crazyriddler/FinestHourRemastered](https://github.com/crazyriddler/FinestHourRemastered) — *Port.*
 - **Castlevania: Curse of Darkness** — [Neguchads/Castlevania-COD-Recomp](https://github.com/Neguchads/Castlevania-COD-Recomp) — *Static recompilation.*
+- **The Chronicles of Riddick: Escape from Butcher Bay (Riddick Recompiled)** — [jeremybris/Riddick-Recompiled](https://github.com/jeremybris/Riddick-Recompiled) — *Native PC static recompilation of the US Xbox release.*
 - **Codename: Kids Next Door – Operation: V.I.D.E.O.G.A.M.E.** — [Pallypots/Kids-Next-Door-D.E.C.O.M.P.](https://github.com/Pallypots/Kids-Next-Door-D.E.C.O.M.P.)
 - **Colin McRae Rally 2005** — [projectedan/McRae05-XBE-Recomp](https://github.com/projectedan/McRae05-XBE-Recomp) — *Static recompilation.*
 - **Conflict: Global Terror** — [PotatoRecomp/CGT-XBERecomp](https://github.com/PotatoRecomp/CGT-XBERecomp) — *Static recompilation.*
@@ -2836,6 +2839,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Red Dead Revolver** — [TGP482/RDR-XBERecomp](https://github.com/TGP482/RDR-XBERecomp) — *Static recompilation.*
 - **Scarface: The World Is Yours** — [scarface-decomp/scarface_decomp](https://github.com/scarface-decomp/scarface_decomp)
 - **Shin Megami Tensei: NINE** — [gymzatan/smt-nine-recomp](https://github.com/gymzatan/smt-nine-recomp) — *Static recompilation.*
+- **Silent Hill 4: The Room (Xbox Recomp)** — [AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp](https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp) — *Native Windows static recompilation of the Xbox release.*
 - **The Simpsons: Hit & Run (Xbox recomp)** — [VetTV-Studios/simpsons-hit-and-run-recomp](https://github.com/VetTV-Studios/simpsons-hit-and-run-recomp) — *Static recompilation.*
 - **The Sims** — [abilliontokens/sims1-recomp](https://github.com/abilliontokens/sims1-recomp) — *Static recompilation.*
 - **The Sims 2** — [abilliontokens/sims2-recomp](https://github.com/abilliontokens/sims2-recomp) — *Static recompilation.*
@@ -2885,7 +2889,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Xbox 360
 
-> 📦 **466 projects**
+> 📦 **467 projects**
 
 - **'Splosion Man** — [thefixinhixon/SplosionManRecomp](https://github.com/thefixinhixon/SplosionManRecomp) — *Static recompilation.*
 - **11eyes CrossOver** — [ThePlayer14/project-eleven-recomp](https://github.com/ThePlayer14/project-eleven-recomp) — *Static recompilation.*
@@ -3295,6 +3299,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Tekken 6** — [GenryTheFox0/Project-Iron-6](https://github.com/GenryTheFox0/Project-Iron-6) — *Static recompilation.*
 - **Tekken 6 (native online source)** — [Ekspym/tekken6-native-online-source](https://github.com/Ekspym/tekken6-native-online-source) — *Port.*
 - **Tekken 6 (Tekken6-native-online)** — [Ekspym/Tekken6-native-online](https://github.com/Ekspym/Tekken6-native-online) — *Port.*
+- **Tekken 6 (XEX Recomp)** — [PotatoRecomp/Tekken6-XEXRecomp](https://github.com/PotatoRecomp/Tekken6-XEXRecomp) — *Native PC static recompilation of the Xbox 360 release.*
 - **Tekken Tag Tournament 2** — [shihabal3amri/tekken-tag-tournament-2-pc](https://github.com/shihabal3amri/tekken-tag-tournament-2-pc) — *Static recompilation.*
 - **Tekken Tag Tournament 2 (PS4)** — [iHaiDeeZ/TTT2-PS4](https://github.com/iHaiDeeZ/TTT2-PS4) — *Static recompilation.*
 - **Tekken Tag Tournament 2 (TTT2-Recomp)** — [thatcalikid760/TTT2-Recomp](https://github.com/thatcalikid760/TTT2-Recomp) — *Static recompilation.*
@@ -3571,7 +3576,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PC / DOS
 
-> 📦 **562 projects**
+> 📦 **563 projects**
 
 - **1NSANE (1NSANE Recompiled)** — [AntAir267/1nsane-recompiled](https://github.com/AntAir267/1nsane-recompiled) — *Static recompilation of the Windows game for Linux and Windows. Alpha; requires the GOG release.*
 - **3D Maze** — [x86matthew/Playable3DMaze](https://github.com/x86matthew/Playable3DMaze)
@@ -3619,6 +3624,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Boss Rally** — [jeff-strutb/brally](https://github.com/jeff-strutb/brally)
 - **Buckshot Roulette** — [uncreativeCultist/buckshot-decomp-public](https://github.com/uncreativeCultist/buckshot-decomp-public)
 - **Buckshot Roulette** — [uncreativeCultist/buckshot-decomp-private](https://github.com/uncreativeCultist/buckshot-decomp-private)
+- **Bud Tucker in Double Trouble (DoubleTroubleRecomp)** — [Linkatplug/DoubleTroubleRecomp](https://github.com/Linkatplug/DoubleTroubleRecomp) — *Static recompilation of the DOS game to C for Windows and Linux.*
 - **Caesar II (caesar2-port)** — [second-impressions/caesar2-port](https://github.com/second-impressions/caesar2-port) — *Port.*
 - **Call of Duty (1.5, Android)** — [Dr3amyBerry/callofrecomp](https://github.com/Dr3amyBerry/callofrecomp) — *Static recompilation.*
 - **Call of Duty: Black Ops II** — [lizardpeter/black-ops-2-decomp](https://github.com/lizardpeter/black-ops-2-decomp)
@@ -4990,6 +4996,7 @@ Ports and forks of games whose source code was officially released (Doom, Quake,
 - **EDGE-classic** — [edge-classic/EDGE-classic](https://github.com/edge-classic/EDGE-classic) — *Source port, PC / DOS.*
 - **The Eternity Engine** — [team-eternity/eternity](https://github.com/team-eternity/eternity) — *Source port, PC / DOS.*
 - **Fallout 2** — [alexbatalov/fallout2-ce](https://github.com/alexbatalov/fallout2-ce) — *Source port, PC / DOS.*
+- **Fallout 2 (F2 Touch)** — [imbaner/fallout2-ce-mobile](https://github.com/imbaner/fallout2-ce-mobile) — *Touch-oriented Fallout 2 Community Edition fork for Android and browsers.*
 - **FS2Open** — [scp-fs2open/fs2open.github.com](https://github.com/scp-fs2open/fs2open.github.com) — *Source port, PC / DOS.*
 - **GeneralsGameCode** — [TheSuperHackers/GeneralsGameCode](https://github.com/TheSuperHackers/GeneralsGameCode) — *Source port, PC / DOS.*
 - **Gish (freegish)** — [freegish/freegish](https://github.com/freegish/freegish) — *Source port, PC / DOS.*
