@@ -6,22 +6,23 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4621-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-318-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--07-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4630-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-321-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--09-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 7, 2026** · **+8 projects**
+> **December 9, 2026** · **+9 projects**
 
-- [The Chronicles of Riddick: Escape from Butcher Bay (Riddick Recompiled)](https://github.com/jeremybris/Riddick-Recompiled) · Xbox
-- [Bud Tucker in Double Trouble (DoubleTroubleRecomp)](https://github.com/Linkatplug/DoubleTroubleRecomp) · PC / DOS
-- [Thrill Kill (Thrill Kill Recompiled)](https://github.com/unbalanced69/ThrillKillRecomp) · PlayStation
-- [Viewtiful Joe (Recompful Joe)](https://github.com/IlluminaeX/Recompful-Joe) · GameCube
-- [Silent Hill 4: The Room (Xbox Recomp)](https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp) · Xbox
-- [International Superstar Soccer Deluxe (ISSD Recomp)](https://github.com/Mabec-games/ISSDRecomp) · PlayStation
-- [Tekken 6 (XEX Recomp)](https://github.com/PotatoRecomp/Tekken6-XEXRecomp) · Xbox 360
-- [Fallout 2 (F2 Touch)](https://github.com/imbaner/fallout2-ce-mobile) · Source ports
+- [Worms 2 (OpenCan)](https://github.com/krazyjakee/OpenCan) · Open-source reimplementations
+- [Wolfenstein: Enemy Territory (ETGold)](https://github.com/krazyjakee/etgold) · Open-source reimplementations
+- [Viewtiful Joe 2 (Recompful Joe 2)](https://github.com/IlluminaeX/Recompful-Joe-2) · GameCube
+- [Burnout Dominator (PS Vita)](https://github.com/LAB0ULANGE/BurnoutDominator-Vita) · PlayStation Portable
+- [Enter the Matrix (Xbox Recomp)](https://github.com/jeremybris/enter-the-matrix-recomp) · Xbox
+- [Need for Speed: Most Wanted U (Zen Recomp)](https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen) · Wii U
+- [The Simpsons Game (Jous99 PS3 Recomp)](https://github.com/Jous99/simpsons-recomp) · PlayStation 3
+- [Kao the Kangaroo (NostalgiaRealm)](https://github.com/NostalgiaRealm/KAO-the-Kangaroo) · PC / DOS
+- [Assetto Corsa (rustyAC)](https://github.com/thesupersupersigma/rustyAC) · Open-source reimplementations
 
 ## How to read this list
 
@@ -42,7 +43,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🍄 Nintendo
 
-[NES / Famicom](#nes--famicom) <sub>113</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>379</sub> · [GameCube](#gamecube) <sub>195</sub> · [Wii](#wii) <sub>113</sub> · [Wii U](#wii-u) <sub>28</sub> · [Nintendo Switch](#nintendo-switch) <sub>157</sub> · [Game Boy](#game-boy) <sub>73</sub> · [Game Boy Color](#game-boy-color) <sub>53</sub> · [Game Boy Advance](#game-boy-advance) <sub>136</sub> · [Nintendo DS](#nintendo-ds) <sub>92</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>39</sub> · [Virtual Boy](#virtual-boy) <sub>5</sub>
+[NES / Famicom](#nes--famicom) <sub>113</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>379</sub> · [GameCube](#gamecube) <sub>196</sub> · [Wii](#wii) <sub>113</sub> · [Wii U](#wii-u) <sub>29</sub> · [Nintendo Switch](#nintendo-switch) <sub>157</sub> · [Game Boy](#game-boy) <sub>73</sub> · [Game Boy Color](#game-boy-color) <sub>53</sub> · [Game Boy Advance](#game-boy-advance) <sub>136</sub> · [Nintendo DS](#nintendo-ds) <sub>92</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>39</sub> · [Virtual Boy](#virtual-boy) <sub>5</sub>
 
 ### 🔵 Sega
 
@@ -50,15 +51,15 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🎮 Sony
 
-[PlayStation](#playstation) <sub>338</sub> · [PlayStation 2](#playstation-2) <sub>267</sub> · [PlayStation 3](#playstation-3) <sub>71</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>46</sub>
+[PlayStation](#playstation) <sub>338</sub> · [PlayStation 2](#playstation-2) <sub>267</sub> · [PlayStation 3](#playstation-3) <sub>72</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>47</sub>
 
 ### 🟢 Microsoft
 
-[Xbox](#xbox) <sub>194</sub> · [Xbox 360](#xbox-360) <sub>467</sub> · [Xbox One](#xbox-one) <sub>1</sub>
+[Xbox](#xbox) <sub>195</sub> · [Xbox 360](#xbox-360) <sub>467</sub> · [Xbox One](#xbox-one) <sub>1</sub>
 
 ### 💻 Computer, mobile, and web
 
-[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>563</sub> · [Mobile](#mobile) <sub>113</sub> · [Web / Flash](#web--flash) <sub>4</sub>
+[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>564</sub> · [Mobile](#mobile) <sub>113</sub> · [Web / Flash](#web--flash) <sub>4</sub>
 
 ### 🕹️ Arcade, other hardware, and tools
 
@@ -66,7 +67,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🧩 Open engines & source ports
 
-[Open-source reimplementations](#open-source-reimplementations) <sub>318</sub> · [Source ports](#source-ports) <sub>150</sub>
+[Open-source reimplementations](#open-source-reimplementations) <sub>321</sub> · [Source ports](#source-ports) <sub>150</sub>
 
 ---
 
@@ -738,7 +739,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## GameCube
 
-> 📦 **195 projects**
+> 📦 **196 projects**
 
 - **Aggressive Inline** — [Spaced1127/Aggressive-Inline-Static-Recomp](https://github.com/Spaced1127/Aggressive-Inline-Static-Recomp) — *Static recompilation.*
 - **Amazing Island** — [EltaleLibrarian/Amazing](https://github.com/EltaleLibrarian/Amazing)
@@ -930,6 +931,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Super Smash Bros. Melee (PS3)** — [Mayo1970/melee-ps3](https://github.com/Mayo1970/melee-ps3) — *Port.*
 - **Super Smash Bros. Melee (YAMPP)** — [sonsegajp/YAMPP](https://github.com/sonsegajp/YAMPP) — *Port.*
 - **Viewtiful Joe (Recompful Joe)** — [IlluminaeX/Recompful-Joe](https://github.com/IlluminaeX/Recompful-Joe) — *Static recompilation of the US GameCube release for Windows.*
+- **Viewtiful Joe 2 (Recompful Joe 2)** — [IlluminaeX/Recompful-Joe-2](https://github.com/IlluminaeX/Recompful-Joe-2) — *Static recompilation of the US GameCube release for Windows.*
 - **Wario World** — [sabishii-bit/wwdcmp](https://github.com/sabishii-bit/wwdcmp)
 - **Wario World (BigSnek9)** — [BigSnek9/wario-world-recomp](https://github.com/BigSnek9/wario-world-recomp) — *Static recompilation.*
 - **Wave Race: Blue Storm** — [ethannicholas/bluestorm-recomp](https://github.com/ethannicholas/bluestorm-recomp) — *Static recompilation.*
@@ -1060,7 +1062,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Wii U
 
-> 📦 **28 projects**
+> 📦 **29 projects**
 
 - **Captain Toad: Treasure Tracker** — [Moddimation/KinokoDecomp-S](https://github.com/Moddimation/KinokoDecomp-S)
 - **The Legend of Zelda: Breath of the Wild** — [hardkiller2565123123/CafeRecomp](https://github.com/hardkiller2565123123/CafeRecomp) — *Static recompilation.*
@@ -1077,6 +1079,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Lego City Undercover** — [Nintendocustom/Lego-City-Undercover-Decompilation](https://github.com/Nintendocustom/Lego-City-Undercover-Decompilation)
 - **Monster Hunter 3 Ultimate** — [glinesbdev/mh3u-port](https://github.com/glinesbdev/mh3u-port) — *Static recompilation.*
 - **Monster Hunter 3 Ultimate (Cha-Cha)** — [BoyClinton/Cha-Cha](https://github.com/BoyClinton/Cha-Cha) — *Static recompilation.*
+- **Need for Speed: Most Wanted U (Zen Recomp)** — [Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen](https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen) — *Beta static recompilation for Apple Silicon Macs with a Metal renderer.*
 - **New Super Mario Bros. U** — [aboood40091/red-pro2](https://github.com/aboood40091/red-pro2)
 - **New Super Mario Bros. U** — [nsmbu-recomp/nsmbu-recomp](https://github.com/nsmbu-recomp/nsmbu-recomp) — *Static recompilation.*
 - **Sonic Lost World** — [Radfordhound/OpenLW](https://github.com/Radfordhound/OpenLW)
@@ -2477,7 +2480,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 3
 
-> 📦 **71 projects**
+> 📦 **72 projects**
 
 - **3D Dot Game Heroes (Cubic.Heroes)** — [irnutsmurt/Cubic.Heroes](https://github.com/irnutsmurt/Cubic.Heroes) — *Static recompilation for Windows and Linux. Beta.*
 - **Armored Core 4 (AC4-Port)** — [SulphurS16/AC4-Port](https://github.com/SulphurS16/AC4-Port) — *Port.*
@@ -2542,6 +2545,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Sengoku Basara 4 Sumeragi** — [razzconnect/basara4-native-pc](https://github.com/razzconnect/basara4-native-pc) — *Static recompilation.*
 - **Shadow of the Colossus** — [sp00nznet/shadowofthecolossus](https://github.com/sp00nznet/shadowofthecolossus) — *Static recompilation.*
 - **The Simpsons Arcade Game** — [sp00nznet/simpsonsarcade-ps3](https://github.com/sp00nznet/simpsonsarcade-ps3) — *Static recompilation.*
+- **The Simpsons Game (Jous99 PS3 Recomp)** — [Jous99/simpsons-recomp](https://github.com/Jous99/simpsons-recomp) — *Static recompilation for Android ARM64 with a Windows development build.*
 - **Sonic the Hedgehog (2006, Soleanna)** — [DrummingBird1/sonic06-recomp](https://github.com/DrummingBird1/sonic06-recomp) — *Static recompilation.*
 - **Sonic the Hedgehog 4: Episode I (Sonic 4 Recomp)** — [GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled](https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled) — *Alpha static recompilation of the European PS3 release for Windows and Android.*
 - **Tokyo Jungle** — [sp00nznet/tokyojungle](https://github.com/sp00nznet/tokyojungle) — *Static recompilation.*
@@ -2635,11 +2639,12 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation Portable
 
-> 📦 **46 projects**
+> 📦 **47 projects**
 
 - **The 3rd Birthday** — [BasedYuki/the-3rd-birthday-recomp](https://github.com/BasedYuki/the-3rd-birthday-recomp) — *Static recompilation.*
 - **ACE COMBAT X** — [sal063/Ace-Combat-X-Recompilation](https://github.com/sal063/Ace-Combat-X-Recompilation)
 - **Asphalt: Urban GT 2** — [samsixx6/Asphalt-Urban-GT-2-Recomp](https://github.com/samsixx6/Asphalt-Urban-GT-2-Recomp) — *Static recompilation.*
+- **Burnout Dominator (PS Vita)** — [LAB0ULANGE/BurnoutDominator-Vita](https://github.com/LAB0ULANGE/BurnoutDominator-Vita) — *Native Vita port of the PSP release via static recompilation.*
 - **Burnout Legends (Vita)** — [LAB0ULANGE/BurnoutLegends-Vita](https://github.com/LAB0ULANGE/BurnoutLegends-Vita) — *Port.*
 - **Carnage Heart EXA (ComfyShorts)** — [ComfyShorts/Carnage-Heart-EXA-Decomp](https://github.com/ComfyShorts/Carnage-Heart-EXA-Decomp) — *Work-in-progress non-matching decompilation for Windows.*
 - **Dissidia 012 Duodecim Final Fantasy (Dissidia012-pc)** — [VCKing101/Dissidia012-pc](https://github.com/VCKing101/Dissidia012-pc) — *Static recompilation and matching decompilation of the PSP version.*
@@ -2688,7 +2693,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Xbox
 
-> 📦 **194 projects**
+> 📦 **195 projects**
 
 - **007: Agent Under Fire (XBE Recomp)** — [hk21x/007-agentunderfire-recomp](https://github.com/hk21x/007-agentunderfire-recomp) — *Static recompilation.*
 - **007: Everything or Nothing (XBE Recomp)** — [hk21x/007eon-recomp](https://github.com/hk21x/007eon-recomp) — *Static recompilation.*
@@ -2753,6 +2758,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Def Jam: Fight for NY** — [comoria08/defjam_recomp](https://github.com/comoria08/defjam_recomp) — *Static recompilation.*
 - **Def Jam: Fight for NY** — [R-drg/defjam-sw](https://github.com/R-drg/defjam-sw) — *Static recompilation.*
 - **Dynasty Warriors 5 (Android)** — [datfooldive/DW5-Android](https://github.com/datfooldive/DW5-Android) — *Static recompilation.*
+- **Enter the Matrix (Xbox Recomp)** — [jeremybris/enter-the-matrix-recomp](https://github.com/jeremybris/enter-the-matrix-recomp) — *Static recompilation of the original Xbox release for Windows.*
 - **Far Cry Instincts** — [VinceIP/fci-recomp](https://github.com/VinceIP/fci-recomp) — *Static recompilation.*
 - **Far Cry Instincts** — [bassobr/Far-Cry-Instincts-Recomp](https://github.com/bassobr/Far-Cry-Instincts-Recomp) — *Static recompilation.*
 - **Forza Motorsport (Redline Recompiled)** — [DivxPlays/redline-recompiled](https://github.com/DivxPlays/redline-recompiled) — *Static recompilation.*
@@ -3576,7 +3582,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PC / DOS
 
-> 📦 **563 projects**
+> 📦 **564 projects**
 
 - **1NSANE (1NSANE Recompiled)** — [AntAir267/1nsane-recompiled](https://github.com/AntAir267/1nsane-recompiled) — *Static recompilation of the Windows game for Linux and Windows. Alpha; requires the GOG release.*
 - **3D Maze** — [x86matthew/Playable3DMaze](https://github.com/x86matthew/Playable3DMaze)
@@ -3809,6 +3815,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **The Journeyman Project Turbo!** — [disinvite/jman-decomp](https://github.com/disinvite/jman-decomp)
 - **Juiced (macOS)** — [olbEsprit/ReJuiced](https://github.com/olbEsprit/ReJuiced) — *Static recompilation.*
 - **Jurassic Park: Operation Genesis** — [AdventureT/OpenJPOG](https://github.com/AdventureT/OpenJPOG)
+- **Kao the Kangaroo (NostalgiaRealm)** — [NostalgiaRealm/KAO-the-Kangaroo](https://github.com/NostalgiaRealm/KAO-the-Kangaroo) — *Browser port of the Windows release using WebAssembly and a WebGL host.*
 - **The King of Fighters XIV** — [WistfulHopes/KOFXIVDecomp](https://github.com/WistfulHopes/KOFXIVDecomp) — *Inactive or archived.*
 - **King's Field 2** — [snzhkhd/King-s-Field-PC](https://github.com/snzhkhd/King-s-Field-PC)
 - **KKND: Krush Kill 'n Destroy** — [Wyrelade/KKND-Decomp](https://github.com/Wyrelade/KKND-Decomp)
@@ -4624,6 +4631,7 @@ These are not matching decompilations. They are open engines written by reading 
 - **Alone in the Dark 1–3 (Dream in the Dark)** — [Corbachu/DITD](https://github.com/Corbachu/DITD) — *Engine reimplementation, Dreamcast.*
 - **Alone in the Dark 1–3 (Free in the Dark)** — [yaz0r/FITD](https://github.com/yaz0r/FITD) — *Engine reimplementation, PC / DOS.*
 - **Angry Birds (linnut1.6.2-decomp)** — [BurnerAccount-dec/linnut1.6.2-decomp](https://github.com/BurnerAccount-dec/linnut1.6.2-decomp) — *Engine reimplementation, PC / DOS. C++ engine running original Lua scripts; requires game data.*
+- **Assetto Corsa (rustyAC)** — [thesupersupersigma/rustyAC](https://github.com/thesupersupersigma/rustyAC) — *Rust reimplementation with a desktop build and a WebAssembly browser build.*
 - **Bully: Scholarship Edition (bully-re)** — [LiquidSnake0/bully-re](https://github.com/LiquidSnake0/bully-re) — *Engine reimplementation, PC / DOS. Work in progress.*
 - **Chrono Cross: The Radical Dreamers Edition (OpenCross)** — [sp-hy/OpenCross](https://github.com/sp-hy/OpenCross) — *Engine reimplementation, PlayStation.*
 - **Chrono Trigger (Belthasar Project)** — [TemplarServant/BelthasarProject](https://github.com/TemplarServant/BelthasarProject) — *Engine reimplementation, SNES.*
@@ -4924,8 +4932,10 @@ These are not matching decompilations. They are open engines written by reading 
 - **Wargus** — [Wargus/wargus](https://github.com/Wargus/wargus) — *Engine reimplementation, PC / DOS.*
 - **Weltendämmerung (weltendaemmerung (spec-driven RE + web port))** — [s-macke/weltendaemmerung](https://github.com/s-macke/weltendaemmerung) — *Browser port, Commodore 64.*
 - **The Wing of Madoola** — [nfroggy/openmadoola](https://github.com/nfroggy/openmadoola) — *Engine reimplementation, NES / Famicom.*
+- **Wolfenstein: Enemy Territory (ETGold)** — [krazyjakee/etgold](https://github.com/krazyjakee/etgold) — *Rust and Bevy client and dedicated server with multiplayer compatibility.*
 - **Woody Woodpecker: Escape from Buzz Buzzard Park** — [jjmhalew/WoodyRE](https://github.com/jjmhalew/WoodyRE) — *Engine reimplementation, PC / DOS.*
 - **World of Warcraft 1.12 (benilla)** — [samwhosung/benilla](https://github.com/samwhosung/benilla) — *Engine reimplementation, PC / DOS.*
+- **Worms 2 (OpenCan)** — [krazyjakee/OpenCan](https://github.com/krazyjakee/OpenCan) — *Rust engine reimplementation. Requires the original game data.*
 - **xash3d-fwgs** — [FWGS/xash3d-fwgs](https://github.com/FWGS/xash3d-fwgs) — *Engine reimplementation, PC / DOS.*
 - **Xenogears (Weltall)** — [Roman215/Weltall](https://github.com/Roman215/Weltall) — *Engine reimplementation, PlayStation.*
 - **xoreos** — [xoreos/xoreos](https://github.com/xoreos/xoreos) — *Engine reimplementation.*
