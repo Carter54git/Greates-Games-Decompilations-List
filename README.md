@@ -6,21 +6,20 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4647-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--12-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4653-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--12-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 12, 2026** · **+7 projects**
+> **December 12, 2026** · **+6 projects**
 
-- [Splashdown (Xbox Recompiled)](https://github.com/jeremybris/Splashdown-Recompiled) · Xbox
-- [The Hobbit (BilboRecomp)](https://github.com/Wakiry/BilboRecomp) · Xbox
-- [Trials HD (Trials HD Recomp)](https://github.com/jadekitten/trials-hd-recomp) · Xbox 360
-- [Warhawk: The Red Mercury Missions (Linux recompilation)](https://github.com/dirtyjobs/warhawk-1995-recomp) · PlayStation
-- [Super Kof (superkof-decomp)](https://github.com/GeReV/superkof-decomp) · PC / DOS
-- [RedCat Kleuter: In de Supermarkt (NostalgiaRealm)](https://github.com/NostalgiaRealm/RedCat-Kleuter-In-de-Supermarkt) · PC / DOS
-- [Dune (dune-cd-web)](https://github.com/Redzer88/dune-cd-web) · Open-source reimplementations
+- [FlatOut 2 (Android)](https://github.com/VinTeRuS/flatout2-re) · PC / DOS
+- [Frogger Beyond (XBE Recomp)](https://github.com/jeremybris/FroggerBeyond-Recompiled) · Xbox
+- [Frogger: Ancient Shadow (Xbox Recompiled)](https://github.com/jeremybris/FroggerAncientShadow-Recompiled) · Xbox
+- [Ultimate Spider-Man (Xbox Recompilation)](https://github.com/kivi-man/usm-recomp) · Xbox
+- [Earthworm Jim 3D (Recompiled)](https://github.com/Mistermat2/ewj3d-recomp) · Nintendo 64
+- [Tony Hawk's Underground 2 (XBE Recomp)](https://github.com/jeremybris/THUG2-Recompiled) · Xbox
 
 ## How to read this list
 
@@ -41,7 +40,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🍄 Nintendo
 
-[NES / Famicom](#nes--famicom) <sub>113</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>379</sub> · [GameCube](#gamecube) <sub>196</sub> · [Wii](#wii) <sub>113</sub> · [Wii U](#wii-u) <sub>29</sub> · [Nintendo Switch](#nintendo-switch) <sub>158</sub> · [Game Boy](#game-boy) <sub>73</sub> · [Game Boy Color](#game-boy-color) <sub>53</sub> · [Game Boy Advance](#game-boy-advance) <sub>136</sub> · [Nintendo DS](#nintendo-ds) <sub>92</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>39</sub> · [Virtual Boy](#virtual-boy) <sub>5</sub>
+[NES / Famicom](#nes--famicom) <sub>113</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>380</sub> · [GameCube](#gamecube) <sub>196</sub> · [Wii](#wii) <sub>113</sub> · [Wii U](#wii-u) <sub>29</sub> · [Nintendo Switch](#nintendo-switch) <sub>158</sub> · [Game Boy](#game-boy) <sub>73</sub> · [Game Boy Color](#game-boy-color) <sub>53</sub> · [Game Boy Advance](#game-boy-advance) <sub>136</sub> · [Nintendo DS](#nintendo-ds) <sub>92</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>39</sub> · [Virtual Boy](#virtual-boy) <sub>5</sub>
 
 ### 🔵 Sega
 
@@ -53,11 +52,11 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🟢 Microsoft
 
-[Xbox](#xbox) <sub>199</sub> · [Xbox 360](#xbox-360) <sub>468</sub> · [Xbox One](#xbox-one) <sub>1</sub>
+[Xbox](#xbox) <sub>203</sub> · [Xbox 360](#xbox-360) <sub>468</sub> · [Xbox One](#xbox-one) <sub>1</sub>
 
 ### 💻 Computer, mobile, and web
 
-[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>568</sub> · [Mobile](#mobile) <sub>113</sub> · [Web / Flash](#web--flash) <sub>4</sub>
+[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>569</sub> · [Mobile](#mobile) <sub>113</sub> · [Web / Flash](#web--flash) <sub>4</sub>
 
 ### 🕹️ Arcade, other hardware, and tools
 
@@ -351,7 +350,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Nintendo 64
 
-> 📦 **379 projects**
+> 📦 **380 projects**
 
 - **1080° Snowboarding** — [bigyoshi51/1080-decomp](https://github.com/bigyoshi51/1080-decomp)
 - **1080° Snowboarding** — [djsaunde/1080-decomp](https://github.com/djsaunde/1080-decomp)
@@ -454,6 +453,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Duke Nukem Zero Hour** — [sonicdcer/DNZHRecomp](https://github.com/sonicdcer/DNZHRecomp)
 - **Duke Nukem: Zero Hour** — [gillou68310/dukenukemzerohour](https://github.com/gillou68310/dukenukemzerohour)
 - **Duke Nukem: Zero Hour (DukeNukemZeroHourPort (Gillou68310))** — [Gillou68310/DukeNukemZeroHourPort](https://github.com/Gillou68310/DukeNukemZeroHourPort) — *Port.*
+- **Earthworm Jim 3D (Recompiled)** — [Mistermat2/ewj3d-recomp](https://github.com/Mistermat2/ewj3d-recomp) — *Static recompilation of the US Nintendo 64 release for Android.*
 - **Evo's Space Adventures** — [mkst/esa](https://github.com/mkst/esa)
 - **Excitebike 64** — [chasmlol/excitebike64](https://github.com/chasmlol/excitebike64)
 - **Extreme-G** — [sp00nznet/extremeg](https://github.com/sp00nznet/extremeg) — *Static recompilation.*
@@ -2695,7 +2695,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Xbox
 
-> 📦 **199 projects**
+> 📦 **203 projects**
 
 - **007: Agent Under Fire (XBE Recomp)** — [hk21x/007-agentunderfire-recomp](https://github.com/hk21x/007-agentunderfire-recomp) — *Static recompilation.*
 - **007: Everything or Nothing (XBE Recomp)** — [hk21x/007eon-recomp](https://github.com/hk21x/007eon-recomp) — *Static recompilation.*
@@ -2764,6 +2764,8 @@ A game that shipped on several machines is listed under the version the reposito
 - **Far Cry Instincts** — [VinceIP/fci-recomp](https://github.com/VinceIP/fci-recomp) — *Static recompilation.*
 - **Far Cry Instincts** — [bassobr/Far-Cry-Instincts-Recomp](https://github.com/bassobr/Far-Cry-Instincts-Recomp) — *Static recompilation.*
 - **Forza Motorsport (Redline Recompiled)** — [DivxPlays/redline-recompiled](https://github.com/DivxPlays/redline-recompiled) — *Static recompilation.*
+- **Frogger Beyond (XBE Recomp)** — [jeremybris/FroggerBeyond-Recompiled](https://github.com/jeremybris/FroggerBeyond-Recompiled) — *Native PC static recompilation of the Xbox release.*
+- **Frogger: Ancient Shadow (Xbox Recompiled)** — [jeremybris/FroggerAncientShadow-Recompiled](https://github.com/jeremybris/FroggerAncientShadow-Recompiled) — *Static recompilation for PC.*
 - **Futurama** — [hiburn8/Futurama-The-Game-The-Recomp](https://github.com/hiburn8/Futurama-The-Game-The-Recomp) — *Static recompilation.*
 - **Gauntlet: Dark Legacy (Project Gauntlet)** — [AlexanderGatesDev/Project-Gauntlet](https://github.com/AlexanderGatesDev/Project-Gauntlet) — *Static recompilation.*
 - **Genma Onimusha** — [rafaelkenedy/genma-recomp](https://github.com/rafaelkenedy/genma-recomp) — *Static recompilation.*
@@ -2882,10 +2884,12 @@ A game that shipped on several machines is listed under the version the reposito
 - **Tom Clancy's Splinter Cell: Double Agent** — [TGP482/SCDA-XBERecomp](https://github.com/TGP482/SCDA-XBERecomp) — *Static recompilation.*
 - **Tony Hawk's Pro Skater 2X** — [almost-drowned-rat/THPS2X-Recompiled](https://github.com/almost-drowned-rat/THPS2X-Recompiled) — *Static recompilation.*
 - **Tony Hawk's Underground (thug-pc-port)** — [cdleveille/thug-pc-port](https://github.com/cdleveille/thug-pc-port) — *Static recompilation.*
+- **Tony Hawk's Underground 2 (XBE Recomp)** — [jeremybris/THUG2-Recompiled](https://github.com/jeremybris/THUG2-Recompiled) — *Static recompilation for Windows.*
 - **Top Spin (Max-Spin)** — [djultra64/Max-Spin](https://github.com/djultra64/Max-Spin) — *Static recompilation.*
 - **True Crime: New York City** — [roz1077/true-crime-new-york-city-recomp](https://github.com/roz1077/true-crime-new-york-city-recomp) — *Static recompilation.*
 - **Turok Evolution** — [MarkPremier/EvolutionRecomp](https://github.com/MarkPremier/EvolutionRecomp) — *Static recompilation.*
 - **Turok: Evolution** — [danfreitas97/turok-evolution-recomp](https://github.com/danfreitas97/turok-evolution-recomp) — *Static recompilation.*
+- **Ultimate Spider-Man (Xbox Recompilation)** — [kivi-man/usm-recomp](https://github.com/kivi-man/usm-recomp) — *Static recompilation for Windows and Android.*
 - **Unreal Championship 2** — [ClydeyEXE/uc2-recomp](https://github.com/ClydeyEXE/uc2-recomp) — *Static recompilation.*
 - **Urban Chaos: Riot Response (Burner Edition)** — [linkssy2/UrbanChaosRiotResponseBurnerEdition](https://github.com/linkssy2/UrbanChaosRiotResponseBurnerEdition) — *Static recompilation.*
 - **The Urbz: Sims in the City** — [abilliontokens/urbz-recomp](https://github.com/abilliontokens/urbz-recomp) — *Static recompilation.*
@@ -3589,7 +3593,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PC / DOS
 
-> 📦 **568 projects**
+> 📦 **569 projects**
 
 - **1NSANE (1NSANE Recompiled)** — [AntAir267/1nsane-recompiled](https://github.com/AntAir267/1nsane-recompiled) — *Static recompilation of the Windows game for Linux and Windows. Alpha; requires the GOG release.*
 - **3D Maze** — [x86matthew/Playable3DMaze](https://github.com/x86matthew/Playable3DMaze)
@@ -3752,6 +3756,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Five Nights At Freddy's 2** — [fr3dsp/FNaF-2-Decomp](https://github.com/fr3dsp/FNaF-2-Decomp)
 - **Five Nights at Freddy's: Help Wanted** — [TechnicalFNaF/HW1Decomp](https://github.com/TechnicalFNaF/HW1Decomp)
 - **FlatOut 2** — [ZackWilde27/FlatOut-2-decomp](https://github.com/ZackWilde27/FlatOut-2-decomp)
+- **FlatOut 2 (Android)** — [VinTeRuS/flatout2-re](https://github.com/VinTeRuS/flatout2-re) — *Static recompilation of the GOG release for Android.*
 - **FlatOut 2 (ARM64, PortMaster)** — [badcats72/flatout2-portmaster](https://github.com/badcats72/flatout2-portmaster) — *Static recompilation.*
 - **Fortnite (OT6-Reconstruction)** — [ApfelTeeSaft/OT6-Reconstruction](https://github.com/ApfelTeeSaft/OT6-Reconstruction)
 - **Fox Ranger II: Second Mission (second-save)** — [second-save/fox-ranger-2-recomp-translation](https://github.com/second-save/fox-ranger-2-recomp-translation) — *Static recompilation with an English translation.*
