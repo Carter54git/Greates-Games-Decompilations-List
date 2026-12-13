@@ -6,20 +6,21 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4653-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--12-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4660-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--13-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 12, 2026** · **+6 projects**
+> **December 13, 2026** · **+7 projects**
 
-- [FlatOut 2 (Android)](https://github.com/VinTeRuS/flatout2-re) · PC / DOS
-- [Frogger Beyond (XBE Recomp)](https://github.com/jeremybris/FroggerBeyond-Recompiled) · Xbox
-- [Frogger: Ancient Shadow (Xbox Recompiled)](https://github.com/jeremybris/FroggerAncientShadow-Recompiled) · Xbox
-- [Ultimate Spider-Man (Xbox Recompilation)](https://github.com/kivi-man/usm-recomp) · Xbox
-- [Earthworm Jim 3D (Recompiled)](https://github.com/Mistermat2/ewj3d-recomp) · Nintendo 64
-- [Tony Hawk's Underground 2 (XBE Recomp)](https://github.com/jeremybris/THUG2-Recompiled) · Xbox
+- [Final Fantasy Dimensions (FFDimensions-Recomp)](https://github.com/ogdanimal/FFDimensions-Recomp) · Mobile
+- [Armored Core 4 (gw2 recompilation)](https://github.com/gw2/armored-core-4-recomp) · Xbox 360
+- [Armored Core: For Answer (gw2 recompilation)](https://github.com/gw2/armored-core-for-answer-recomp) · Xbox 360
+- [Phantasy Star Online Blue Burst (Android)](https://github.com/stiben7/PSOBB-Android-Recomp) · PC / DOS
+- [Micro Machines V3 (Recompiled)](https://github.com/BenGlut/MicroMachinesV3Recomp) · PlayStation
+- [Digimon World Data Squad (Recomp)](https://github.com/lorransouzaaguiar/Digimon-World-Data-Squad-Recomp) · PlayStation 2
+- [Burnout 3: Takedown (Burnout 3 Native)](https://github.com/u0rhs/burnout3-native) · PlayStation 2
 
 ## How to read this list
 
@@ -48,15 +49,15 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🎮 Sony
 
-[PlayStation](#playstation) <sub>339</sub> · [PlayStation 2](#playstation-2) <sub>269</sub> · [PlayStation 3](#playstation-3) <sub>72</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>47</sub>
+[PlayStation](#playstation) <sub>340</sub> · [PlayStation 2](#playstation-2) <sub>271</sub> · [PlayStation 3](#playstation-3) <sub>72</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>47</sub>
 
 ### 🟢 Microsoft
 
-[Xbox](#xbox) <sub>203</sub> · [Xbox 360](#xbox-360) <sub>468</sub> · [Xbox One](#xbox-one) <sub>1</sub>
+[Xbox](#xbox) <sub>203</sub> · [Xbox 360](#xbox-360) <sub>470</sub> · [Xbox One](#xbox-one) <sub>1</sub>
 
 ### 💻 Computer, mobile, and web
 
-[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>569</sub> · [Mobile](#mobile) <sub>113</sub> · [Web / Flash](#web--flash) <sub>4</sub>
+[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>570</sub> · [Mobile](#mobile) <sub>114</sub> · [Web / Flash](#web--flash) <sub>4</sub>
 
 ### 🕹️ Arcade, other hardware, and tools
 
@@ -1860,7 +1861,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation
 
-> 📦 **339 projects**
+> 📦 **340 projects**
 
 - **Ace Combat 3** — [sal063/Ace-Combat-3-static-recompilation](https://github.com/sal063/Ace-Combat-3-static-recompilation)
 - **Ace Combat 3: Electrosphere** — [alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp](https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp)
@@ -2050,6 +2051,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Metal Gear Solid (SLES-01734)** — [aitorcachero/metal-gear-solid-recomp](https://github.com/aitorcachero/metal-gear-solid-recomp) — *Static recompilation.*
 - **Metal Gear Solid 1** — [FoxdieTeam/mgs_reversing](https://github.com/FoxdieTeam/mgs_reversing)
 - **Metal Slug X (Metal Slug X Recompiled)** — [TechnicallyComputers/Metal-Slug-X-Recomp](https://github.com/TechnicallyComputers/Metal-Slug-X-Recomp) — *Static recompilation.*
+- **Micro Machines V3 (Recompiled)** — [BenGlut/MicroMachinesV3Recomp](https://github.com/BenGlut/MicroMachinesV3Recomp) — *Native PC static recompilation of the PAL PlayStation release.*
 - **Micro Maniacs** — [Taktloss/MicroManRecomp](https://github.com/Taktloss/MicroManRecomp) — *Static recompilation.*
 - **Mizzurna Falls (Android)** — [dguillot-gh/mizzurnafallsthechillingcut-android](https://github.com/dguillot-gh/mizzurnafallsthechillingcut-android) — *Static recompilation.*
 - **Mortal Kombat Trilogy** — [alexbeavs-ps1-ports/mortal-kombat-trilogy-recomp](https://github.com/alexbeavs-ps1-ports/mortal-kombat-trilogy-recomp) — *Static recompilation.*
@@ -2206,7 +2208,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 2
 
-> 📦 **269 projects**
+> 📦 **271 projects**
 
 - **.hack//IMOQ** ✦ — [dothacktranslate/dothack-decompilation](https://github.com/dothacktranslate/dothack-decompilation)
 - **.hack//Infection (Recompilation)** — [dothacktranslate/dothack-recompilation](https://github.com/dothacktranslate/dothack-recompilation) — *Static recompilation.*
@@ -2225,6 +2227,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Bounce** — [misterjdrg/Bouncer](https://github.com/misterjdrg/Bouncer)
 - **Breath of Fire: Dragon Quarter (BozoEngine)** — [TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp) — *Static recompilation.*
 - **Burnout 3: Takedown (Burn3)** — [UwUCammie/Burn3](https://github.com/UwUCammie/Burn3) — *Static recompilation.*
+- **Burnout 3: Takedown (Burnout 3 Native)** — [u0rhs/burnout3-native](https://github.com/u0rhs/burnout3-native) — *Native port based on the retail decompilation for Windows, Linux and macOS.*
 - **Burnout 3: Takedown (Burnout 3: Takedown - PC port)** — [danielgomesvieira2000/burnout3-pc](https://github.com/danielgomesvieira2000/burnout3-pc) — *Port.*
 - **Burnout 3: Takedown (retail decomp)** — [u0rhs/burnout3-retail-decomp](https://github.com/u0rhs/burnout3-retail-decomp)
 - **Burnout Dominator** — [literalynn/BurnoutDominatorReversed](https://github.com/literalynn/BurnoutDominatorReversed) — *Static recompilation.*
@@ -2255,6 +2258,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Devil May Cry** — [Gui-Tora/dmc-recomp](https://github.com/Gui-Tora/dmc-recomp) — *Static recompilation.*
 - **Devil May Cry 3: Dante's Awakening** — [WadeWinningWilson/dmc3-decomp](https://github.com/WadeWinningWilson/dmc3-decomp)
 - **Devil May Cry 3: Special Edition (Android)** — [sindufha/Devil-may-cry-3-recomp](https://github.com/sindufha/Devil-may-cry-3-recomp) — *Static recompilation.*
+- **Digimon World Data Squad (Recomp)** — [lorransouzaaguiar/Digimon-World-Data-Squad-Recomp](https://github.com/lorransouzaaguiar/Digimon-World-Data-Squad-Recomp) — *Experimental static recompilation of the NTSC-U release for Linux and Windows.*
 - **Dog's Life** — [IWILLCRAFT-M0d/dogcomp](https://github.com/IWILLCRAFT-M0d/dogcomp)
 - **Downhill Domination (downhill-revived)** — [skuza-oss/downhill-revived](https://github.com/skuza-oss/downhill-revived) — *Port.*
 - **DQ8 Recompiled** — [Sinan-Karakaya/DQ8-Recompiled](https://github.com/Sinan-Karakaya/DQ8-Recompiled)
@@ -2905,7 +2909,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Xbox 360
 
-> 📦 **468 projects**
+> 📦 **470 projects**
 
 - **'Splosion Man** — [thefixinhixon/SplosionManRecomp](https://github.com/thefixinhixon/SplosionManRecomp) — *Static recompilation.*
 - **11eyes CrossOver** — [ThePlayer14/project-eleven-recomp](https://github.com/ThePlayer14/project-eleven-recomp) — *Static recompilation.*
@@ -2919,6 +2923,8 @@ A game that shipped on several machines is listed under the version the reposito
 - **After Burner Climax** — [darkuni/afterburner-climax-recomp](https://github.com/darkuni/afterburner-climax-recomp) — *Static recompilation.*
 - **Alice: Madness Returns (alice-nx)** — [adumah/alice-nx](https://github.com/adumah/alice-nx) — *Static recompilation for Nintendo Switch.*
 - **Angry Birds (Re-Hatched Collection)** — [TekRantGaming/angry-birds-re-hatched-collection](https://github.com/TekRantGaming/angry-birds-re-hatched-collection) — *Static recompilation.*
+- **Armored Core 4 (gw2 recompilation)** — [gw2/armored-core-4-recomp](https://github.com/gw2/armored-core-4-recomp) — *Static recompilation of the US Xbox 360 release for Windows.*
+- **Armored Core: For Answer (gw2 recompilation)** — [gw2/armored-core-for-answer-recomp](https://github.com/gw2/armored-core-for-answer-recomp) — *Static recompilation of the US Xbox 360 release for Windows.*
 - **Army of Two** — [nikolaygorb/ArmyOfTwoRecomp](https://github.com/nikolaygorb/ArmyOfTwoRecomp)
 - **Army of Two** — [OpenPortroid/ArmyOfTwoRecompilation](https://github.com/OpenPortroid/ArmyOfTwoRecompilation) — *Static recompilation.*
 - **Army of Two (Recomp)** — [Genesis5500/ArmyOfTwo-Recomp](https://github.com/Genesis5500/ArmyOfTwo-Recomp)
@@ -3593,7 +3599,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PC / DOS
 
-> 📦 **569 projects**
+> 📦 **570 projects**
 
 - **1NSANE (1NSANE Recompiled)** — [AntAir267/1nsane-recompiled](https://github.com/AntAir267/1nsane-recompiled) — *Static recompilation of the Windows game for Linux and Windows. Alpha; requires the GOG release.*
 - **3D Maze** — [x86matthew/Playable3DMaze](https://github.com/x86matthew/Playable3DMaze)
@@ -3928,6 +3934,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **PangYa** — [hsreina/YaPang](https://github.com/hsreina/YaPang)
 - **Peggle Deluxe** — [teampopwork/Thunderball](https://github.com/teampopwork/Thunderball)
 - **PetWings** — [MBaliver/petwings](https://github.com/MBaliver/petwings)
+- **Phantasy Star Online Blue Burst (Android)** — [stiben7/PSOBB-Android-Recomp](https://github.com/stiben7/PSOBB-Android-Recomp) — *Static recompilation of the PC version for Android ARM64.*
 - **Pizza Frenzy** ✦ — [PopCap-Decompilations/PizzaFrenzy-Decompilation](https://github.com/PopCap-Decompilations/PizzaFrenzy-Decompilation)
 - **Pizza Tower** — [femloy/OpenTower](https://github.com/femloy/OpenTower)
 - **Pizza Tower (Pizza-Tower-EXtracted)** — [setupwitch/Pizza-Tower-EXtracted](https://github.com/setupwitch/Pizza-Tower-EXtracted)
@@ -4169,7 +4176,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Mobile
 
-> 📦 **113 projects**
+> 📦 **114 projects**
 
 - **After Burner Climax (PS Vita)** — [Rinnegatamante/afterburner-vita](https://github.com/Rinnegatamante/afterburner-vita) — *Port.*
 - **Age of Speed 2** — [Llamaware/age-of-speed2](https://github.com/Llamaware/age-of-speed2)
@@ -4211,6 +4218,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Dragon Ball Legends** — [GodkuHacking/Dragon-Ball-Legends](https://github.com/GodkuHacking/Dragon-Ball-Legends)
 - **F1 Race (MediaTek)** — [EXL/F1-Race](https://github.com/EXL/F1-Race) — *Port. Inactive or archived.*
 - **Fahrenheit: Indigo Prophecy (PS Vita)** — [Rinnegatamante/fahrenheit-vita](https://github.com/Rinnegatamante/fahrenheit-vita) — *Port.*
+- **Final Fantasy Dimensions (FFDimensions-Recomp)** — [ogdanimal/FFDimensions-Recomp](https://github.com/ogdanimal/FFDimensions-Recomp) — *Native port of the Android release for Windows, Linux, macOS and Android.*
 - **Final Fantasy Dimensions (PS Vita)** — [Rinnegatamante/ffd-vita](https://github.com/Rinnegatamante/ffd-vita) — *Port. Inactive or archived.*
 - **Final Fantasy IV (PS Vita)** — [Rinnegatamante/ff4_vita](https://github.com/Rinnegatamante/ff4_vita) — *Port. Inactive or archived.*
 - **Final Fantasy IV: The After Years (PS Vita)** — [Rinnegatamante/ff4a_vita](https://github.com/Rinnegatamante/ff4a_vita) — *Port. Inactive or archived.*
