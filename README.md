@@ -6,21 +6,21 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4674-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--14-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4681-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--15-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 14, 2026** · **+7 projects**
+> **December 15, 2026** · **+7 projects**
 
-- [Final Fantasy X (FFX Recomp)](https://github.com/Squall1904/ffx-recomp) · PlayStation 2
-- [Mario Party 7 (MP7 Recompiled)](https://github.com/Vyzroh/mp7-recomp) · GameCube
-- [PaRappa the Rapper 2 (Recompiled)](https://github.com/Vyzroh/parappa2-recomp) · PlayStation 2
-- [Sly Cooper: Thieves in Time (ChronoVan)](https://github.com/gotolouco/ChronoVan) · Other
-- [Thousand Arms (Android)](https://github.com/Santolege/ThousandArmsAndroid) · PlayStation
-- [Rush'n Attack (Rush'n Attack Recomp)](https://github.com/geekcom/RushnAttackRecomp) · NES / Famicom
-- [Project Gotham Racing 4 (pgr4-nx)](https://github.com/ChanseyIsTheBest/pgr4-nx) · Xbox 360
+- [Tales of Hearts R (Project Nativ Kit)](https://github.com/joao-rab/tales-of-hearts-r-recomp) · Other
+- [Naruto Shippuden: Ultimate Ninja 5 (rdaoficial)](https://github.com/rdaoficial/ultimateninja5recomp) · PlayStation 2
+- [Bookworm Adventures & Vol. 2 (Android)](https://github.com/eendor/bookworm-adventures-android-recomp) · PC / DOS
+- [Grand Theft Auto: Vice City Stories (Miami Stories Recompiled)](https://github.com/Minty1804/miami-stories-recompiled) · PlayStation 2
+- [Road Rash: Jailbreak (toxicUnicorn)](https://github.com/toxicUnicorn/roadrash-jailbreak-decomp) · PlayStation
+- [Building Panic (Building Panic DX)](https://github.com/Nosperad/building-panic-dx) · PC / DOS
+- [Ridge Racer 6 (Project Crinale)](https://github.com/beatrixzy/Project-Crinale) · Xbox 360
 
 ## How to read this list
 
@@ -49,19 +49,19 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🎮 Sony
 
-[PlayStation](#playstation) <sub>342</sub> · [PlayStation 2](#playstation-2) <sub>273</sub> · [PlayStation 3](#playstation-3) <sub>72</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>47</sub>
+[PlayStation](#playstation) <sub>343</sub> · [PlayStation 2](#playstation-2) <sub>275</sub> · [PlayStation 3](#playstation-3) <sub>72</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>47</sub>
 
 ### 🟢 Microsoft
 
-[Xbox](#xbox) <sub>203</sub> · [Xbox 360](#xbox-360) <sub>472</sub> · [Xbox One](#xbox-one) <sub>1</sub>
+[Xbox](#xbox) <sub>203</sub> · [Xbox 360](#xbox-360) <sub>473</sub> · [Xbox One](#xbox-one) <sub>1</sub>
 
 ### 💻 Computer, mobile, and web
 
-[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>571</sub> · [Mobile](#mobile) <sub>114</sub> · [Web / Flash](#web--flash) <sub>4</sub>
+[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>573</sub> · [Mobile](#mobile) <sub>114</sub> · [Web / Flash](#web--flash) <sub>4</sub>
 
 ### 🕹️ Arcade, other hardware, and tools
 
-[Arcade](#arcade) <sub>89</sub> · [Neo Geo](#neo-geo) <sub>3</sub> · [Atari 2600](#atari-2600) <sub>5</sub> · [Atari Jaguar](#atari-jaguar) <sub>5</sub> · [Atari Lynx](#atari-lynx) <sub>1</sub> · [ColecoVision](#colecovision) <sub>1</sub> · [MSX](#msx) <sub>29</sub> · [3DO](#3do) <sub>1</sub> · [Philips CD-i](#philips-cd-i) <sub>11</sub> · [System software and emulators](#system-software-and-emulators) <sub>36</sub> · [Multiplatform](#multiplatform) <sub>28</sub> · [Other](#other) <sub>43</sub>
+[Arcade](#arcade) <sub>89</sub> · [Neo Geo](#neo-geo) <sub>3</sub> · [Atari 2600](#atari-2600) <sub>5</sub> · [Atari Jaguar](#atari-jaguar) <sub>5</sub> · [Atari Lynx](#atari-lynx) <sub>1</sub> · [ColecoVision](#colecovision) <sub>1</sub> · [MSX](#msx) <sub>29</sub> · [3DO](#3do) <sub>1</sub> · [Philips CD-i](#philips-cd-i) <sub>11</sub> · [System software and emulators](#system-software-and-emulators) <sub>36</sub> · [Multiplatform](#multiplatform) <sub>28</sub> · [Other](#other) <sub>44</sub>
 
 ### 🧩 Open engines & source ports
 
@@ -1867,7 +1867,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation
 
-> 📦 **342 projects**
+> 📦 **343 projects**
 
 - **Ace Combat 3** — [sal063/Ace-Combat-3-static-recompilation](https://github.com/sal063/Ace-Combat-3-static-recompilation)
 - **Ace Combat 3: Electrosphere** — [alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp](https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp)
@@ -2105,6 +2105,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Ridge Racer Type 4 (decomp)** — [khasinski/ridge-racer-type-4-decomp](https://github.com/khasinski/ridge-racer-type-4-decomp)
 - **Ridge Racer Type 4 (PC)** — [khasinski/ridge-racer-type-4-pc](https://github.com/khasinski/ridge-racer-type-4-pc) — *Port.*
 - **Road Rash: Jailbreak** — [Hotwire114/jailbreak-recomp](https://github.com/Hotwire114/jailbreak-recomp) — *Static recompilation.*
+- **Road Rash: Jailbreak (toxicUnicorn)** — [toxicUnicorn/roadrash-jailbreak-decomp](https://github.com/toxicUnicorn/roadrash-jailbreak-decomp) — *Matching decompilation of the US PlayStation release and native Windows port.*
 - **Rockman Dash** — [Rainchus/RockmanDash-Recompiled](https://github.com/Rainchus/RockmanDash-Recompiled) — *Static recompilation.*
 - **Roll Away** — [Bitsandbreakpoints/roll-away-psx-pc-recomp](https://github.com/Bitsandbreakpoints/roll-away-psx-pc-recomp) — *Static recompilation.*
 - **Samurai Shodown: Warriors Rage** — [omegakatana92/Samuai-Shodown-Warriors-Rage-Recomp](https://github.com/omegakatana92/Samuai-Shodown-Warriors-Rage-Recomp) — *Static recompilation.*
@@ -2216,7 +2217,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 2
 
-> 📦 **273 projects**
+> 📦 **275 projects**
 
 - **.hack//IMOQ** ✦ — [dothacktranslate/dothack-decompilation](https://github.com/dothacktranslate/dothack-decompilation)
 - **.hack//Infection (Recompilation)** — [dothacktranslate/dothack-recompilation](https://github.com/dothacktranslate/dothack-recompilation) — *Static recompilation.*
@@ -2315,6 +2316,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Gran Turismo 4 (gt4-native)** — [gustavocanepa/gt4-native](https://github.com/gustavocanepa/gt4-native) — *Port.*
 - **Gran Turismo 4 (gt4-staticrecomp)** — [moesuito/gt4-staticrecomp](https://github.com/moesuito/gt4-staticrecomp) — *Static recompilation.*
 - **Grand Theft Auto: Vice City Stories** — [gothamor/gta-vcs-recomp](https://github.com/gothamor/gta-vcs-recomp) — *Static recompilation.*
+- **Grand Theft Auto: Vice City Stories (Miami Stories Recompiled)** — [Minty1804/miami-stories-recompiled](https://github.com/Minty1804/miami-stories-recompiled) — *Fork of gta-vcs-recomp with extended draw distance and other enhancements.*
 - **Grandia III** — [GranasSabre/Grandia3-PC](https://github.com/GranasSabre/Grandia3-PC) — *Static recompilation.*
 - **Guilty Gear X Plus** — [WistfulHopes/ggx](https://github.com/WistfulHopes/ggx)
 - **Guitar Hero Encore: Rocks the 80s** — [Diegots123/GH80sRecomp-GHDS](https://github.com/Diegots123/GH80sRecomp-GHDS) — *Static recompilation.*
@@ -2354,6 +2356,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Monster Hunter 2 (Dos)** — [Batenkaitos-dev/mh2-decomp](https://github.com/Batenkaitos-dev/mh2-decomp)
 - **Mortal Kombat: Deception** — [ShulkMaster/mk-deception](https://github.com/ShulkMaster/mk-deception)
 - **Naruto Shippuden: Ultimate Ninja 5** — [MiguelQueiroz010/Decomp-no-Me-UN5Decomp](https://github.com/MiguelQueiroz010/Decomp-no-Me-UN5Decomp)
+- **Naruto Shippuden: Ultimate Ninja 5 (rdaoficial)** — [rdaoficial/ultimateninja5recomp](https://github.com/rdaoficial/ultimateninja5recomp) — *Windows x64 prototype for the European PS2 release.*
 - **The Nightmare Before Christmas: Oogie's Revenge** — [Pallypots/ProjectOogie](https://github.com/Pallypots/ProjectOogie) — *Static recompilation.*
 - **The Nightmare of Druaga** — [darkuni/nightmare-druaga-recomp](https://github.com/darkuni/nightmare-druaga-recomp) — *Static recompilation.*
 - **Nocturne** — [NearlyTRex/NocturneDecomp](https://github.com/NearlyTRex/NocturneDecomp)
@@ -2919,7 +2922,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Xbox 360
 
-> 📦 **472 projects**
+> 📦 **473 projects**
 
 - **'Splosion Man** — [thefixinhixon/SplosionManRecomp](https://github.com/thefixinhixon/SplosionManRecomp) — *Static recompilation.*
 - **11eyes CrossOver** — [ThePlayer14/project-eleven-recomp](https://github.com/ThePlayer14/project-eleven-recomp) — *Static recompilation.*
@@ -3256,6 +3259,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Resident Evil Code: Veronica (VeronicaRecomp)** — [psxrestore/VeronicaRecomp](https://github.com/psxrestore/VeronicaRecomp) — *Static recompilation.*
 - **Ridge Racer 6** — [Sirhalo23/RidgeRacer6-Recompilation](https://github.com/Sirhalo23/RidgeRacer6-Recompilation) — *Static recompilation.*
 - **Ridge Racer 6** — [Alex842023/alex842023.github.io](https://github.com/Alex842023/alex842023.github.io) — *Static recompilation.*
+- **Ridge Racer 6 (Project Crinale)** — [beatrixzy/Project-Crinale](https://github.com/beatrixzy/Project-Crinale) — *PC static recompilation project.*
 - **Ridge Racer 6 (Switch, rr6-nx)** — [ChanseyIsTheBest/rr6-nx](https://github.com/ChanseyIsTheBest/rr6-nx) — *Static recompilation.*
 - **Rock Band 3 (Xbox 360)** — [ihatecompvir/band3_recomp](https://github.com/ihatecompvir/band3_recomp)
 - **Rock Band Blitz (rock-band-blitz-recomp)** — [Jacxpearce/rock-band-blitz-recomp](https://github.com/Jacxpearce/rock-band-blitz-recomp) — *Static recompilation project.*
@@ -3611,7 +3615,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PC / DOS
 
-> 📦 **571 projects**
+> 📦 **573 projects**
 
 - **1NSANE (1NSANE Recompiled)** — [AntAir267/1nsane-recompiled](https://github.com/AntAir267/1nsane-recompiled) — *Static recompilation of the Windows game for Linux and Windows. Alpha; requires the GOG release.*
 - **3D Maze** — [x86matthew/Playable3DMaze](https://github.com/x86matthew/Playable3DMaze)
@@ -3656,10 +3660,12 @@ A game that shipped on several machines is listed under the version the reposito
 - **BloodBorne for Windows** — [Supermedo/bloodborne_pc](https://github.com/Supermedo/bloodborne_pc)
 - **Bloons TD 5** — [NKHook/BTD5-Decomp](https://github.com/NKHook/BTD5-Decomp)
 - **BookStory** — [xraymemory/bookstory-en](https://github.com/xraymemory/bookstory-en) — *Inactive or archived.*
+- **Bookworm Adventures & Vol. 2 (Android)** — [eendor/bookworm-adventures-android-recomp](https://github.com/eendor/bookworm-adventures-android-recomp) — *Android ARM64 static recompilation with both volumes in one app.*
 - **Boss Rally** — [jeff-strutb/brally](https://github.com/jeff-strutb/brally)
 - **Buckshot Roulette** — [uncreativeCultist/buckshot-decomp-public](https://github.com/uncreativeCultist/buckshot-decomp-public)
 - **Buckshot Roulette** — [uncreativeCultist/buckshot-decomp-private](https://github.com/uncreativeCultist/buckshot-decomp-private)
 - **Bud Tucker in Double Trouble (DoubleTroubleRecomp)** — [Linkatplug/DoubleTroubleRecomp](https://github.com/Linkatplug/DoubleTroubleRecomp) — *Static recompilation of the DOS game to C for Windows and Linux.*
+- **Building Panic (Building Panic DX)** — [Nosperad/building-panic-dx](https://github.com/Nosperad/building-panic-dx) — *Partial decompilation and enhanced port of the 2001 Windows game.*
 - **Caesar II (caesar2-port)** — [second-impressions/caesar2-port](https://github.com/second-impressions/caesar2-port) — *Port.*
 - **Call of Duty (1.5, Android)** — [Dr3amyBerry/callofrecomp](https://github.com/Dr3amyBerry/callofrecomp) — *Static recompilation.*
 - **Call of Duty: Black Ops II** — [lizardpeter/black-ops-2-decomp](https://github.com/lizardpeter/black-ops-2-decomp)
@@ -4611,7 +4617,7 @@ These repositories cover more than one release, so they are not filed under a si
 
 ## Other
 
-> 📦 **43 projects**
+> 📦 **44 projects**
 
 The target hardware was not clear from the repository. They are listed here instead of being guessed.
 
@@ -4650,6 +4656,7 @@ The target hardware was not clear from the repository. They are listed here inst
 - **Sonic the Hedgehog Pocket Adventure (spa-decomp)** — [cheviman/spa-decomp](https://github.com/cheviman/spa-decomp) — *Work-in-progress C decompilation of the Neo Geo Pocket Color game.*
 - **Sonic X (LeapFrog Leapster)** — [IamMrUnemployed/sonic-x-leapster-pc](https://github.com/IamMrUnemployed/sonic-x-leapster-pc) — *Static recompilation.*
 - **Sonic X (Leapster)** — [Iso-Kilo/Sonic-X-Leapster-Decompilation](https://github.com/Iso-Kilo/Sonic-X-Leapster-Decompilation) — *Inactive or archived.*
+- **Tales of Hearts R (Project Nativ Kit)** — [joao-rab/tales-of-hearts-r-recomp](https://github.com/joao-rab/tales-of-hearts-r-recomp) — *Native PC build project for the US PS Vita release.*
 - **Top Spin 4** — [g-guthrie/topspin4-decomp](https://github.com/g-guthrie/topspin4-decomp) — *Target platform not stated in the repository.*
 - **TwinBee PARADISE in Donburi Shima** — [Jhuyghue/donburi-recomp](https://github.com/Jhuyghue/donburi-recomp) — *Static recompilation.*
 - **Ultima 7 Decomp** — [Kitrinx/Ultima7_Decomp](https://github.com/Kitrinx/Ultima7_Decomp)
