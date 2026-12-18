@@ -6,21 +6,22 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4695-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--16-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4703-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--18-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 16, 2026** · **+7 projects**
+> **December 18, 2026** · **+8 projects**
 
-- [BioShock Remastered (BioShock Legacy)](https://github.com/bmbowdish/BioShockLegacy-Recomp) · PC / DOS
-- [Pro Evolution Soccer 2013 (pes13-nx)](https://github.com/Erikssen04/pes13-nx) · Xbox 360
-- [Scarface: The World Is Yours (scarfacenx)](https://github.com/VadimVF2312/scarface-nx) · Xbox
-- [Resident Evil: Degeneration (PSP Edition)](https://github.com/GIRITO08/RED-PSP-Port) · Mobile
-- [Super Street Fighter II Turbo (Rust rewrite)](https://github.com/DabDavis/ssf2t-rust) · Arcade
-- [Metal Gear Solid: Integral (mgs1port)](https://github.com/Otacon-spec/mgs1port) · PlayStation
-- [The Treasures of Montezuma (montezuma-recomp)](https://github.com/kero990/montezuma-recomp) · PC / DOS
+- [Tekken 5 (Native Recomp)](https://github.com/Isaaki87/Tekken5NativeRecomp) · PlayStation 2
+- [Golden Sun (GoldenSunRecomp)](https://github.com/Spacekillerz/GoldenSunRecomp) · Game Boy Advance
+- [Tenchu: Return from Darkness (matching decompilation)](https://github.com/Fuuzetsu/tenchu-3-decomp) · Xbox
+- [Final Fantasy Pixel Remaster (FFPR Recomp)](https://github.com/ElKiro1311/ffpr-recompiled) · PC / DOS
+- [Gran Turismo 5 Prologue (native PC port)](https://github.com/TYFALY/gt5p-native-port) · PlayStation 3
+- [Battlefield 2 (ReBF2)](https://github.com/MapleRecompile/ReBF2) · PC / DOS
+- [SSX 3 (therealparmesh browser edition)](https://github.com/therealparmesh/ssx3) · PlayStation 2
+- [Snatcher (Rust WebAssembly port)](https://github.com/lexmarcos/snatcher-wasm-port) · Sega CD
 
 ## How to read this list
 
@@ -41,23 +42,23 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🍄 Nintendo
 
-[NES / Famicom](#nes--famicom) <sub>114</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>380</sub> · [GameCube](#gamecube) <sub>197</sub> · [Wii](#wii) <sub>114</sub> · [Wii U](#wii-u) <sub>29</sub> · [Nintendo Switch](#nintendo-switch) <sub>158</sub> · [Game Boy](#game-boy) <sub>74</sub> · [Game Boy Color](#game-boy-color) <sub>54</sub> · [Game Boy Advance](#game-boy-advance) <sub>136</sub> · [Nintendo DS](#nintendo-ds) <sub>92</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>40</sub> · [Virtual Boy](#virtual-boy) <sub>5</sub>
+[NES / Famicom](#nes--famicom) <sub>114</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>380</sub> · [GameCube](#gamecube) <sub>197</sub> · [Wii](#wii) <sub>114</sub> · [Wii U](#wii-u) <sub>29</sub> · [Nintendo Switch](#nintendo-switch) <sub>158</sub> · [Game Boy](#game-boy) <sub>74</sub> · [Game Boy Color](#game-boy-color) <sub>54</sub> · [Game Boy Advance](#game-boy-advance) <sub>137</sub> · [Nintendo DS](#nintendo-ds) <sub>92</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>40</sub> · [Virtual Boy](#virtual-boy) <sub>5</sub>
 
 ### 🔵 Sega
 
-[Master System](#master-system) <sub>6</sub> · [Sega Genesis / Mega Drive](#sega-genesis--mega-drive) <sub>58</sub> · [Game Gear](#game-gear) <sub>3</sub> · [Sega 32X](#sega-32x) <sub>2</sub> · [Sega CD](#sega-cd) <sub>6</sub> · [Sega Saturn](#sega-saturn) <sub>9</sub> · [Dreamcast](#dreamcast) <sub>27</sub>
+[Master System](#master-system) <sub>6</sub> · [Sega Genesis / Mega Drive](#sega-genesis--mega-drive) <sub>58</sub> · [Game Gear](#game-gear) <sub>3</sub> · [Sega 32X](#sega-32x) <sub>2</sub> · [Sega CD](#sega-cd) <sub>7</sub> · [Sega Saturn](#sega-saturn) <sub>9</sub> · [Dreamcast](#dreamcast) <sub>27</sub>
 
 ### 🎮 Sony
 
-[PlayStation](#playstation) <sub>344</sub> · [PlayStation 2](#playstation-2) <sub>277</sub> · [PlayStation 3](#playstation-3) <sub>72</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>47</sub>
+[PlayStation](#playstation) <sub>344</sub> · [PlayStation 2](#playstation-2) <sub>279</sub> · [PlayStation 3](#playstation-3) <sub>73</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>47</sub>
 
 ### 🟢 Microsoft
 
-[Xbox](#xbox) <sub>205</sub> · [Xbox 360](#xbox-360) <sub>475</sub> · [Xbox One](#xbox-one) <sub>1</sub>
+[Xbox](#xbox) <sub>206</sub> · [Xbox 360](#xbox-360) <sub>475</sub> · [Xbox One](#xbox-one) <sub>1</sub>
 
 ### 💻 Computer, mobile, and web
 
-[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>577</sub> · [Mobile](#mobile) <sub>115</sub> · [Web / Flash](#web--flash) <sub>4</sub>
+[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>579</sub> · [Mobile](#mobile) <sub>115</sub> · [Web / Flash](#web--flash) <sub>4</sub>
 
 ### 🕹️ Arcade, other hardware, and tools
 
@@ -1407,7 +1408,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Game Boy Advance
 
-> 📦 **136 projects**
+> 📦 **137 projects**
 
 - **Advance Wars** — [ketsuban/advancewars](https://github.com/ketsuban/advancewars) — *Inactive or archived.*
 - **Advance Wars 2: Black Hole Rising** — [Eebit/aw2bhr](https://github.com/Eebit/aw2bhr)
@@ -1445,6 +1446,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Golden Sun** — [gsret/goldensun](https://github.com/gsret/goldensun)
 - **Golden Sun (alchemy)** — [PascalPixel/alchemy](https://github.com/PascalPixel/alchemy)
 - **Golden Sun (Android)** — [wootbeer/gsrandroid](https://github.com/wootbeer/gsrandroid) — *Static recompilation.*
+- **Golden Sun (GoldenSunRecomp)** — [Spacekillerz/GoldenSunRecomp](https://github.com/Spacekillerz/GoldenSunRecomp) — *Experimental static recompilation for Linux, Steam Deck and Windows.*
 - **Golden Sun (GSRecomp (Golden Sun Recompiled))** — [Shmargus/GSRecomp](https://github.com/Shmargus/GSRecomp) — *Static recompilation.*
 - **Golden Sun: The Broken Seal** — [Coaltergeist/goldensun-decomp](https://github.com/Coaltergeist/goldensun-decomp)
 - **Grand Theft Auto Advance (AdvanceLiberty-Enhanced)** — [AnriTool/AdvanceLiberty-Enhanced](https://github.com/AnriTool/AdvanceLiberty-Enhanced) — *Port.*
@@ -1805,10 +1807,11 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Sega CD
 
-> 📦 **6 projects**
+> 📦 **7 projects**
 
 - **Shining Force CD** — [ShiningForceCentral/SFCDDISASM](https://github.com/ShiningForceCentral/SFCDDISASM)
 - **Snatcher** — [bgyss/snatcher-port](https://github.com/bgyss/snatcher-port) — *Port.*
+- **Snatcher (Rust WebAssembly port)** — [lexmarcos/snatcher-wasm-port](https://github.com/lexmarcos/snatcher-wasm-port) — *Rust engine reimplementation for the US Sega CD disc.*
 - **Snatcher (sega-cd-recomp)** — [darkuni/Snatcher-sega-cd-recomp](https://github.com/darkuni/Snatcher-sega-cd-recomp) — *Static recompilation.*
 - **Sonic CD (Little Planet)** — [carlosrmz009/littleplanet](https://github.com/carlosrmz009/littleplanet) — *Static recompilation.*
 - **Sonic CD (Little Planet)** — [carl0srmz/littleplanet](https://github.com/carl0srmz/littleplanet) — *Static recompilation.*
@@ -2219,7 +2222,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 2
 
-> 📦 **277 projects**
+> 📦 **279 projects**
 
 - **.hack//IMOQ** ✦ — [dothacktranslate/dothack-decompilation](https://github.com/dothacktranslate/dothack-decompilation)
 - **.hack//Infection (Recompilation)** — [dothacktranslate/dothack-recompilation](https://github.com/dothacktranslate/dothack-recompilation) — *Static recompilation.*
@@ -2455,6 +2458,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **SSX** — [ssxdecomp/ssx](https://github.com/ssxdecomp/ssx)
 - **SSX 3** — [ssxdecomp/ssx3](https://github.com/ssxdecomp/ssx3)
 - **SSX 3 (ssx3-decomp)** — [andersfischernielsen/ssx3-decomp](https://github.com/andersfischernielsen/ssx3-decomp)
+- **SSX 3 (therealparmesh browser edition)** — [therealparmesh/ssx3](https://github.com/therealparmesh/ssx3) — *Static recompilation of the US PS2 release for a locally built WebGPU player.*
 - **SSX Tricky** — [ssxdecomp/ssxdvd](https://github.com/ssxdecomp/ssxdvd)
 - **SSX Tricky (ssxtricky)** — [ssxdecomp/ssxtricky](https://github.com/ssxdecomp/ssxtricky)
 - **Star Ocean: Till the End of Time** — [celophi/so3-decomp](https://github.com/celophi/so3-decomp)
@@ -2465,6 +2469,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Syphon Filter: The Omega Strain** — [zm2283145/syphon-filter-omega-strain-decomp](https://github.com/zm2283145/syphon-filter-omega-strain-decomp)
 - **Syphon Filter: The Omega Strain** — [zm2283145/syphon-filter-omega-strain-playtest](https://github.com/zm2283145/syphon-filter-omega-strain-playtest) — *Port.*
 - **Tak 2: The Staff of Dreams** — [liam02k/tak2](https://github.com/liam02k/tak2)
+- **Tekken 5 (Native Recomp)** — [Isaaki87/Tekken5NativeRecomp](https://github.com/Isaaki87/Tekken5NativeRecomp) — *Technical preview for Windows based on the PAL release.*
 - **TimeSplitters** — [GTTeancum/Timesplitters](https://github.com/GTTeancum/Timesplitters) — *Static recompilation.*
 - **TimeSplitters 2** — [Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck](https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck) — *Static recompilation.*
 - **TimeSplitters 2 (Linux)** — [Destinity13/TimeSplitters-2-Native-Linux-Recomp](https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp) — *Static recompilation.*
@@ -2503,7 +2508,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 3
 
-> 📦 **72 projects**
+> 📦 **73 projects**
 
 - **3D Dot Game Heroes (Cubic.Heroes)** — [irnutsmurt/Cubic.Heroes](https://github.com/irnutsmurt/Cubic.Heroes) — *Static recompilation for Windows and Linux. Beta.*
 - **Armored Core 4 (AC4-Port)** — [SulphurS16/AC4-Port](https://github.com/SulphurS16/AC4-Port) — *Port.*
@@ -2533,6 +2538,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **God of War: Ascension (otavix010)** — [otavix010/gow-ascension-pc](https://github.com/otavix010/gow-ascension-pc) — *Static recompilation.*
 - **God of War: Ascension (YJuDeAd)** — [YJuDeAd/gow-ascension-pc-port](https://github.com/YJuDeAd/gow-ascension-pc-port) — *Static recompilation.*
 - **Gran Turismo 5 Prologue** — [sp00nznet/GT5P](https://github.com/sp00nznet/GT5P) — *Static recompilation.*
+- **Gran Turismo 5 Prologue (native PC port)** — [TYFALY/gt5p-native-port](https://github.com/TYFALY/gt5p-native-port) — *Experimental static recompilation of the European PS3 release for Windows.*
 - **Gran Turismo 5 Prologue (Tourline Prologue)** — [mathewdouglas/Tourline-Prologue](https://github.com/mathewdouglas/Tourline-Prologue) — *Static recompilation.*
 - **Gran Turismo 6 (Gran Turismo 6 PC)** — [Mabec-games/Gran-Turismo-6-PC](https://github.com/Mabec-games/Gran-Turismo-6-PC) — *Port.*
 - **Gran Turismo 6 (Project Grand Tourer Advanced)** — [PrimeTimerer/Project-Grand-Tourer-Advanced](https://github.com/PrimeTimerer/Project-Grand-Tourer-Advanced) — *Static recompilation.*
@@ -2716,7 +2722,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Xbox
 
-> 📦 **205 projects**
+> 📦 **206 projects**
 
 - **007: Agent Under Fire (XBE Recomp)** — [hk21x/007-agentunderfire-recomp](https://github.com/hk21x/007-agentunderfire-recomp) — *Static recompilation.*
 - **007: Everything or Nothing (XBE Recomp)** — [hk21x/007eon-recomp](https://github.com/hk21x/007eon-recomp) — *Static recompilation.*
@@ -2897,6 +2903,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **StarCraft: Ghost** — [aknavj/scghost-recomp](https://github.com/aknavj/scghost-recomp) — *Static recompilation.*
 - **Super Monkey Ball Deluxe** — [timftw21/smbd-recompilation](https://github.com/timftw21/smbd-recompilation) — *Static recompilation.*
 - **Tenchu: Return from Darkness** — [Llamapixels/TenchuRFDRecomp](https://github.com/Llamapixels/TenchuRFDRecomp) — *Static recompilation.*
+- **Tenchu: Return from Darkness (matching decompilation)** — [Fuuzetsu/tenchu-3-decomp](https://github.com/Fuuzetsu/tenchu-3-decomp) — *Matching C++ decompilation of the retail Xbox release.*
 - **Tiger Woods PGA Tour 2004** — [projectedan/TigerWoods2004-XBE-Recomp](https://github.com/projectedan/TigerWoods2004-XBE-Recomp) — *Static recompilation.*
 - **TimeSplitters 2** — [phobos665/split2-recomp](https://github.com/phobos665/split2-recomp) — *Static recompilation.*
 - **TimeSplitters: Future Perfect** — [TheDoffman/timesplitters-future-perfect-pc](https://github.com/TheDoffman/timesplitters-future-perfect-pc) — *Port.*
@@ -3623,7 +3630,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PC / DOS
 
-> 📦 **577 projects**
+> 📦 **579 projects**
 
 - **1NSANE (1NSANE Recompiled)** — [AntAir267/1nsane-recompiled](https://github.com/AntAir267/1nsane-recompiled) — *Static recompilation of the Windows game for Linux and Windows. Alpha; requires the GOG release.*
 - **3D Maze** — [x86matthew/Playable3DMaze](https://github.com/x86matthew/Playable3DMaze)
@@ -3651,6 +3658,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Batman: Arkham City GOTY (Android)** — [Plastiquewind/BatmanArkhamCityRecomp](https://github.com/Plastiquewind/BatmanArkhamCityRecomp) — *Work-in-progress static recompilation of the Steam version for Android ARM64.*
 - **Batman: Arkham Origins (Apple Silicon port)** — [L0nkC/arkham-origins-mac](https://github.com/L0nkC/arkham-origins-mac) — *Static recompilation of the Windows release for Apple Silicon.*
 - **Battlefield 2** — [kiwidoggie/breadflowerdos](https://github.com/kiwidoggie/breadflowerdos)
+- **Battlefield 2 (ReBF2)** — [MapleRecompile/ReBF2](https://github.com/MapleRecompile/ReBF2) — *Static recompilation to WebAssembly with a local WebGPU player.*
 - **BattleTech: The Crescent Hawk's Inception** — [Elthial/Reko-Btech](https://github.com/Elthial/Reko-Btech) — *Inactive or archived.*
 - **Beasts and Bumpkins** — [JonMagon/BBTools](https://github.com/JonMagon/BBTools)
 - **Bedlam 2: Absolute Bedlam** — [8street/Bedlam2](https://github.com/8street/Bedlam2) — *Inactive or archived.*
@@ -3783,6 +3791,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Ferrari Virtual Race** — [BlackLineInteractive/FerrariVirtualRace-MacOS-Port](https://github.com/BlackLineInteractive/FerrariVirtualRace-MacOS-Port) — *Static recompilation.*
 - **FEZ** — [dptug/FEZ](https://github.com/dptug/FEZ) — *Inactive or archived.*
 - **Final Doom (PSXFINALDOOM-RE)** — [Erick194/PSXFINALDOOM-RE](https://github.com/Erick194/PSXFINALDOOM-RE)
+- **Final Fantasy Pixel Remaster (FFPR Recomp)** — [ElKiro1311/ffpr-recompiled](https://github.com/ElKiro1311/ffpr-recompiled) — *Android ARM64 recompilation of the six Steam versions.*
 - **Final Fantasy VII (Android)** — [bhuiyah/ff7-recomp-android](https://github.com/bhuiyah/ff7-recomp-android) — *Static recompilation.*
 - **Final Fantasy VII (ff7-pc-decomp)** — [dudhasch/ff7-pc-decomp](https://github.com/dudhasch/ff7-pc-decomp)
 - **Final Fantasy XI** — [rubymatrix/xi-on-anything](https://github.com/rubymatrix/xi-on-anything) — *Static recompilation.*
