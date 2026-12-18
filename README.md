@@ -6,7 +6,7 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4703-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--18-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4712-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--18-555?style=for-the-badge)
 
 </div>
 
@@ -50,7 +50,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🎮 Sony
 
-[PlayStation](#playstation) <sub>344</sub> · [PlayStation 2](#playstation-2) <sub>279</sub> · [PlayStation 3](#playstation-3) <sub>73</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>47</sub>
+[PlayStation](#playstation) <sub>344</sub> · [PlayStation 2](#playstation-2) <sub>288</sub> · [PlayStation 3](#playstation-3) <sub>73</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>47</sub>
 
 ### 🟢 Microsoft
 
@@ -2222,7 +2222,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 2
 
-> 📦 **279 projects**
+> 📦 **288 projects**
 
 - **.hack//IMOQ** ✦ — [dothacktranslate/dothack-decompilation](https://github.com/dothacktranslate/dothack-decompilation)
 - **.hack//Infection (Recompilation)** — [dothacktranslate/dothack-recompilation](https://github.com/dothacktranslate/dothack-recompilation) — *Static recompilation.*
@@ -2239,6 +2239,8 @@ A game that shipped on several machines is listed under the version the reposito
 - **Biohazard Outbreak / Biohazard Outbreak File 2** — [GalaxyNostalgia/Outbreak-decomp](https://github.com/GalaxyNostalgia/Outbreak-decomp)
 - **BLACK (BLACK Web)** — [GuiSilva011/black-web](https://github.com/GuiSilva011/black-web) — *WebAssembly static recompilation. Requires original game files and a local build.*
 - **Bounce** — [misterjdrg/Bouncer](https://github.com/misterjdrg/Bouncer)
+- **R: Racing Evolution** — [PipeKnight/r-racing-evolution](https://github.com/PipeKnight/r-racing-evolution) — *AI-assisted recompilation using ps2-native-recomp.*
+- **Sega Rally 2006** — [PipeKnight/sega-rally-2006](https://github.com/PipeKnight/sega-rally-2006) — *AI-assisted recompilation using ps2-native-recomp.*
 - **The Bouncer (Recompiled)** — [ZacheerKour/TheBouncerRecomp](https://github.com/ZacheerKour/TheBouncerRecomp) — *Native Windows static recompilation of the US release.*
 - **Breath of Fire: Dragon Quarter (BozoEngine)** — [TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp) — *Static recompilation.*
 - **Burnout 3: Takedown (Burn3)** — [UwUCammie/Burn3](https://github.com/UwUCammie/Burn3) — *Static recompilation.*
@@ -2473,6 +2475,12 @@ A game that shipped on several machines is listed under the version the reposito
 - **TimeSplitters** — [GTTeancum/Timesplitters](https://github.com/GTTeancum/Timesplitters) — *Static recompilation.*
 - **TimeSplitters 2** — [Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck](https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck) — *Static recompilation.*
 - **TimeSplitters 2 (Linux)** — [Destinity13/TimeSplitters-2-Native-Linux-Recomp](https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp) — *Static recompilation.*
+- **TOCA Race Driver 2** — [PipeKnight/toca-race-driver-2](https://github.com/PipeKnight/toca-race-driver-2) — *AI-assisted recompilation using ps2-native-recomp.*
+- **TOCA Race Driver 3** — [PipeKnight/toca-race-driver-3](https://github.com/PipeKnight/toca-race-driver-3) — *AI-assisted recompilation using ps2-native-recomp.*
+- **Tokyo Xtreme Racer 3** — [PipeKnight/tokyo-xtreme-racer-3](https://github.com/PipeKnight/tokyo-xtreme-racer-3) — *AI-assisted recompilation using ps2-native-recomp.*
+- **Tokyo Xtreme Racer Drift** — [PipeKnight/tokyo-xtreme-racer-drift](https://github.com/PipeKnight/tokyo-xtreme-racer-drift) — *AI-assisted recompilation using ps2-native-recomp.*
+- **Tokyo Xtreme Racer Drift 2** — [PipeKnight/tokyo-xtreme-racer-drift-2](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2) — *AI-assisted recompilation using ps2-native-recomp.*
+- **Tokyo Xtreme Racer Zero** — [PipeKnight/tokyo-xtreme-racer-zero](https://github.com/PipeKnight/tokyo-xtreme-racer-zero) — *AI-assisted recompilation using ps2-native-recomp.*
 - **Tom and Jerry in War of the Whiskers (wotwdecomp)** — [cohaereo/wotwdecomp](https://github.com/cohaereo/wotwdecomp) — *Inactive or archived.*
 - **Tomb Raider: Legend** — [TheIndra55/cdcEngine](https://github.com/TheIndra55/cdcEngine)
 - **Tony Hawk's Underground (thug-decomp)** — [andrewnakas/thug-decomp](https://github.com/andrewnakas/thug-decomp)
@@ -2490,6 +2498,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Vampire Night (recomp)** — [Xive080/project-stake-recomp](https://github.com/Xive080/project-stake-recomp) — *Static recompilation.*
 - **War of the Monsters** — [yanm1103/War_of_the_Monsters_recomp](https://github.com/yanm1103/War_of_the_Monsters_recomp) — *Static recompilation.*
 - **Way of the Samurai 2** — [acklavidian/decomp_wots2](https://github.com/acklavidian/decomp_wots2)
+- **WRC: Rally Evolved** — [PipeKnight/wrc-rally-evolved](https://github.com/PipeKnight/wrc-rally-evolved) — *AI-assisted recompilation using ps2-native-recomp.*
 - **WWE SmackDown! Here Comes the Pain** — [BigDaddyJRich/hctp-recomp](https://github.com/BigDaddyJRich/hctp-recomp) — *Static recompilation.*
 - **Xenosaga Episode 1 - Der Wille zur Macht** — [squareman/xenosaga](https://github.com/squareman/xenosaga)
 - **Xenosaga Episode I: Der Wille zur Macht** — [OpokXeno/xsg-i-decomp](https://github.com/OpokXeno/xsg-i-decomp)
