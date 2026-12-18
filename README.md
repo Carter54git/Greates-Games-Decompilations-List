@@ -6,22 +6,29 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4703-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--18-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4718-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--18-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 18, 2026** · **+8 projects**
+> **December 18, 2026** · **+15 projects**
 
-- [Tekken 5 (Native Recomp)](https://github.com/Isaaki87/Tekken5NativeRecomp) · PlayStation 2
-- [Golden Sun (GoldenSunRecomp)](https://github.com/Spacekillerz/GoldenSunRecomp) · Game Boy Advance
-- [Tenchu: Return from Darkness (matching decompilation)](https://github.com/Fuuzetsu/tenchu-3-decomp) · Xbox
-- [Final Fantasy Pixel Remaster (FFPR Recomp)](https://github.com/ElKiro1311/ffpr-recompiled) · PC / DOS
-- [Gran Turismo 5 Prologue (native PC port)](https://github.com/TYFALY/gt5p-native-port) · PlayStation 3
-- [Battlefield 2 (ReBF2)](https://github.com/MapleRecompile/ReBF2) · PC / DOS
-- [SSX 3 (therealparmesh browser edition)](https://github.com/therealparmesh/ssx3) · PlayStation 2
-- [Snatcher (Rust WebAssembly port)](https://github.com/lexmarcos/snatcher-wasm-port) · Sega CD
+- [Screamer 2 (Screamer 2 Recomp)](https://github.com/framerateuk/screamer2-recomp) · PC / DOS
+- [Shrek SuperSlam (Shrek SuperSlam Recomp)](https://github.com/unbalanced69/ShrekSuperSlamRecomp) · PlayStation 2
+- [Armored Core 2: Another Age (Deimos)](https://github.com/Zexyen/Deimos) · PlayStation 2
+- [Tokyo Jungle (Tokyo Jungle for Linux)](https://github.com/kannibalk1w1/TokyoJungle-Linux) · PlayStation 3
+- [World of Goo (World of Goo Recomp)](https://github.com/NoxiousGit/WorldOfGoo-Recomp) · Mobile
+- [Mario Kart Arcade GP DX (source reconstruction)](https://github.com/mitch030504/mariokartdx-decomp) · Arcade
+- [R: Racing Evolution (PipeKnight Recomp)](https://github.com/PipeKnight/r-racing-evolution) · PlayStation 2
+- [Sega Rally 2006 (PipeKnight Recomp)](https://github.com/PipeKnight/sega-rally-2006) · PlayStation 2
+- [TOCA Race Driver 2 (PipeKnight Recomp)](https://github.com/PipeKnight/toca-race-driver-2) · PlayStation 2
+- [TOCA Race Driver 3 (PipeKnight Recomp)](https://github.com/PipeKnight/toca-race-driver-3) · PlayStation 2
+- [Tokyo Xtreme Racer 3 (PipeKnight Recomp)](https://github.com/PipeKnight/tokyo-xtreme-racer-3) · PlayStation 2
+- [Tokyo Xtreme Racer Drift (PipeKnight Recomp)](https://github.com/PipeKnight/tokyo-xtreme-racer-drift) · PlayStation 2
+- [Tokyo Xtreme Racer Drift 2 (PipeKnight Recomp)](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2) · PlayStation 2
+- [Tokyo Xtreme Racer Zero (PipeKnight Recomp)](https://github.com/PipeKnight/tokyo-xtreme-racer-zero) · PlayStation 2
+- [WRC: Rally Evolved (PipeKnight Recomp)](https://github.com/PipeKnight/wrc-rally-evolved) · PlayStation 2
 
 ## How to read this list
 
@@ -50,7 +57,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🎮 Sony
 
-[PlayStation](#playstation) <sub>344</sub> · [PlayStation 2](#playstation-2) <sub>279</sub> · [PlayStation 3](#playstation-3) <sub>73</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>47</sub>
+[PlayStation](#playstation) <sub>344</sub> · [PlayStation 2](#playstation-2) <sub>290</sub> · [PlayStation 3](#playstation-3) <sub>74</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>47</sub>
 
 ### 🟢 Microsoft
 
@@ -58,11 +65,11 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 💻 Computer, mobile, and web
 
-[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>579</sub> · [Mobile](#mobile) <sub>115</sub> · [Web / Flash](#web--flash) <sub>4</sub>
+[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>10</sub> · [PC / DOS](#pc--dos) <sub>580</sub> · [Mobile](#mobile) <sub>116</sub> · [Web / Flash](#web--flash) <sub>4</sub>
 
 ### 🕹️ Arcade, other hardware, and tools
 
-[Arcade](#arcade) <sub>90</sub> · [Neo Geo](#neo-geo) <sub>3</sub> · [Atari 2600](#atari-2600) <sub>5</sub> · [Atari Jaguar](#atari-jaguar) <sub>5</sub> · [Atari Lynx](#atari-lynx) <sub>1</sub> · [ColecoVision](#colecovision) <sub>1</sub> · [MSX](#msx) <sub>29</sub> · [3DO](#3do) <sub>1</sub> · [Philips CD-i](#philips-cd-i) <sub>11</sub> · [System software and emulators](#system-software-and-emulators) <sub>36</sub> · [Multiplatform](#multiplatform) <sub>28</sub> · [Other](#other) <sub>44</sub>
+[Arcade](#arcade) <sub>91</sub> · [Neo Geo](#neo-geo) <sub>3</sub> · [Atari 2600](#atari-2600) <sub>5</sub> · [Atari Jaguar](#atari-jaguar) <sub>5</sub> · [Atari Lynx](#atari-lynx) <sub>1</sub> · [ColecoVision](#colecovision) <sub>1</sub> · [MSX](#msx) <sub>29</sub> · [3DO](#3do) <sub>1</sub> · [Philips CD-i](#philips-cd-i) <sub>11</sub> · [System software and emulators](#system-software-and-emulators) <sub>36</sub> · [Multiplatform](#multiplatform) <sub>28</sub> · [Other](#other) <sub>44</sub>
 
 ### 🧩 Open engines & source ports
 
@@ -2222,7 +2229,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 2
 
-> 📦 **279 projects**
+> 📦 **290 projects**
 
 - **.hack//IMOQ** ✦ — [dothacktranslate/dothack-decompilation](https://github.com/dothacktranslate/dothack-decompilation)
 - **.hack//Infection (Recompilation)** — [dothacktranslate/dothack-recompilation](https://github.com/dothacktranslate/dothack-recompilation) — *Static recompilation.*
@@ -2232,6 +2239,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Amplitude** — [ieee802dot11ac/amp](https://github.com/ieee802dot11ac/amp)
 - **Ape Escape 3 (Open-Ape)** — [Open-Ape/ae3-decomp](https://github.com/Open-Ape/ae3-decomp) — *Matching decompilation project for the US release.*
 - **Ar tonelico II: Melody of Metafalica** ✦ — [USED255/artonelico2-decomp](https://github.com/USED255/artonelico2-decomp)
+- **Armored Core 2: Another Age (Deimos)** — [Zexyen/Deimos](https://github.com/Zexyen/Deimos) — *Native PC static recompilation of the North American PS2 release.*
 - **Baroque** — [Arch61s/Baroque-Decomp](https://github.com/Arch61s/Baroque-Decomp)
 - **Battle Stadium D.O.N** — [dvilelaf/battlestadium-don](https://github.com/dvilelaf/battlestadium-don) — *Static recompilation.*
 - **Battle Stadium D.O.N (battlestadium-don-decomp)** — [ncjokerdev/battlestadium-don-decomp](https://github.com/ncjokerdev/battlestadium-don-decomp) — *Matching decompilation project.*
@@ -2381,6 +2389,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **PS2 games in WebAssembly (ps2-web-recomp)** — [snuri00/ps2-web-recomp](https://github.com/snuri00/ps2-web-recomp) — *Static recompilation.*
 - **PS2 OSDSYS** — [JeanxPereira/CrystalOSD](https://github.com/JeanxPereira/CrystalOSD)
 - **PS2 OSDSYS** — [JeanxPereira/CrystalOSD-Decomp-Legacy](https://github.com/JeanxPereira/CrystalOSD-Decomp-Legacy) — *Inactive or archived.*
+- **R: Racing Evolution (PipeKnight Recomp)** — [PipeKnight/r-racing-evolution](https://github.com/PipeKnight/r-racing-evolution) — *Static recompilation using ps2-native-recomp. Requires the original disc image.*
 - **Rampage: Total Destruction (RampageRE)** — [jjmhalew/RampageRE](https://github.com/jjmhalew/RampageRE) — *Port.*
 - **Ratchet & Clank (OpenRAC (umbrella))** — [OpenRAC/OpenRAC](https://github.com/OpenRAC/OpenRAC)
 - **Ratchet & Clank (PAL)** — [OpenRAC/rac1-decomp](https://github.com/OpenRAC/rac1-decomp)
@@ -2420,6 +2429,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Rumble Racing (rumble-racing-ps2-decomp)** — [ChrisCoy/rumble-racing-ps2-decomp](https://github.com/ChrisCoy/rumble-racing-ps2-decomp) — *Decompilation project for the US release.*
 - **Saint Seiya: The Hades** — [matpdev/SaintSeiyaRecomp](https://github.com/matpdev/SaintSeiyaRecomp)
 - **Scooby-Doo! Mystery Mayhem** — [Campfirecrucifix/scooby-doo-mystery-mayhem-pc](https://github.com/Campfirecrucifix/scooby-doo-mystery-mayhem-pc) — *Port.*
+- **Sega Rally 2006 (PipeKnight Recomp)** — [PipeKnight/sega-rally-2006](https://github.com/PipeKnight/sega-rally-2006) — *Static recompilation using ps2-native-recomp. Requires the original disc image.*
 - **Shadow Hearts** — [~benoitren/shadowheartsdecompilation](https://git.sr.ht/~benoitren/shadowheartsdecompilation)
 - **Shadow of Rome** — [Korvonordico/shadow-of-rome-recompiled](https://github.com/Korvonordico/shadow-of-rome-recompiled) — *Static recompilation.*
 - **Shadow of the Colossus** — [Fantaskink/SOTC](https://github.com/Fantaskink/SOTC)
@@ -2435,6 +2445,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Shin Megami Tensei: Digital Devil Saga** — [Megami-Decomps/dds-decomp](https://github.com/Megami-Decomps/dds-decomp)
 - **Shinobido: Way of the Ninja** — [SUNYBLADE/Shinobido-recomp](https://github.com/SUNYBLADE/Shinobido-recomp) — *Static recompilation.*
 - **Shinobido: Way of the Ninja (umagamer83182)** — [umagamer83182/Shinobido-Way-of-the-Ninja-Native-PC-Port](https://github.com/umagamer83182/Shinobido-Way-of-the-Ninja-Native-PC-Port) — *Static recompilation.*
+- **Shrek SuperSlam (Shrek SuperSlam Recomp)** — [unbalanced69/ShrekSuperSlamRecomp](https://github.com/unbalanced69/ShrekSuperSlamRecomp) — *Work-in-progress static recompilation of the US PS2 release for Windows.*
 - **Silent Hill 2** — [dreamingmoths/mirror-of-alessa](https://github.com/dreamingmoths/mirror-of-alessa)
 - **Silent Hill 2 (sh2-nx)** — [cutarev/sh2-nx](https://github.com/cutarev/sh2-nx) — *Static recompilation.*
 - **Silent Hill 3** — [dreamingmoths/memory-of-alessa](https://github.com/dreamingmoths/memory-of-alessa)
@@ -2473,6 +2484,12 @@ A game that shipped on several machines is listed under the version the reposito
 - **TimeSplitters** — [GTTeancum/Timesplitters](https://github.com/GTTeancum/Timesplitters) — *Static recompilation.*
 - **TimeSplitters 2** — [Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck](https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck) — *Static recompilation.*
 - **TimeSplitters 2 (Linux)** — [Destinity13/TimeSplitters-2-Native-Linux-Recomp](https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp) — *Static recompilation.*
+- **TOCA Race Driver 2 (PipeKnight Recomp)** — [PipeKnight/toca-race-driver-2](https://github.com/PipeKnight/toca-race-driver-2) — *Static recompilation using ps2-native-recomp. Requires the original disc image.*
+- **TOCA Race Driver 3 (PipeKnight Recomp)** — [PipeKnight/toca-race-driver-3](https://github.com/PipeKnight/toca-race-driver-3) — *Static recompilation using ps2-native-recomp. Requires the original disc image.*
+- **Tokyo Xtreme Racer 3 (PipeKnight Recomp)** — [PipeKnight/tokyo-xtreme-racer-3](https://github.com/PipeKnight/tokyo-xtreme-racer-3) — *Static recompilation using ps2-native-recomp. Requires the original disc image.*
+- **Tokyo Xtreme Racer Drift (PipeKnight Recomp)** — [PipeKnight/tokyo-xtreme-racer-drift](https://github.com/PipeKnight/tokyo-xtreme-racer-drift) — *Static recompilation using ps2-native-recomp. Requires the original disc image.*
+- **Tokyo Xtreme Racer Drift 2 (PipeKnight Recomp)** — [PipeKnight/tokyo-xtreme-racer-drift-2](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2) — *Static recompilation using ps2-native-recomp. Requires the original disc image.*
+- **Tokyo Xtreme Racer Zero (PipeKnight Recomp)** — [PipeKnight/tokyo-xtreme-racer-zero](https://github.com/PipeKnight/tokyo-xtreme-racer-zero) — *Static recompilation using ps2-native-recomp. Requires the original disc image.*
 - **Tom and Jerry in War of the Whiskers (wotwdecomp)** — [cohaereo/wotwdecomp](https://github.com/cohaereo/wotwdecomp) — *Inactive or archived.*
 - **Tomb Raider: Legend** — [TheIndra55/cdcEngine](https://github.com/TheIndra55/cdcEngine)
 - **Tony Hawk's Underground (thug-decomp)** — [andrewnakas/thug-decomp](https://github.com/andrewnakas/thug-decomp)
@@ -2490,6 +2507,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Vampire Night (recomp)** — [Xive080/project-stake-recomp](https://github.com/Xive080/project-stake-recomp) — *Static recompilation.*
 - **War of the Monsters** — [yanm1103/War_of_the_Monsters_recomp](https://github.com/yanm1103/War_of_the_Monsters_recomp) — *Static recompilation.*
 - **Way of the Samurai 2** — [acklavidian/decomp_wots2](https://github.com/acklavidian/decomp_wots2)
+- **WRC: Rally Evolved (PipeKnight Recomp)** — [PipeKnight/wrc-rally-evolved](https://github.com/PipeKnight/wrc-rally-evolved) — *Static recompilation using ps2-native-recomp. Requires the original disc image.*
 - **WWE SmackDown! Here Comes the Pain** — [BigDaddyJRich/hctp-recomp](https://github.com/BigDaddyJRich/hctp-recomp) — *Static recompilation.*
 - **Xenosaga Episode 1 - Der Wille zur Macht** — [squareman/xenosaga](https://github.com/squareman/xenosaga)
 - **Xenosaga Episode I: Der Wille zur Macht** — [OpokXeno/xsg-i-decomp](https://github.com/OpokXeno/xsg-i-decomp)
@@ -2508,7 +2526,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 3
 
-> 📦 **73 projects**
+> 📦 **74 projects**
 
 - **3D Dot Game Heroes (Cubic.Heroes)** — [irnutsmurt/Cubic.Heroes](https://github.com/irnutsmurt/Cubic.Heroes) — *Static recompilation for Windows and Linux. Beta.*
 - **Armored Core 4 (AC4-Port)** — [SulphurS16/AC4-Port](https://github.com/SulphurS16/AC4-Port) — *Port.*
@@ -2578,6 +2596,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Sonic the Hedgehog (2006, Soleanna)** — [DrummingBird1/sonic06-recomp](https://github.com/DrummingBird1/sonic06-recomp) — *Static recompilation.*
 - **Sonic the Hedgehog 4: Episode I (Sonic 4 Recomp)** — [GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled](https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled) — *Alpha static recompilation of the European PS3 release for Windows and Android.*
 - **Tokyo Jungle** — [sp00nznet/tokyojungle](https://github.com/sp00nznet/tokyojungle) — *Static recompilation.*
+- **Tokyo Jungle (Tokyo Jungle for Linux)** — [kannibalk1w1/TokyoJungle-Linux](https://github.com/kannibalk1w1/TokyoJungle-Linux) — *Static recompilation for Linux and Steam Deck.*
 - **Twisted Metal** — [franklincg/twisted-metal-2012-ps3-native-port](https://github.com/franklincg/twisted-metal-2012-ps3-native-port) — *Port.*
 - **Twisted Metal** — [sp00nznet/twistedmetal](https://github.com/sp00nznet/twistedmetal) — *Static recompilation.*
 - **White Knight Chronicles II** — [WK2D/White-Knight-Chronicles-2-Recomp](https://github.com/WK2D/White-Knight-Chronicles-2-Recomp) — *Static recompilation.*
@@ -3630,7 +3649,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PC / DOS
 
-> 📦 **579 projects**
+> 📦 **580 projects**
 
 - **1NSANE (1NSANE Recompiled)** — [AntAir267/1nsane-recompiled](https://github.com/AntAir267/1nsane-recompiled) — *Static recompilation of the Windows game for Linux and Windows. Alpha; requires the GOG release.*
 - **3D Maze** — [x86matthew/Playable3DMaze](https://github.com/x86matthew/Playable3DMaze)
@@ -4029,6 +4048,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **San Andreas Multiplayer (SA-MP)** — [dashr9230/SA-MP](https://github.com/dashr9230/SA-MP)
 - **San Andreas Multiplayer 0.3.7** — [Dryxio/samp-source](https://github.com/Dryxio/samp-source)
 - **SCP - Containment Breach Multiplayer** — [juanjp600/SCPCB-Multiplayer-decompiled](https://github.com/juanjp600/SCPCB-Multiplayer-decompiled)
+- **Screamer 2 (Screamer 2 Recomp)** — [framerateuk/screamer2-recomp](https://github.com/framerateuk/screamer2-recomp) — *Static recompilation for Windows and Steam Deck.*
 - **SDLPoP** — [NagyD/SDLPoP](https://github.com/NagyD/SDLPoP)
 - **The Settlers I** — [freeserf/freeserf](https://github.com/freeserf/freeserf)
 - **Severance: Blade of Darkness (BldMystery)** — [smartblade/BldMystery](https://github.com/smartblade/BldMystery)
@@ -4216,7 +4236,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Mobile
 
-> 📦 **115 projects**
+> 📦 **116 projects**
 
 - **After Burner Climax (PS Vita)** — [Rinnegatamante/afterburner-vita](https://github.com/Rinnegatamante/afterburner-vita) — *Port.*
 - **Age of Speed 2** — [Llamaware/age-of-speed2](https://github.com/Llamaware/age-of-speed2)
@@ -4332,6 +4352,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Valiant Hearts: The Great War (PS Vita)** — [Rinnegatamante/valiant-vita](https://github.com/Rinnegatamante/valiant-vita) — *Port.*
 - **Wolfenstein RPG (WolfensteinRPG-RE)** — [Erick194/WolfensteinRPG-RE](https://github.com/Erick194/WolfensteinRPG-RE)
 - **World of Goo (PS Vita)** — [Rinnegatamante/goo_vita](https://github.com/Rinnegatamante/goo_vita) — *Port. Inactive or archived.*
+- **World of Goo (World of Goo Recomp)** — [NoxiousGit/WorldOfGoo-Recomp](https://github.com/NoxiousGit/WorldOfGoo-Recomp) — *Android ARM64 static recompilation using a compatible iOS game archive.*
 - **Zombie Farm** — [jeb495/Zombie-Farm-Decompiled](https://github.com/jeb495/Zombie-Farm-Decompiled) — *Inactive or archived.*
 
 <p align="right"><a href="#contents">↑ back to top</a></p>
@@ -4349,7 +4370,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Arcade
 
-> 📦 **90 projects**
+> 📦 **91 projects**
 
 - **Arcade games in JavaScript (arcade-js)** — [qarl/arcade-js](https://github.com/qarl/arcade-js)
 - **Asteroids (asteroids-disassembly)** — [nmikstas/asteroids-disassembly](https://github.com/nmikstas/asteroids-disassembly) — *Disassembly. Inactive or archived.*
@@ -4389,6 +4410,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Major Havoc** — [historicalsource/major-havoc-dasm](https://github.com/historicalsource/major-havoc-dasm) — *Disassembly. Inactive or archived.*
 - **Mario Kart Arcade GP & GP 2 (OpenGP)** — [OpenGP-dev/OpenGP](https://github.com/OpenGP-dev/OpenGP) — *Static recompilation of both Triforce arcade games.*
 - **Mario Kart Arcade GP 2** ✦ — [naari3/mkgp2-decomp](https://github.com/naari3/mkgp2-decomp) — *Triforce arcade board.*
+- **Mario Kart Arcade GP DX (source reconstruction)** — [mitch030504/mariokartdx-decomp](https://github.com/mitch030504/mariokartdx-decomp) — *C++ source reconstruction of the arcade release v1.18.16.*
 - **Marvel vs. Capcom 2 (NAOMI)** — [gibletto/mvc2-naomi](https://github.com/gibletto/mvc2-naomi)
 - **Moon Patrol (Amiga port)** — [jotd666/mpatrol](https://github.com/jotd666/mpatrol) — *Port.*
 - **OutRunners** — [cheviman/outrunners-port](https://github.com/cheviman/outrunners-port) — *Port.*
