@@ -6,29 +6,22 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4718-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--18-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4726-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--19-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 18, 2026** · **+15 projects**
+> **December 19, 2026** · **+8 projects**
 
-- [Screamer 2 (Screamer 2 Recomp)](https://github.com/framerateuk/screamer2-recomp) · PC / DOS
-- [Shrek SuperSlam (Shrek SuperSlam Recomp)](https://github.com/unbalanced69/ShrekSuperSlamRecomp) · PlayStation 2
-- [Armored Core 2: Another Age (Deimos)](https://github.com/Zexyen/Deimos) · PlayStation 2
-- [Tokyo Jungle (Tokyo Jungle for Linux)](https://github.com/kannibalk1w1/TokyoJungle-Linux) · PlayStation 3
-- [World of Goo (World of Goo Recomp)](https://github.com/NoxiousGit/WorldOfGoo-Recomp) · Mobile
-- [Mario Kart Arcade GP DX (source reconstruction)](https://github.com/mitch030504/mariokartdx-decomp) · Arcade
-- [R: Racing Evolution (PipeKnight Recomp)](https://github.com/PipeKnight/r-racing-evolution) · PlayStation 2
-- [Sega Rally 2006 (PipeKnight Recomp)](https://github.com/PipeKnight/sega-rally-2006) · PlayStation 2
-- [TOCA Race Driver 2 (PipeKnight Recomp)](https://github.com/PipeKnight/toca-race-driver-2) · PlayStation 2
-- [TOCA Race Driver 3 (PipeKnight Recomp)](https://github.com/PipeKnight/toca-race-driver-3) · PlayStation 2
-- [Tokyo Xtreme Racer 3 (PipeKnight Recomp)](https://github.com/PipeKnight/tokyo-xtreme-racer-3) · PlayStation 2
-- [Tokyo Xtreme Racer Drift (PipeKnight Recomp)](https://github.com/PipeKnight/tokyo-xtreme-racer-drift) · PlayStation 2
-- [Tokyo Xtreme Racer Drift 2 (PipeKnight Recomp)](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2) · PlayStation 2
-- [Tokyo Xtreme Racer Zero (PipeKnight Recomp)](https://github.com/PipeKnight/tokyo-xtreme-racer-zero) · PlayStation 2
-- [WRC: Rally Evolved (PipeKnight Recomp)](https://github.com/PipeKnight/wrc-rally-evolved) · PlayStation 2
+- [Forza Motorsport 3 (Simon3Sarkis recompilation)](https://github.com/Simon3Sarkis/forza-motorsport-3-pc-recomp) · Xbox 360
+- [NBA Street V3 (Android)](https://github.com/PrdnID/NSV3-Android) · Xbox
+- [The Punisher (macOS recompilation)](https://github.com/erikomis/punisher-recomp) · Xbox
+- [FlatOut & FlatOut 2 (Apple Silicon)](https://github.com/sanyokkua/flatout-xbox-port) · Xbox
+- [Ghost Squad (Ghost Squad Recompiled)](https://github.com/KG2G/ghostsquad-recomp) · Arcade
+- [Midnight Club 3: DUB Edition Remix (MC3 Remix Recomp)](https://github.com/victorgbd/MC3-Remix-Recomp) · Xbox
+- [Armored Core 3 & Silent Line: Armored Core (Layered)](https://github.com/Zexyen/Layered) · PlayStation 2
+- [The Darkness (XEX Recomp)](https://github.com/vini1264/TheDarkness-XEXRecomp) · Xbox 360
 
 ## How to read this list
 
@@ -57,11 +50,11 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🎮 Sony
 
-[PlayStation](#playstation) <sub>344</sub> · [PlayStation 2](#playstation-2) <sub>290</sub> · [PlayStation 3](#playstation-3) <sub>74</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>47</sub>
+[PlayStation](#playstation) <sub>344</sub> · [PlayStation 2](#playstation-2) <sub>291</sub> · [PlayStation 3](#playstation-3) <sub>74</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>47</sub>
 
 ### 🟢 Microsoft
 
-[Xbox](#xbox) <sub>206</sub> · [Xbox 360](#xbox-360) <sub>475</sub> · [Xbox One](#xbox-one) <sub>1</sub>
+[Xbox](#xbox) <sub>210</sub> · [Xbox 360](#xbox-360) <sub>477</sub> · [Xbox One](#xbox-one) <sub>1</sub>
 
 ### 💻 Computer, mobile, and web
 
@@ -69,7 +62,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🕹️ Arcade, other hardware, and tools
 
-[Arcade](#arcade) <sub>91</sub> · [Neo Geo](#neo-geo) <sub>3</sub> · [Atari 2600](#atari-2600) <sub>5</sub> · [Atari Jaguar](#atari-jaguar) <sub>5</sub> · [Atari Lynx](#atari-lynx) <sub>1</sub> · [ColecoVision](#colecovision) <sub>1</sub> · [MSX](#msx) <sub>29</sub> · [3DO](#3do) <sub>1</sub> · [Philips CD-i](#philips-cd-i) <sub>11</sub> · [System software and emulators](#system-software-and-emulators) <sub>36</sub> · [Multiplatform](#multiplatform) <sub>28</sub> · [Other](#other) <sub>44</sub>
+[Arcade](#arcade) <sub>92</sub> · [Neo Geo](#neo-geo) <sub>3</sub> · [Atari 2600](#atari-2600) <sub>5</sub> · [Atari Jaguar](#atari-jaguar) <sub>5</sub> · [Atari Lynx](#atari-lynx) <sub>1</sub> · [ColecoVision](#colecovision) <sub>1</sub> · [MSX](#msx) <sub>29</sub> · [3DO](#3do) <sub>1</sub> · [Philips CD-i](#philips-cd-i) <sub>11</sub> · [System software and emulators](#system-software-and-emulators) <sub>36</sub> · [Multiplatform](#multiplatform) <sub>28</sub> · [Other](#other) <sub>44</sub>
 
 ### 🧩 Open engines & source ports
 
@@ -2229,7 +2222,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 2
 
-> 📦 **290 projects**
+> 📦 **291 projects**
 
 - **.hack//IMOQ** ✦ — [dothacktranslate/dothack-decompilation](https://github.com/dothacktranslate/dothack-decompilation)
 - **.hack//Infection (Recompilation)** — [dothacktranslate/dothack-recompilation](https://github.com/dothacktranslate/dothack-recompilation) — *Static recompilation.*
@@ -2240,6 +2233,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Ape Escape 3 (Open-Ape)** — [Open-Ape/ae3-decomp](https://github.com/Open-Ape/ae3-decomp) — *Matching decompilation project for the US release.*
 - **Ar tonelico II: Melody of Metafalica** ✦ — [USED255/artonelico2-decomp](https://github.com/USED255/artonelico2-decomp)
 - **Armored Core 2: Another Age (Deimos)** — [Zexyen/Deimos](https://github.com/Zexyen/Deimos) — *Native PC static recompilation of the North American PS2 release.*
+- **Armored Core 3 & Silent Line: Armored Core (Layered)** — [Zexyen/Layered](https://github.com/Zexyen/Layered) — *Unified PC static recompilation of both North American PS2 releases.*
 - **Baroque** — [Arch61s/Baroque-Decomp](https://github.com/Arch61s/Baroque-Decomp)
 - **Battle Stadium D.O.N** — [dvilelaf/battlestadium-don](https://github.com/dvilelaf/battlestadium-don) — *Static recompilation.*
 - **Battle Stadium D.O.N (battlestadium-don-decomp)** — [ncjokerdev/battlestadium-don-decomp](https://github.com/ncjokerdev/battlestadium-don-decomp) — *Matching decompilation project.*
@@ -2741,7 +2735,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Xbox
 
-> 📦 **206 projects**
+> 📦 **210 projects**
 
 - **007: Agent Under Fire (XBE Recomp)** — [hk21x/007-agentunderfire-recomp](https://github.com/hk21x/007-agentunderfire-recomp) — *Static recompilation.*
 - **007: Everything or Nothing (XBE Recomp)** — [hk21x/007eon-recomp](https://github.com/hk21x/007eon-recomp) — *Static recompilation.*
@@ -2809,6 +2803,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Enter the Matrix (Xbox Recomp)** — [jeremybris/enter-the-matrix-recomp](https://github.com/jeremybris/enter-the-matrix-recomp) — *Static recompilation of the original Xbox release for Windows.*
 - **Far Cry Instincts** — [VinceIP/fci-recomp](https://github.com/VinceIP/fci-recomp) — *Static recompilation.*
 - **Far Cry Instincts** — [bassobr/Far-Cry-Instincts-Recomp](https://github.com/bassobr/Far-Cry-Instincts-Recomp) — *Static recompilation.*
+- **FlatOut & FlatOut 2 (Apple Silicon)** — [sanyokkua/flatout-xbox-port](https://github.com/sanyokkua/flatout-xbox-port) — *Native Apple Silicon builds based on the original Xbox versions.*
 - **Forza Motorsport (Redline Recompiled)** — [DivxPlays/redline-recompiled](https://github.com/DivxPlays/redline-recompiled) — *Static recompilation.*
 - **Frogger Beyond (XBE Recomp)** — [jeremybris/FroggerBeyond-Recompiled](https://github.com/jeremybris/FroggerBeyond-Recompiled) — *Native PC static recompilation of the Xbox release.*
 - **Frogger: Ancient Shadow (Xbox Recompiled)** — [jeremybris/FroggerAncientShadow-Recompiled](https://github.com/jeremybris/FroggerAncientShadow-Recompiled) — *Static recompilation for PC.*
@@ -2863,6 +2858,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Mercenaries: Playground of Destruction** — [KraftMacAndChee/Mercenaries-Recompiled](https://github.com/KraftMacAndChee/Mercenaries-Recompiled)
 - **Midnight Club 3: DUB Edition (mc3-web, WebAssembly)** — [LeandroDettmer/mc3-web](https://github.com/LeandroDettmer/mc3-web) — *Static recompilation.*
 - **Midnight Club 3: DUB Edition Remix** — [Masterllgod/midnight-club-3-dub-edition-remix-port-nativo](https://github.com/Masterllgod/midnight-club-3-dub-edition-remix-port-nativo) — *Static recompilation.*
+- **Midnight Club 3: DUB Edition Remix (MC3 Remix Recomp)** — [victorgbd/MC3-Remix-Recomp](https://github.com/victorgbd/MC3-Remix-Recomp) — *Static recompilation for Windows and Xbox One or Series consoles in Developer Mode.*
 - **Midtown Madness 3** — [lakshya16157/midtown-madness-3-PC-Native](https://github.com/lakshya16157/midtown-madness-3-PC-Native) — *Static recompilation.*
 - **Midtown Madness 3** — [MattSG/mm3-recomp](https://github.com/MattSG/mm3-recomp) — *Static recompilation.*
 - **Mortal Kombat: Shaolin Monks** — [OAleex/ShaolinMonksRecomp](https://github.com/OAleex/ShaolinMonksRecomp) — *Static recompilation.*
@@ -2870,6 +2866,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Mortal Kombat: Shaolin Monks (mksm-recomp)** — [OGmidway/mksm-recomp](https://github.com/OGmidway/mksm-recomp) — *Static recompilation.*
 - **Mortal Kombat: Shaolin Monks (OpenShao)** — [OAleex/OpenShao](https://github.com/OAleex/OpenShao) — *Static recompilation.*
 - **Mortal Kombat: Shaolin Monks (Shaolin Monks NX)** — [Thorhax/ShaolinMonks-NX](https://github.com/Thorhax/ShaolinMonks-NX) — *Static recompilation.*
+- **NBA Street V3 (Android)** — [PrdnID/NSV3-Android](https://github.com/PrdnID/NSV3-Android) — *Android port via static recompilation with Vulkan and SDL3.*
 - **NBA Street Vol. 2 (Gamebreaker)** — [GamebreakerDev/Gamebreaker](https://github.com/GamebreakerDev/Gamebreaker) — *Static recompilation.*
 - **Need for Speed: Most Wanted (Android)** — [RanggaCasper/MostWanted-Android](https://github.com/RanggaCasper/MostWanted-Android) — *Static recompilation.*
 - **Need for Speed: Underground 2 (PS5)** — [bystritskiy/reUndr2-ps5](https://github.com/bystritskiy/reUndr2-ps5) — *Static recompilation.*
@@ -2892,6 +2889,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Pro Evolution Soccer 5 (Android)** — [datfooldive/PES5-Android](https://github.com/datfooldive/PES5-Android) — *Static recompilation.*
 - **Project Gotham Racing** — [hk21x/pgr1-recomp](https://github.com/hk21x/pgr1-recomp) — *Static recompilation.*
 - **Project Gotham Racing 2** — [hk21x/pgr2-recomp](https://github.com/hk21x/pgr2-recomp) — *Static recompilation.*
+- **The Punisher (macOS recompilation)** — [erikomis/punisher-recomp](https://github.com/erikomis/punisher-recomp) — *Static recompilation for Apple Silicon macOS with a Metal renderer. The first mission is playable according to the author.*
 - **Quantum Redshift** — [apexJCL/quantum-redshift-recomp](https://github.com/apexJCL/quantum-redshift-recomp) — *Static recompilation.*
 - **RalliSport Challenge 2 (RalliSport Challenge 2 — static recompilation)** — [Mortify7612/RallisportChallenge2-decomp](https://github.com/Mortify7612/RallisportChallenge2-decomp) — *Static recompilation.*
 - **Red Dead Revolver** — [dennisabalo18-bot/red-dead-revolver-pc](https://github.com/dennisabalo18-bot/red-dead-revolver-pc) — *Static recompilation.*
@@ -2954,7 +2952,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Xbox 360
 
-> 📦 **475 projects**
+> 📦 **477 projects**
 
 - **'Splosion Man** — [thefixinhixon/SplosionManRecomp](https://github.com/thefixinhixon/SplosionManRecomp) — *Static recompilation.*
 - **11eyes CrossOver** — [ThePlayer14/project-eleven-recomp](https://github.com/ThePlayer14/project-eleven-recomp) — *Static recompilation.*
@@ -3057,6 +3055,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **The Darkness** — [portingpete/The-Darkness-Recomp](https://github.com/portingpete/The-Darkness-Recomp)
 - **The Darkness** — [nikolaygorb/TheDarknessRecomp](https://github.com/nikolaygorb/TheDarknessRecomp) — *Static recompilation.*
 - **The Darkness (Recomp)** — [invinceble55-wq/Estacado-The-Darkness-Recomp](https://github.com/invinceble55-wq/Estacado-The-Darkness-Recomp)
+- **The Darkness (XEX Recomp)** — [vini1264/TheDarkness-XEXRecomp](https://github.com/vini1264/TheDarkness-XEXRecomp) — *Native PC static recompilation of the Xbox 360 release.*
 - **Daytona USA** — [Subarasheese/daytona-xbla-recomp](https://github.com/Subarasheese/daytona-xbla-recomp)
 - **Daytona USA (daytona_recomp)** — [springah/daytona_recomp](https://github.com/springah/daytona_recomp) — *Static recompilation of the Xbox Live Arcade version.*
 - **Dead or Alive 4** — [parkerallan/doa4-recomp](https://github.com/parkerallan/doa4-recomp) — *Static recompilation.*
@@ -3127,6 +3126,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Forza Motorsport 2 (hl360-Forza2)** — [0herculabs/hl360-Forza2](https://github.com/0herculabs/hl360-Forza2) — *Port.*
 - **Forza Motorsport 2 (ReGPU)** — [zer0ducksgiven/Forza-Motorsport-2-ReGPU](https://github.com/zer0ducksgiven/Forza-Motorsport-2-ReGPU) — *Static recompilation.*
 - **Forza Motorsport 3 (hl360-forza3)** — [0herculabs/hl360-forza3](https://github.com/0herculabs/hl360-forza3) — *Port.*
+- **Forza Motorsport 3 (Simon3Sarkis recompilation)** — [Simon3Sarkis/forza-motorsport-3-pc-recomp](https://github.com/Simon3Sarkis/forza-motorsport-3-pc-recomp) — *Work-in-progress static recompilation of the Xbox 360 Ultimate Collection for Windows.*
 - **Forza Motorsport 4** — [Alexbeav/fm4-recomp](https://github.com/Alexbeav/fm4-recomp)
 - **Forza Motorsport 4** — [GabrielCRadu/fm4-recomp](https://github.com/GabrielCRadu/fm4-recomp) — *Static recompilation.*
 - **Forza Motorsport 4 (fm4-static-recomp)** — [i2kiselev/fm4-static-recomp](https://github.com/i2kiselev/fm4-static-recomp) — *Static recompilation.*
@@ -4370,7 +4370,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Arcade
 
-> 📦 **91 projects**
+> 📦 **92 projects**
 
 - **Arcade games in JavaScript (arcade-js)** — [qarl/arcade-js](https://github.com/qarl/arcade-js)
 - **Asteroids (asteroids-disassembly)** — [nmikstas/asteroids-disassembly](https://github.com/nmikstas/asteroids-disassembly) — *Disassembly. Inactive or archived.*
@@ -4393,6 +4393,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **F-Zero AX** — [TheInfiniteLegend/f-0-ax](https://github.com/TheInfiniteLegend/f-0-ax)
 - **Fighting Layer (ReLayer)** — [QuietClubGames/ReLayer](https://github.com/QuietClubGames/ReLayer) — *Port.*
 - **Galaga** — [neiderm/arcade](https://github.com/neiderm/arcade) — *Disassembly.*
+- **Ghost Squad (Ghost Squad Recompiled)** — [KG2G/ghostsquad-recomp](https://github.com/KG2G/ghostsquad-recomp) — *Native x86-64 static recompilation of the Sega Chihiro arcade game.*
 - **Green Beret (cadaver greenberet-disassembly)** — [cadaver/greenberet-disassembly](https://github.com/cadaver/greenberet-disassembly) — *Disassembly.*
 - **Green Beret (Paul Hughes ZXSpectrumGreenBeret)** — [Paulie68000/ZXSpectrumGreenBeret](https://github.com/Paulie68000/ZXSpectrumGreenBeret)
 - **Gunlock / RayForce** — [omegakatana92/Gunlock-Rayforce-Recomp-](https://github.com/omegakatana92/Gunlock-Rayforce-Recomp-) — *Static recompilation.*
