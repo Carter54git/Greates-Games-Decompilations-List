@@ -4012,6 +4012,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Project Eden** — [mercat0r/Eden](https://github.com/mercat0r/Eden) — *Inactive or archived.*
 - **Project I.G.I.: I'm Going In** — [slickdaddyy/IGI-RE](https://github.com/slickdaddyy/IGI-RE)
 - **Project I.G.I.: I'm Going In (IGI-RE)** — [neonixmoddingteam/IGI-RE](https://github.com/neonixmoddingteam/IGI-RE)
+- **Project I.G.I.: I'm Going In (project-igi-reversed)** — [heaven-hm/project-igi-reversed](https://github.com/heaven-hm/project-igi-reversed) — *Hybrid C11 decompilation and static recompilation (macOS / Linux / Windows).*
 - **Prototype** — [pablopenna/prototype-decomp](https://github.com/pablopenna/prototype-decomp)
 - **Prototype (macOS)** — [Alyx-ML/Prototype-MacOS-Metal](https://github.com/Alyx-ML/Prototype-MacOS-Metal) — *Static recompilation.*
 - **Psychonauts (psychonauts-decomp)** — [DrDecki/psychonauts-decomp](https://github.com/DrDecki/psychonauts-decomp)
