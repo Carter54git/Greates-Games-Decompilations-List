@@ -3912,6 +3912,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Lego Racers (racers)** — [isledecomp/racers](https://github.com/isledecomp/racers)
 - **LEGO Racers (racers-portable)** — [isledecomp/racers-portable](https://github.com/isledecomp/racers-portable)
 - **LEGO Racers 2 (racers2-pc-decomp)** — [Torisutan/racers2-pc-decomp](https://github.com/Torisutan/racers2-pc-decomp) — *Work-in-progress matching decompilation of the Windows release.*
+- **LEGO Racers 2 (racers2)** — [racersdecomp/racers2](https://github.com/racersdecomp/racers2) — *Byte-matched decomp of the Windows release*
 - **LEGO Rock Raiders** — [ProjectReversio/LegoRockRaiders](https://github.com/ProjectReversio/LegoRockRaiders)
 - **LEGO Rock Raiders (OpenLRR)** — [trigger-segfault/OpenLRR](https://github.com/trigger-segfault/OpenLRR) — *Inactive or archived.*
 - **LEGO Stunt Rally (OpenLSR)** — [OpenLSR/OpenLSR](https://github.com/OpenLSR/OpenLSR)
