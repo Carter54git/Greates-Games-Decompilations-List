@@ -626,6 +626,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Quest 64 (Recomp)** — [Rainchus/Quest64-Recomp](https://github.com/Rainchus/Quest64-Recomp)
 - **Rampage: World Tour / Rampage 2** — [sp00nznet/Rampage](https://github.com/sp00nznet/Rampage) — *Static recompilation.*
 - **Rayman 2: The Great Escape (n64hub)** — [n64hub/rayman-2-recomp](https://github.com/n64hub/rayman-2-recomp) — *Static recompilation.*
+- **Resident Evil 2** — [PandaPandel/Resident-Evil-2-N64-Decomp](https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp) — *Complete matching decompilation.*
 - **Ridge Racer 64** — [jvicu2001/rr64-decomp](https://github.com/jvicu2001/rr64-decomp)
 - **Road Rash 64** — [linkssy2/RoadRash64Recompiled](https://github.com/linkssy2/RoadRash64Recompiled)
 - **Rocket: Robot on Wheels** — [RocketRet/Rocket-Robot-On-Wheels](https://github.com/RocketRet/Rocket-Robot-On-Wheels)
