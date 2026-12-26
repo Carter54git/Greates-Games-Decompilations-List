@@ -6,32 +6,20 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4789-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--25-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4795-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-323-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--26-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 25, 2026** · **+18 projects**
+> **December 26, 2026** · **+6 projects**
 
-- [Heroes of Might and Magic IV Complete](https://github.com/sushi-shi/homm4-decomp) · PC / DOS
-- [EarthBound Beginnings (maternal-decomp)](https://github.com/abdoOmar01/maternal-decomp) · NES / Famicom
-- [God Hand (no-thanks-bro)](https://github.com/no-thanks-bro/god-hand-decomp) · PlayStation 2
-- [TimeSplitters: Future Perfect (Xbox decomp)](https://github.com/nrgst183/timesplitters-fp-xbox-decomp) · Xbox
-- [Rumble Racing (OpenRumbleRacing)](https://github.com/OpenRumbleRacing/RumbleRacing) · PlayStation 2
-- [Ape Escape 2 (ae2-decomp)](https://github.com/getchuman/ae2-decomp) · PlayStation 2
-- [Harvest Moon DS (EU)](https://github.com/Wiesel-1A4/Harvest_Moon_DS_EU_decomp) · Nintendo DS
-- [God of War (no-thanks-bro)](https://github.com/no-thanks-bro/god-of-war-decomp) · PlayStation 2
-- [Muppet RaceMania](https://github.com/Cotote/muppet-racemania-decomp) · PlayStation
-- [Wii Sports (EliteDro2003)](https://github.com/EliteDro2003/wii-sports-decompilation) · Wii
-- [Yoshi's Crafted World (CraftedRecomp)](https://github.com/kirianL/CraftedRecomp) · Nintendo Switch
-- [Daytona USA (daytona_recomp)](https://github.com/kero990/daytona_recomp) · PC / DOS
-- [Prey (2006, Zekken01)](https://github.com/Zekken01/prey-decomp) · Mac
-- [The Elder Scrolls III: Morrowind (morrowind-decomp)](https://github.com/smokingonthatgeorgebush/morrowind-decomp) · PC / DOS
-- [Prey (2006, prey360-decomp)](https://github.com/Zekken01/prey360-decomp) · Xbox 360
-- [X-COM: Apocalypse (ReverseApoc)](https://github.com/ayrtondenner/ReverseApoc) · PC / DOS
-- [Rayman 3: Hoodlum Havoc (rayman3-pc-decomp)](https://github.com/Torisutan/rayman3-pc-decomp) · PC / DOS
-- [Jet Set Radio Future (jsrf-decomp)](https://github.com/andrewnakas/jsrf-decomp) · Xbox
+- [Vakantie Racer](https://github.com/NL-Retro-Decomps/vakantieracer) · New GitHub project
+- [The Typing of the Dead](https://github.com/bdkoeh/typing-of-the-dead-dreamcast-pc-recompilation) · New GitHub project
+- [Digimon World Dawn](https://github.com/HexxerDR/digimon-world-dawn) · New GitHub project
+- [Gran Turismo (PSP)](https://github.com/JeSaisPaz/GT-PSP-Decomp) · New GitHub project
+- [Zelda: Four Swords Anniversary Edition](https://github.com/999sian/four-swords-anniversary-decomp) · New GitHub project
+- [Gran Turismo 2000](https://github.com/virtualonno/turismo2000) · New GitHub project
 
 ## How to read this list
 
@@ -5273,3 +5261,4 @@ Ports and forks of games whose source code was officially released (Doom, Quake,
 - **Zero Hour Reforged** — [olcayseygan/CnCGeneralsZH-Reforged](https://github.com/olcayseygan/CnCGeneralsZH-Reforged) — *Source port, PC / DOS.*
 
 <p align="right"><a href="#contents">↑ back to top</a></p>
+
