@@ -3712,7 +3712,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PC / DOS
 
-> 📦 **605 projects**
+> 📦 **607 projects**
 
 - **1NSANE (1NSANE Recompiled)** — [AntAir267/1nsane-recompiled](https://github.com/AntAir267/1nsane-recompiled) — *Static recompilation of the Windows game for Linux and Windows. Alpha; requires the GOG release.*
 - **3D Maze** — [x86matthew/Playable3DMaze](https://github.com/x86matthew/Playable3DMaze)
@@ -3860,6 +3860,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **The Elder Scrolls V: Skyrim (Android)** — [ttom795/Skyrim_Android](https://github.com/ttom795/Skyrim_Android) — *Static recompilation.*
 - **Empire Earth (TerranDomain)** — [Doridian/TerranDomain](https://github.com/Doridian/TerranDomain) — *Port based on a decompilation of the 2001 Windows game.*
 - **Empire Earth: The Art of Conquest** — [Protryon/empire_earth](https://github.com/Protryon/empire_earth)
+- **Europa 1400: The Guild (server.dll)** — [maci0/guild-rebrew](https://github.com/maci0/guild-rebrew) — *Byte-identical C89 reconstruction (MSVC 6).*
 - **EverQuest (Titanium client decompilation)** — [eqdecomp/everquest-titanium-decomp](https://github.com/eqdecomp/everquest-titanium-decomp) — *Decompilation project targeting the 2005 Titanium client.*
 - **EverQuest Trilogy** — [eqdecomp/everquest-trilogy-decomp](https://github.com/eqdecomp/everquest-trilogy-decomp)
 - **Eye of the Beholder (eob-decomp)** — [episcopus/eob-decomp](https://github.com/episcopus/eob-decomp) — *Matching DOS decompilation and portable C port with an SDL3 host.*
@@ -3940,6 +3941,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Hi-Octane (Hi-Octane Recomp)** — [framerateuk/hioctane-recomp](https://github.com/framerateuk/hioctane-recomp) — *Native port for Windows and Steam Deck with widescreen rendering.*
 - **Hitman: Codename 47** — [0danny/re47](https://github.com/0danny/re47)
 - **Hitman: Codename 47 (ReHitman)** — [ReGlacier/ReHitman](https://github.com/ReGlacier/ReHitman)
+- **Holiday Island** — [maci0/holidaydecomp](https://github.com/maci0/holidaydecomp) — *Byte-identical DE & EN Win16 Delphi 1.0 reconstruction + Win32 port.*
 - **Homeland** — [bttrdrgn/homeland](https://github.com/bttrdrgn/homeland)
 - **Homeworld 2** — [HaydnTrigg/Homeworld2Classic](https://github.com/HaydnTrigg/Homeworld2Classic)
 - **Hot Wheels Micro Racers** — [Torisutan/HWMR-decomp](https://github.com/Torisutan/HWMR-decomp) — *Work-in-progress decompilation of the Windows executable.*
