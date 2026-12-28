@@ -6,32 +6,29 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4807-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-324-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--27-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4822-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-324-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--28-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 27, 2026** · **+18 projects**
+> **December 28, 2026** · **+15 projects**
 
-- [Gran Turismo 5 (GT5 Recomp)](https://github.com/MormonFTP-hub/gt5-recomp) · PlayStation 3
-- [Sonic the Hedgehog 1, 2 and 3 & Knuckles (OpenGGF)](https://github.com/OpenGGF/OpenGGF) · Open-source reimplementations
-- [Gangstar Rio: City of Saints](https://github.com/OpenGangstar/gangstar-rio-decomp) · Mobile
-- [LEGO Star Wars II: The Original Trilogy (opensagadev)](https://github.com/opensagadev/lsw2) · PC / DOS
-- [Knight Rider: The Game](https://github.com/NL-Retro-Decomps/knightrider) · PC / DOS
-- [Just Dance 2020](https://github.com/Tori-is-here/jd-is-2020) · Wii
-- [Resident Evil: The Mercenaries 3D](https://github.com/nojcc/rem3d-decomp) · Nintendo 3DS
-- [The Wild Thornberrys: Animal Adventures](https://github.com/TerpToke/thornberrys-decomp) · PlayStation
-- [SuperPower 2](https://github.com/pakompom/Superpower2_decomp) · PC / DOS
-- [BIONICLE Heroes (opensagadev)](https://github.com/opensagadev/bionicle) · PC / DOS
-- [Mario Party 7 (ChanceTimeGame)](https://github.com/ChanceTimeGame/marioparty7) · GameCube
-- [Scorched Earth 1.5 (re-scorched-earth)](https://github.com/VorticonCmdr/re-scorched-earth) · PC / DOS
-- [Vakantie Racer](https://github.com/NL-Retro-Decomps/vakantieracer) · PC / DOS
-- [The Typing of the Dead (bdkoeh)](https://github.com/bdkoeh/typing-of-the-dead-dreamcast-pc-recompilation) · Dreamcast
-- [Digimon World Dawn](https://github.com/HexxerDR/digimon-world-dawn) · Nintendo DS
-- [Gran Turismo (GT-PSP-Decomp)](https://github.com/JeSaisPaz/GT-PSP-Decomp) · PlayStation Portable
-- [The Legend of Zelda: Four Swords Anniversary Edition](https://github.com/999sian/four-swords-anniversary-decomp) · Nintendo DS
-- [Gran Turismo 2000](https://github.com/virtualonno/turismo2000) · PlayStation 2
+- [Europa 1400: The Guild (Guild Rebrew)](https://github.com/maci0/guild-rebrew) · PC / DOS
+- [Holiday Island (holidaydecomp)](https://github.com/maci0/holidaydecomp) · PC / DOS
+- [Fate/Unlimited Codes (Harskov)](https://github.com/Harskov/fate-unlimited-codes-jp) · PlayStation 2
+- [Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus](https://github.com/xabier2012/yugioh2011decomp) · Nintendo DS
+- [White Knight Chronicles II (Byte Match)](https://github.com/amritadyne/White-Knight-Chronicles-2-JP-Byte-Match) · PlayStation 3
+- [Rayman M (raymanM-pc-decomp)](https://github.com/Torisutan/raymanM-pc-decomp) · PC / DOS
+- [Persona 5 Royal (Megami-Decomps)](https://github.com/Megami-Decomps/p5r-decomp) · Nintendo Switch
+- [Baroque (virtualonno)](https://github.com/virtualonno/baroque) · Sega Saturn
+- [Pokémon Black and White (Aletheia)](https://github.com/Project-Holon/aletheia) · Nintendo DS
+- [Gran Turismo 3: A-Spec (turismo3)](https://github.com/virtualonno/turismo3) · PlayStation 2
+- [Bushido Blade (virtualonno)](https://github.com/virtualonno/bushido) · PlayStation
+- [Serial Experiments Lain (virtualonno)](https://github.com/virtualonno/lain) · PlayStation
+- [Diablo III (d3-decomp)](https://github.com/Maikiller/d3-decomp) · PC / DOS
+- [Wave Race 64 (jnmartin84)](https://github.com/jnmartin84/waverace64-decomp) · Nintendo 64
+- [Fire Emblem: Path of Radiance (eduffd)](https://github.com/eduffd/fire-emblem-path-of-radiance-decomp) · GameCube
 
 ## How to read this list
 
@@ -52,15 +49,15 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🍄 Nintendo
 
-[NES / Famicom](#nes--famicom) <sub>115</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>382</sub> · [GameCube](#gamecube) <sub>200</sub> · [Wii](#wii) <sub>117</sub> · [Wii U](#wii-u) <sub>30</sub> · [Nintendo Switch](#nintendo-switch) <sub>160</sub> · [Game Boy](#game-boy) <sub>74</sub> · [Game Boy Color](#game-boy-color) <sub>55</sub> · [Game Boy Advance](#game-boy-advance) <sub>137</sub> · [Nintendo DS](#nintendo-ds) <sub>97</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>41</sub> · [Virtual Boy](#virtual-boy) <sub>5</sub>
+[NES / Famicom](#nes--famicom) <sub>115</sub> · [SNES / Super Famicom](#snes--super-famicom) <sub>153</sub> · [Nintendo 64](#nintendo-64) <sub>383</sub> · [GameCube](#gamecube) <sub>201</sub> · [Wii](#wii) <sub>117</sub> · [Wii U](#wii-u) <sub>30</sub> · [Nintendo Switch](#nintendo-switch) <sub>161</sub> · [Game Boy](#game-boy) <sub>74</sub> · [Game Boy Color](#game-boy-color) <sub>55</sub> · [Game Boy Advance](#game-boy-advance) <sub>137</sub> · [Nintendo DS](#nintendo-ds) <sub>99</sub> · [Nintendo 3DS](#nintendo-3ds) <sub>41</sub> · [Virtual Boy](#virtual-boy) <sub>5</sub>
 
 ### 🔵 Sega
 
-[Master System](#master-system) <sub>6</sub> · [Sega Genesis / Mega Drive](#sega-genesis--mega-drive) <sub>58</sub> · [Game Gear](#game-gear) <sub>3</sub> · [Sega 32X](#sega-32x) <sub>2</sub> · [Sega CD](#sega-cd) <sub>7</sub> · [Sega Saturn](#sega-saturn) <sub>10</sub> · [Dreamcast](#dreamcast) <sub>31</sub>
+[Master System](#master-system) <sub>6</sub> · [Sega Genesis / Mega Drive](#sega-genesis--mega-drive) <sub>58</sub> · [Game Gear](#game-gear) <sub>3</sub> · [Sega 32X](#sega-32x) <sub>2</sub> · [Sega CD](#sega-cd) <sub>7</sub> · [Sega Saturn](#sega-saturn) <sub>11</sub> · [Dreamcast](#dreamcast) <sub>31</sub>
 
 ### 🎮 Sony
 
-[PlayStation](#playstation) <sub>352</sub> · [PlayStation 2](#playstation-2) <sub>301</sub> · [PlayStation 3](#playstation-3) <sub>75</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>48</sub>
+[PlayStation](#playstation) <sub>354</sub> · [PlayStation 2](#playstation-2) <sub>303</sub> · [PlayStation 3](#playstation-3) <sub>76</sub> · [PlayStation 4](#playstation-4) <sub>65</sub> · [PlayStation 5](#playstation-5) <sub>1</sub> · [PlayStation Portable](#playstation-portable) <sub>48</sub>
 
 ### 🟢 Microsoft
 
@@ -68,7 +65,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 💻 Computer, mobile, and web
 
-[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>11</sub> · [PC / DOS](#pc--dos) <sub>605</sub> · [Mobile](#mobile) <sub>117</sub> · [Web / Flash](#web--flash) <sub>4</sub>
+[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>11</sub> · [PC / DOS](#pc--dos) <sub>609</sub> · [Mobile](#mobile) <sub>117</sub> · [Web / Flash](#web--flash) <sub>4</sub>
 
 ### 🕹️ Arcade, other hardware, and tools
 
@@ -364,7 +361,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Nintendo 64
 
-> 📦 **382 projects**
+> 📦 **383 projects**
 
 - **1080° Snowboarding** — [bigyoshi51/1080-decomp](https://github.com/bigyoshi51/1080-decomp)
 - **1080° Snowboarding** — [djsaunde/1080-decomp](https://github.com/djsaunde/1080-decomp)
@@ -730,6 +727,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Virtual Pro Wrestling 64** — [jessetbh/VPW64Recomp](https://github.com/jessetbh/VPW64Recomp)
 - **Wave Race 64** — [llonsit/wave-race-64](https://github.com/llonsit/wave-race-64)
 - **Wave Race 64** — [chronic8000/WaveRace64Recompiled](https://github.com/chronic8000/WaveRace64Recompiled) — *Static recompilation.*
+- **Wave Race 64 (jnmartin84)** — [jnmartin84/waverace64-decomp](https://github.com/jnmartin84/waverace64-decomp) — *Matching decompilation of US Rev A.*
 - **Wave Race 64 (RaceWave46)** — [DomazinUS/RaceWave46](https://github.com/DomazinUS/RaceWave46)
 - **Wave Race 64 (Recomp)** — [elliotttate/wave-race-64-recomp](https://github.com/elliotttate/wave-race-64-recomp)
 - **Wave Race 64 (wave-race-64-recomp)** — [danielgomesvieira2000/wave-race-64-recomp](https://github.com/danielgomesvieira2000/wave-race-64-recomp)
@@ -753,7 +751,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## GameCube
 
-> 📦 **200 projects**
+> 📦 **201 projects**
 
 - **Aggressive Inline** — [Spaced1127/Aggressive-Inline-Static-Recomp](https://github.com/Spaced1127/Aggressive-Inline-Static-Recomp) — *Static recompilation.*
 - **Amazing Island** — [EltaleLibrarian/Amazing](https://github.com/EltaleLibrarian/Amazing)
@@ -792,6 +790,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **F-Zero GX (rayanht)** — [rayanht/fzgx](https://github.com/rayanht/fzgx)
 - **Final Fantasy Crystal Chronicles** — [zcanann/FFCC-Decomp](https://github.com/zcanann/FFCC-Decomp)
 - **Fire Emblem: Path of Radiance (Cenzo239)** — [Cenzo239/path-of-radiance-decomp](https://github.com/Cenzo239/path-of-radiance-decomp) — *Matching decompilation project.*
+- **Fire Emblem: Path of Radiance (eduffd)** — [eduffd/fire-emblem-path-of-radiance-decomp](https://github.com/eduffd/fire-emblem-path-of-radiance-decomp) — *Matching decompilation of the GameCube release.*
 - **Gauntlet Dark Legacy** — [sabishii-bit/Gauntlet-Dark-Legacy-Decompilation](https://github.com/sabishii-bit/Gauntlet-Dark-Legacy-Decompilation)
 - **Gauntlet: Dark Legacy (PC port)** — [sabishii-bit/Gauntlet-Dark-Legacy-PC-Port](https://github.com/sabishii-bit/Gauntlet-Dark-Legacy-PC-Port) — *Port.*
 - **GoldenEye: Rogue Agent** — [ant0-blase/goldeneye-rag-decomp](https://github.com/ant0-blase/goldeneye-rag-decomp)
@@ -1121,7 +1120,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Nintendo Switch
 
-> 📦 **160 projects**
+> 📦 **161 projects**
 
 - **13 Sentinels: Aegis Rim (13SentinelsRecomp)** — [WenVil/13SentinelsRecomp](https://github.com/WenVil/13SentinelsRecomp) — *Static recompilation.*
 - **Animal Crossing: New Horizons (ACNHRecomp)** — [Nycolazs/ACNHRecomp](https://github.com/Nycolazs/ACNHRecomp) — *Static recompilation.*
@@ -1217,6 +1216,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Orbitals (Switch 2, Liftoff)** — [Dimi-Sama/OrbitalsPCRecomp](https://github.com/Dimi-Sama/OrbitalsPCRecomp) — *Static recompilation for Windows and Linux.*
 - **Paper Mario: The Origami King (PMTOK Recomp)** — [ElKiro1311/pmtok-recompiled](https://github.com/ElKiro1311/pmtok-recompiled) — *Static recompilation.*
 - **Persona 5 Royal (Android)** — [Brandon04Gonzalez/p5r-android](https://github.com/Brandon04Gonzalez/p5r-android) — *Port.*
+- **Persona 5 Royal (Megami-Decomps)** — [Megami-Decomps/p5r-decomp](https://github.com/Megami-Decomps/p5r-decomp) — *Matching decompilation of the Switch release.*
 - **Pokopia (Desktop Edition)** — [aleksandarsimjanoski/pokopia-desktop-edition](https://github.com/aleksandarsimjanoski/pokopia-desktop-edition) — *Port.*
 - **Pokopia (Pokopia-Recomp-Port)** — [ZuanCrisp/Pokopia-Recomp-Port](https://github.com/ZuanCrisp/Pokopia-Recomp-Port) — *Static recompilation.*
 - **Pokopia (Switch 2)** — [drakolordx7/switch2-recomp](https://github.com/drakolordx7/switch2-recomp) — *Static recompilation.*
@@ -1575,7 +1575,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Nintendo DS
 
-> 📦 **97 projects**
+> 📦 **99 projects**
 
 - **Advance Wars: Dual Strike** — [sturmds/advance-wars-dual-strike-decomp](https://github.com/sturmds/advance-wars-dual-strike-decomp)
 - **Air Traffic Chaos** — [sasja-san/atc](https://github.com/sasja-san/atc)
@@ -1648,6 +1648,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Pokémon Black** — [pokemodding/pokeblack](https://github.com/pokemodding/pokeblack)
 - **Pokémon Black 2 and White 2** — [fuddlesworth/pokebw2](https://github.com/fuddlesworth/pokebw2)
 - **Pokémon Black 2 and White 2 (Frigate)** — [CallanCampos/Frigate](https://github.com/CallanCampos/Frigate) — *Port.*
+- **Pokémon Black and White (Aletheia)** — [Project-Holon/aletheia](https://github.com/Project-Holon/aletheia) — *Matching decompilation of both games.*
 - **Pokémon Black and White (Eidos)** — [Project-Holon/eidos](https://github.com/Project-Holon/eidos) — *Port.*
 - **Pokémon Diamond and Pearl (Wii connection program)** — [PikalaxALT/eoo](https://github.com/PikalaxALT/eoo) — *Disassembly. Inactive or archived.*
 - **Pokémon HeartGold and SoulSilver (portemon)** — [portemon-nitro/portemon](https://github.com/portemon-nitro/portemon) — *Port.*
@@ -1672,6 +1673,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Super Mario 64 DS (sm64ds-decomp)** — [tangosdev/sm64ds-decomp](https://github.com/tangosdev/sm64ds-decomp)
 - **Ultimate Spider-Man** — [liolu/ultimate-spider-man-decomp](https://github.com/liolu/ultimate-spider-man-decomp)
 - **The World Ends with You** — [Yotona/twewy](https://github.com/Yotona/twewy)
+- **Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus** — [xabier2012/yugioh2011decomp](https://github.com/xabier2012/yugioh2011decomp) — *Matching decompilation.*
 - **Yu-Gi-Oh! GX Spirit Caller** — [cntrl-alt-lenny/gx-spirit-caller](https://github.com/cntrl-alt-lenny/gx-spirit-caller)
 - **Ōkamiden** — [dothacktranslate/okamiden-decomp](https://github.com/dothacktranslate/okamiden-decomp)
 
@@ -1850,8 +1852,9 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Sega Saturn
 
-> 📦 **10 projects**
+> 📦 **11 projects**
 
+- **Baroque (virtualonno)** — [virtualonno/baroque](https://github.com/virtualonno/baroque) — *Matching decompilation and disassembly of the Japanese version.*
 - **Fighters Megamix** — [tmcleroy/fighters-megamix-recomp](https://github.com/tmcleroy/fighters-megamix-recomp) — *Static recompilation.*
 - **Guardian Heroes (GuardianRPG_Recomp)** — [ZakuroLovingDeath/GuardianRPG_Recomp](https://github.com/ZakuroLovingDeath/GuardianRPG_Recomp) — *Static recompilation.*
 - **Panzer Dragoon Saga** — [yaz0r/Azel](https://github.com/yaz0r/Azel)
@@ -1905,7 +1908,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation
 
-> 📦 **352 projects**
+> 📦 **354 projects**
 
 - **Ace Combat 3** — [sal063/Ace-Combat-3-static-recompilation](https://github.com/sal063/Ace-Combat-3-static-recompilation)
 - **Ace Combat 3: Electrosphere** — [alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp](https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp)
@@ -1953,6 +1956,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Bubsy 3D - Furbitten Planet** — [EiscremeWaffle/bubsy3d-decomp](https://github.com/EiscremeWaffle/bubsy3d-decomp)
 - **Bugs Bunny: Lost in Time!** — [quantumdude836/BugsDecomp](https://github.com/quantumdude836/BugsDecomp)
 - **Bushido Blade** — [tgg12321/BushidoBladeDecompile](https://github.com/tgg12321/BushidoBladeDecompile)
+- **Bushido Blade (virtualonno)** — [virtualonno/bushido](https://github.com/virtualonno/bushido) — *Matching decompilation of the Japanese release.*
 - **Bushido Blade 2** — [alexbeavs-ps1-ports/bushido-blade-2-recomp](https://github.com/alexbeavs-ps1-ports/bushido-blade-2-recomp) — *Static recompilation.*
 - **Bust a Groove 2 (Game Flow decompilation)** — [ZippyVirus/bust-a-groove-2-decomp](https://github.com/ZippyVirus/bust-a-groove-2-decomp) — *Functional C decompilation of the Game Flow overlay from the US release.*
 - **C-12: Final Resistance** — [spartaque12/c12-recomp](https://github.com/spartaque12/c12-recomp) — *Static recompilation.*
@@ -2154,6 +2158,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Roll Away** — [Bitsandbreakpoints/roll-away-psx-pc-recomp](https://github.com/Bitsandbreakpoints/roll-away-psx-pc-recomp) — *Static recompilation.*
 - **Samurai Shodown: Warriors Rage** — [omegakatana92/Samuai-Shodown-Warriors-Rage-Recomp](https://github.com/omegakatana92/Samuai-Shodown-Warriors-Rage-Recomp) — *Static recompilation.*
 - **Serial Experiments Lain** — [Y0oshi/lain-psx-decompiled](https://github.com/Y0oshi/lain-psx-decompiled)
+- **Serial Experiments Lain (virtualonno)** — [virtualonno/lain](https://github.com/virtualonno/lain) — *Matching decompilation and disassembly.*
 - **Sexy Parodius** — [NJH-1001/SexyParoRecomp](https://github.com/NJH-1001/SexyParoRecomp) — *Static recompilation.*
 - **Shadow Tower (reshadowtower)** — [JFryy/reshadowtower](https://github.com/JFryy/reshadowtower) — *Static recompilation.*
 - **Sheep Dog n' Wolf / Sheep Raider** — [lace22l/sheep-dog-n-wolf-decomp](https://github.com/lace22l/sheep-dog-n-wolf-decomp)
@@ -2264,7 +2269,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 2
 
-> 📦 **301 projects**
+> 📦 **303 projects**
 
 - **.hack//IMOQ** ✦ — [dothacktranslate/dothack-decompilation](https://github.com/dothacktranslate/dothack-decompilation)
 - **.hack//Infection (Recompilation)** — [dothacktranslate/dothack-recompilation](https://github.com/dothacktranslate/dothack-recompilation) — *Static recompilation.*
@@ -2343,6 +2348,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Fatal Frame 1** — [mikompilation/himuro](https://github.com/mikompilation/himuro)
 - **Fatal Frame 2** — [mikompilation/minakami](https://github.com/mikompilation/minakami)
 - **Fatal Frame II: Crimson Butterfly (MioPan)** — [Mikompilation/MioPan](https://github.com/Mikompilation/MioPan) — *Port.*
+- **Fate/Unlimited Codes (Harskov)** — [Harskov/fate-unlimited-codes-jp](https://github.com/Harskov/fate-unlimited-codes-jp) — *Matching decompilation of the Japanese PS2 release.*
 - **Final Fantasy X** — [Rozelette/ffx](https://github.com/Rozelette/ffx)
 - **Final Fantasy X (FFX Recomp)** — [Squall1904/ffx-recomp](https://github.com/Squall1904/ffx-recomp) — *Native PC recompilation of the European PS2 release.*
 - **Final Fantasy X (khasinski)** — [khasinski/final-fantasy-x-decomp](https://github.com/khasinski/final-fantasy-x-decomp)
@@ -2369,6 +2375,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **God of War II** — [cxldsakeb/GoW2-nativo-PS2](https://github.com/cxldsakeb/GoW2-nativo-PS2) — *Static recompilation.*
 - **Gran Turismo 2000** — [virtualonno/turismo2000](https://github.com/virtualonno/turismo2000) — *Matching decompilation and disassembly of the PS2 prototype.*
 - **Gran Turismo 3: A-Spec** — [gustavocanepa/gt3-decomp](https://github.com/gustavocanepa/gt3-decomp)
+- **Gran Turismo 3: A-Spec (turismo3)** — [virtualonno/turismo3](https://github.com/virtualonno/turismo3) — *Matching decompilation and disassembly.*
 - **Gran Turismo 4** ✦ — [gustavocanepa/gt4-decomp](https://github.com/gustavocanepa/gt4-decomp) — *The repository describes the project as AI-assisted.*
 - **Gran Turismo 4** — [Kaezzey/gt4-staticrecomp](https://github.com/Kaezzey/gt4-staticrecomp) — *Static recompilation.*
 - **Gran Turismo 4 (gt4-native)** — [gustavocanepa/gt4-native](https://github.com/gustavocanepa/gt4-native) — *Port.*
@@ -2572,7 +2579,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PlayStation 3
 
-> 📦 **75 projects**
+> 📦 **76 projects**
 
 - **3D Dot Game Heroes (Cubic.Heroes)** — [irnutsmurt/Cubic.Heroes](https://github.com/irnutsmurt/Cubic.Heroes) — *Static recompilation for Windows and Linux. Beta.*
 - **Armored Core 4 (AC4-Port)** — [SulphurS16/AC4-Port](https://github.com/SulphurS16/AC4-Port) — *Port.*
@@ -2647,6 +2654,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Twisted Metal** — [franklincg/twisted-metal-2012-ps3-native-port](https://github.com/franklincg/twisted-metal-2012-ps3-native-port) — *Port.*
 - **Twisted Metal** — [sp00nznet/twistedmetal](https://github.com/sp00nznet/twistedmetal) — *Static recompilation.*
 - **White Knight Chronicles II** — [WK2D/White-Knight-Chronicles-2-Recomp](https://github.com/WK2D/White-Knight-Chronicles-2-Recomp) — *Static recompilation.*
+- **White Knight Chronicles II (Byte Match)** — [amritadyne/White-Knight-Chronicles-2-JP-Byte-Match](https://github.com/amritadyne/White-Knight-Chronicles-2-JP-Byte-Match) — *Matching decompilation of the Japanese version 1.15.*
 - **Yakuza: Dead Souls** — [canersaka/Yakuza-Dead-Souls-EX](https://github.com/canersaka/Yakuza-Dead-Souls-EX)
 - **Yakuza: Dead Souls** — [canersaka/Yakuza-Dead-Souls-Recompiled](https://github.com/canersaka/Yakuza-Dead-Souls-Recompiled) — *Static recompilation.*
 
@@ -3712,7 +3720,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## PC / DOS
 
-> 📦 **605 projects**
+> 📦 **609 projects**
 
 - **1NSANE (1NSANE Recompiled)** — [AntAir267/1nsane-recompiled](https://github.com/AntAir267/1nsane-recompiled) — *Static recompilation of the Windows game for Linux and Windows. Alpha; requires the GOG release.*
 - **3D Maze** — [x86matthew/Playable3DMaze](https://github.com/x86matthew/Playable3DMaze)
@@ -3833,6 +3841,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Diablo (devilution-nx)** — [lantus/devilution-nx](https://github.com/lantus/devilution-nx) — *Port. Inactive or archived.*
 - **Diablo II** — [psi29a/d2decomped](https://github.com/psi29a/d2decomped)
 - **Diablo II (redivivus)** — [jaenster/redivivus](https://github.com/jaenster/redivivus)
+- **Diablo III (d3-decomp)** — [Maikiller/d3-decomp](https://github.com/Maikiller/d3-decomp) — *Work-in-progress reconstruction of the 64-bit 2.8.0 client.*
 - **Digger (Digger Remastered (sobomax fork))** — [sobomax/digger](https://github.com/sobomax/digger)
 - **Dishonored** — [ectrc/dishonoredrecompiled](https://github.com/ectrc/dishonoredrecompiled)
 - **Disney's Hercules Action Game (PC decompilation)** — [Torisutan/hercules1997-pc-decomp](https://github.com/Torisutan/hercules1997-pc-decomp) — *Work-in-progress matching decompilation of the 1997 Windows release.*
@@ -3860,6 +3869,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **The Elder Scrolls V: Skyrim (Android)** — [ttom795/Skyrim_Android](https://github.com/ttom795/Skyrim_Android) — *Static recompilation.*
 - **Empire Earth (TerranDomain)** — [Doridian/TerranDomain](https://github.com/Doridian/TerranDomain) — *Port based on a decompilation of the 2001 Windows game.*
 - **Empire Earth: The Art of Conquest** — [Protryon/empire_earth](https://github.com/Protryon/empire_earth)
+- **Europa 1400: The Guild (Guild Rebrew)** — [maci0/guild-rebrew](https://github.com/maci0/guild-rebrew) — *C reconstruction of the English and German server libraries.*
 - **EverQuest (Titanium client decompilation)** — [eqdecomp/everquest-titanium-decomp](https://github.com/eqdecomp/everquest-titanium-decomp) — *Decompilation project targeting the 2005 Titanium client.*
 - **EverQuest Trilogy** — [eqdecomp/everquest-trilogy-decomp](https://github.com/eqdecomp/everquest-trilogy-decomp)
 - **Eye of the Beholder (eob-decomp)** — [episcopus/eob-decomp](https://github.com/episcopus/eob-decomp) — *Matching DOS decompilation and portable C port with an SDL3 host.*
@@ -3940,6 +3950,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Hi-Octane (Hi-Octane Recomp)** — [framerateuk/hioctane-recomp](https://github.com/framerateuk/hioctane-recomp) — *Native port for Windows and Steam Deck with widescreen rendering.*
 - **Hitman: Codename 47** — [0danny/re47](https://github.com/0danny/re47)
 - **Hitman: Codename 47 (ReHitman)** — [ReGlacier/ReHitman](https://github.com/ReGlacier/ReHitman)
+- **Holiday Island (holidaydecomp)** — [maci0/holidaydecomp](https://github.com/maci0/holidaydecomp) — *Object Pascal reconstruction of the Windows 3.1 game with a modern multiplayer port.*
 - **Homeland** — [bttrdrgn/homeland](https://github.com/bttrdrgn/homeland)
 - **Homeworld 2** — [HaydnTrigg/Homeworld2Classic](https://github.com/HaydnTrigg/Homeworld2Classic)
 - **Hot Wheels Micro Racers** — [Torisutan/HWMR-decomp](https://github.com/Torisutan/HWMR-decomp) — *Work-in-progress decompilation of the Windows executable.*
@@ -4101,6 +4112,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Raptor: Call of the Shadows (skynettx raptor)** — [skynettx/raptor](https://github.com/skynettx/raptor) — *Port.*
 - **Rayman 3: Hoodlum Havoc (rayman3-pc-decomp)** — [Torisutan/rayman3-pc-decomp](https://github.com/Torisutan/rayman3-pc-decomp) — *Decompilation of the Windows version.*
 - **Rayman Arena (raymanarenadecomp)** — [zZeck/raymanarenadecomp](https://github.com/zZeck/raymanarenadecomp) — *Inactive or archived.*
+- **Rayman M (raymanM-pc-decomp)** — [Torisutan/raymanM-pc-decomp](https://github.com/Torisutan/raymanM-pc-decomp) — *Matching decompilation of the Windows version.*
 - **re-stunts** — [CommonLoon102/restunts-bb11](https://github.com/CommonLoon102/restunts-bb11) — *Static recompilation.*
 - **Real War** — [Francessco121/real-war-decomp](https://github.com/Francessco121/real-war-decomp)
 - **The Reap (friol recompilation)** — [friol/thereap](https://github.com/friol/thereap) — *Static recompilation of the Windows game to C++ for Windows 10 and 11.*
