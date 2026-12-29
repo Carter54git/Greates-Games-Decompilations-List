@@ -6,13 +6,13 @@
 
 **Explore game decompilations, disassemblies, static recompilations, open engines and source ports — organized by original platform.**
 
-![projects](https://img.shields.io/badge/projects-4842-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-324-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--29-555?style=for-the-badge)
+![projects](https://img.shields.io/badge/projects-4846-8A2BE2?style=for-the-badge) ![platforms](https://img.shields.io/badge/platforms-55-2ea44f?style=for-the-badge) ![reimplementations](https://img.shields.io/badge/reimplementations-324-1f6feb?style=for-the-badge) ![source ports](https://img.shields.io/badge/source%20ports-150-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--29-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 29, 2026** · **+20 projects**
+> **December 29, 2026** · **+24 projects**
 
 - [Halo 3 (summers-aaron)](https://github.com/summers-aaron/halo-3-xbox-360) · Xbox 360
 - [Silent Hill 3 (HUNK2)](https://github.com/HUNK2/silent-hill-3-decomp) · PlayStation 2
@@ -34,6 +34,10 @@
 - [Widget Workshop](https://github.com/LunarLaurus/widget-workshop-decomp) · PC / DOS
 - [Body Harvest (Adam's Ant Farm)](https://github.com/LunarLaurus/adams-ant-farm-recomp) · Nintendo 64
 - [Prey (1995 DOS prototype)](https://github.com/Zekken01/prey95-decomp) · PC / DOS
+- [Chronicles of the Early Tang (J2ME)](https://xianliflc.github.io/java_port_games/chutang/index.en.html) · Mobile
+- [Netherworld Chronicle: The Witch's Tale (J2ME)](https://xianliflc.github.io/java_port_games/mojie/index.en.html) · Mobile
+- [Sonic the Hedgehog (Sonic SMS Remake)](https://sonic-sms-remake.blogspot.com/p/one.html) · Master System
+- [Sonic the Hedgehog 2 (Sonic SMS Remake 2)](https://sonic-sms-remake.blogspot.com/p/two.html) · Master System
 
 ## How to read this list
 
@@ -47,7 +51,7 @@ A game that shipped on several machines is listed under the version the reposito
 > **Work in progress:** many projects are unfinished. Read the repository before treating it as a complete source tree. Bring your own legally obtained game data; this list does not host assets.
 
 <p align="center">
-<a href="https://github.com/SamidyFR/Game-Decompilations/blob/main/CREDITS.md">Credits</a> · <a href="https://github.com/SamidyFR/Game-Decompilations/blob/main/CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/SubmitGame/awesome-decomp-games">awesome-decomp-games</a> · <a href="https://github.com/justxor/awesome-decomp-games-ru">awesome-decomp-games-ru</a> · <a href="https://portedgames.com/recompiled-games/">Daily status tracker</a>
+<a href="https://github.com/SamidyFR/Game-Decompilations/blob/main/CREDITS.md">Credits</a> · <a href="https://github.com/SamidyFR/Game-Decompilations/blob/main/CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/SubmitGame/awesome-decomp-games">awesome-decomp-games</a> · <a href="https://github.com/justxor/awesome-decomp-games-ru">awesome-decomp-games-ru</a> · <a href="https://portedgames.com/recompiled-games/">Daily status tracker</a> · <a href="https://pcportwatch.com/">PC Port Watch</a>
 </p>
 
 ## Contents
@@ -58,7 +62,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 🔵 Sega
 
-[Master System](#master-system) <sub>6</sub> · [Sega Genesis / Mega Drive](#sega-genesis--mega-drive) <sub>58</sub> · [Game Gear](#game-gear) <sub>3</sub> · [Sega 32X](#sega-32x) <sub>2</sub> · [Sega CD](#sega-cd) <sub>7</sub> · [Sega Saturn](#sega-saturn) <sub>11</sub> · [Dreamcast](#dreamcast) <sub>31</sub>
+[Master System](#master-system) <sub>8</sub> · [Sega Genesis / Mega Drive](#sega-genesis--mega-drive) <sub>58</sub> · [Game Gear](#game-gear) <sub>3</sub> · [Sega 32X](#sega-32x) <sub>2</sub> · [Sega CD](#sega-cd) <sub>7</sub> · [Sega Saturn](#sega-saturn) <sub>11</sub> · [Dreamcast](#dreamcast) <sub>31</sub>
 
 ### 🎮 Sony
 
@@ -70,7 +74,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ### 💻 Computer, mobile, and web
 
-[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>11</sub> · [PC / DOS](#pc--dos) <sub>623</sub> · [Mobile](#mobile) <sub>117</sub> · [Web / Flash](#web--flash) <sub>4</sub>
+[PC-98](#pc-98) <sub>2</sub> · [ZX Spectrum](#zx-spectrum) <sub>50</sub> · [Commodore 64](#commodore-64) <sub>14</sub> · [Commodore VIC-20](#commodore-vic-20) <sub>2</sub> · [Amiga](#amiga) <sub>17</sub> · [Atari 8-bit](#atari-8-bit) <sub>3</sub> · [Atari ST](#atari-st) <sub>3</sub> · [Apple II](#apple-ii) <sub>9</sub> · [BBC Micro / Acorn](#bbc-micro--acorn) <sub>16</sub> · [Amstrad CPC](#amstrad-cpc) <sub>2</sub> · [Mac](#mac) <sub>11</sub> · [PC / DOS](#pc--dos) <sub>623</sub> · [Mobile](#mobile) <sub>119</sub> · [Web / Flash](#web--flash) <sub>4</sub>
 
 ### 🕹️ Arcade, other hardware, and tools
 
@@ -1749,14 +1753,16 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Master System
 
-> 📦 **6 projects**
+> 📦 **8 projects**
 
 - **Alex Kidd in Miracle World** — [lhsazevedo/akmw](https://github.com/lhsazevedo/akmw)
 - **Dragon Crystal** — [trykaar/dc-sms-dasm](https://github.com/trykaar/dc-sms-dasm) — *Disassembly. Inactive or archived.*
 - **Lord of the Sword** — [Isotarge/lotsdisasm](https://github.com/Isotarge/lotsdisasm) — *Disassembly. Inactive or archived.*
 - **Power Strike (disassembly + reskin toolkit)** — [noema-lands/power-strike-teardown](https://github.com/noema-lands/power-strike-teardown) — *Disassembly.*
 - **Sonic the Hedgehog** — [mstan/SonicTheHedgehogSMSRecomp](https://github.com/mstan/SonicTheHedgehogSMSRecomp) — *Static recompilation.*
+- **Sonic the Hedgehog (Sonic SMS Remake)** — [sonic-sms-remake.blogspot.com](https://sonic-sms-remake.blogspot.com/p/one.html) — *Fan remake of the Master System and Game Gear game.*
 - **Sonic the Hedgehog 2 (8-bit) (s2smsdisasm)** — [sonicretro/s2smsdisasm](https://github.com/sonicretro/s2smsdisasm) — *Disassembly. Inactive or archived.*
+- **Sonic the Hedgehog 2 (Sonic SMS Remake 2)** — [sonic-sms-remake.blogspot.com](https://sonic-sms-remake.blogspot.com/p/two.html) — *Fan remake of the Master System and Game Gear game.*
 
 <p align="right"><a href="#contents">↑ back to top</a></p>
 
@@ -2303,7 +2309,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Burnout 3: Takedown (Burn3)** — [UwUCammie/Burn3](https://github.com/UwUCammie/Burn3) — *Static recompilation.*
 - **Burnout 3: Takedown (Burnout 3 Native)** — [u0rhs/burnout3-native](https://github.com/u0rhs/burnout3-native) — *Native port based on the retail decompilation for Windows, Linux and macOS.*
 - **Burnout 3: Takedown (Burnout 3: Takedown - PC port)** — [danielgomesvieira2000/burnout3-pc](https://github.com/danielgomesvieira2000/burnout3-pc) — *Port.*
-- **Burnout 3: Takedown (retail decomp)** — [u0rhs/burnout3-retail-decomp](https://github.com/u0rhs/burnout3-retail-decomp)
+- **Burnout 3: Takedown (retail decomp)** — [u0rhs/burnout3-retail-decomp](https://github.com/u0rhs/burnout3-retail-decomp) — *For playable builds, see [Burnout 3 Native](https://github.com/u0rhs/burnout3-native/releases).*
 - **Burnout Dominator** — [literalynn/BurnoutDominatorReversed](https://github.com/literalynn/BurnoutDominatorReversed) — *Static recompilation.*
 - **Call of Duty 2: Big Red One** — [SmokeDoggy044/CoD2-BRO-Decomp](https://github.com/SmokeDoggy044/CoD2-BRO-Decomp)
 - **Cartoon Network Racing** — [TekRantGaming/cartoon-network-racing-recompiled](https://github.com/TekRantGaming/cartoon-network-racing-recompiled) — *Static recompilation.*
@@ -4007,7 +4013,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **LEGO Racers (racers-portable)** — [isledecomp/racers-portable](https://github.com/isledecomp/racers-portable)
 - **LEGO Racers 2 (racers2-pc-decomp)** — [Torisutan/racers2-pc-decomp](https://github.com/Torisutan/racers2-pc-decomp) — *Work-in-progress matching decompilation of the Windows release.*
 - **LEGO Racers 2 (racers2-pc-sdl)** — [Torisutan/racers2-pc-sdl](https://github.com/Torisutan/racers2-pc-sdl) — *Portable SDL engine based on the 2001 PC game.*
-- **LEGO Racers 2 (racersdecomp)** — [racersdecomp/racers2](https://github.com/racersdecomp/racers2) — *Work-in-progress matching decompilation of the retail Windows release.*
+- **LEGO Racers 2 (racersdecomp)** — [racersdecomp/racers2](https://github.com/racersdecomp/racers2) — *Matching decompilation of the retail Windows release.*
 - **LEGO Rock Raiders** — [ProjectReversio/LegoRockRaiders](https://github.com/ProjectReversio/LegoRockRaiders)
 - **LEGO Rock Raiders (OpenLRR)** — [trigger-segfault/OpenLRR](https://github.com/trigger-segfault/OpenLRR) — *Inactive or archived.*
 - **LEGO Star Wars II: The Original Trilogy (opensagadev)** — [opensagadev/lsw2](https://github.com/opensagadev/lsw2) — *Matching decompilation of the PC release.*
@@ -4361,7 +4367,7 @@ A game that shipped on several machines is listed under the version the reposito
 
 ## Mobile
 
-> 📦 **117 projects**
+> 📦 **119 projects**
 
 - **After Burner Climax (PS Vita)** — [Rinnegatamante/afterburner-vita](https://github.com/Rinnegatamante/afterburner-vita) — *Port.*
 - **Age of Speed 2** — [Llamaware/age-of-speed2](https://github.com/Llamaware/age-of-speed2)
@@ -4387,6 +4393,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Castlevania: Grimoire of Souls** — [GoodLuckTrying/Castlevania-Grimoire-of-Souls-Recomp](https://github.com/GoodLuckTrying/Castlevania-Grimoire-of-Souls-Recomp) — *Static recompilation.*
 - **Castlevania: Symphony of the Night (PS Vita)** — [Rinnegatamante/sotn-vita](https://github.com/Rinnegatamante/sotn-vita) — *Port.*
 - **Chiki's Chase** — [gays-studio/ChikisChaseAPK](https://github.com/gays-studio/ChikisChaseAPK)
+- **Chronicles of the Early Tang (J2ME)** — [xianliflc.github.io](https://xianliflc.github.io/java_port_games/chutang/index.en.html) — *Unofficial AI-assisted Godot port. Game builds and documentation only, no port source code.*
 - **Cut The Rope** — [Bingies24/CtRCrossPlatform](https://github.com/Bingies24/CtRCrossPlatform)
 - **Cut the Rope (Cut the Rope: DX)** — [yell0wsuit/cuttherope-dx](https://github.com/yell0wsuit/cuttherope-dx)
 - **Cut The Rope (cuttherope-dx)** — [Bingies24/cuttherope-dx](https://github.com/Bingies24/cuttherope-dx)
@@ -4435,6 +4442,7 @@ A game that shipped on several machines is listed under the version the reposito
 - **Minigore 2: Zombies (Linux ARM)** — [EapRules/minigore2-native-arm](https://github.com/EapRules/minigore2-native-arm) — *Port.*
 - **Mixels Rush** — [Nugetinc/MixelsRushDecompilation](https://github.com/Nugetinc/MixelsRushDecompilation)
 - **Modern Combat 2: Black Pegasus ( BackStabRecomp)** — [jessicanataliagta/AndroidRecomp](https://github.com/jessicanataliagta/AndroidRecomp) — *Static recompilation.*
+- **Netherworld Chronicle: The Witch's Tale (J2ME)** — [xianliflc.github.io](https://xianliflc.github.io/java_port_games/mojie/index.en.html) — *Unofficial AI-assisted Godot port. Game builds and documentation only, no port source code.*
 - **On The Run 2** — [caramelcupcakes842/On-The-Run-2-Decomp](https://github.com/caramelcupcakes842/On-The-Run-2-Decomp)
 - **On The Run Vegas** — [caramelcupcakes842/On-The-Run-Vegas-Decomp](https://github.com/caramelcupcakes842/On-The-Run-Vegas-Decomp)
 - **On The Run: The Getaway** — [caramelcupcakes842/On-The-Run-The-Getaway](https://github.com/caramelcupcakes842/On-The-Run-The-Getaway)
@@ -4908,7 +4916,7 @@ These are not matching decompilations. They are open engines written by reading 
 - **Shenmue I & II (New Yokosuka)** — [brynnb/new-yokosuka](https://github.com/brynnb/new-yokosuka) — *Browser multiplayer recreation of the Dreamcast games' worlds. Story progression is in development.*
 - **SimCity 4 (DeSCAi4)** — [CadenKalez/DeSCAi4](https://github.com/CadenKalez/DeSCAi4) — *Engine reimplementation, PC / DOS.*
 - **SkiFree (skifree-wasm)** — [Cbeck527/skifree-wasm](https://github.com/Cbeck527/skifree-wasm) — *Reverse-engineered C reimplementation of the Windows game with native and WebAssembly builds.*
-- **Sonic the Hedgehog 1, 2 and 3 & Knuckles (OpenGGF)** — [OpenGGF/OpenGGF](https://github.com/OpenGGF/OpenGGF) — *Java engine for the Sega Genesis games. Requires original ROMs.*
+- **Sonic the Hedgehog 1, 2 and 3 & Knuckles (OpenGGF)** — [OpenGGF/OpenGGF](https://github.com/OpenGGF/OpenGGF) — *Java engine for the Sega Genesis games. Includes a Sonic CD development preview. Requires original game files.*
 - **SSI Gold Box games (SilverMachine)** — [DrEvil-TitaniumHelix/silver-machine](https://github.com/DrEvil-TitaniumHelix/silver-machine) — *Engine reimplementation, PC / DOS.*
 - **Star Wars Jedi Knight: Dark Forces II (OpenJKDF2)** — [shinyquagsire23/OpenJKDF2](https://github.com/shinyquagsire23/OpenJKDF2) — *Engine reimplementation, PC / DOS.*
 - **Star Wars: Battlefront I & II (openbf)** — [sprucey149/openbf](https://github.com/sprucey149/openbf) — *Engine reimplementation, PC / DOS.*
