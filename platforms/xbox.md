@@ -1,0 +1,226 @@
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
+
+# Xbox
+
+> 📦 **216 projects**
+
+- **007: Agent Under Fire (XBE Recomp)** — [hk21x/007-agentunderfire-recomp](https://github.com/hk21x/007-agentunderfire-recomp) — *Static recompilation.*
+- **007: Everything or Nothing (XBE Recomp)** — [hk21x/007eon-recomp](https://github.com/hk21x/007eon-recomp) — *Static recompilation.*
+- **007: From Russia with Love** — [TGP482/007FRWL-XBERecomp](https://github.com/TGP482/007FRWL-XBERecomp) — *Static recompilation.*
+- **007: Nightfire** — [stefredcore/Nightfire-Recomp](https://github.com/stefredcore/Nightfire-Recomp) — *Static recompilation.*
+- **007: NightFire (hk21x)** — [hk21x/nightfire-recomp](https://github.com/hk21x/nightfire-recomp) — *Static recompilation.*
+- **007: NightFire (remastered fork)** — [papand7/nightfire-recomp](https://github.com/papand7/nightfire-recomp) — *Static recompilation.*
+- **007: NightFire (TGP482)** — [TGP482/007Nightfire-XBERecomp](https://github.com/TGP482/007Nightfire-XBERecomp) — *Static recompilation.*
+- **Aliens versus Predator: Extinction (AVP-Extinction-Port)** — [Adolini1715/AVP-Extinction-Port](https://github.com/Adolini1715/AVP-Extinction-Port) — *Static recompilation and PC port of the original Xbox version.*
+- **America's Army: Rise of a Soldier** — [possessed1911/AAROAS-XBERecomp](https://github.com/possessed1911/AAROAS-XBERecomp) — *Static recompilation.*
+- **America's Army: Rise of a Soldier (AARoaS-XBERecomp)** — [PepperBelly01/AARoaS-XBERecomp](https://github.com/PepperBelly01/AARoaS-XBERecomp) — *Static recompilation.*
+- **Amped 2** — [bertibertig/Amped2-Recomp](https://github.com/bertibertig/Amped2-Recomp) — *Static recompilation.*
+- **Batman Begins** — [christiansmmc/BatmanBeginsRecomp](https://github.com/christiansmmc/BatmanBeginsRecomp) — *Static recompilation.*
+- **Black** — [portingpete/Black-2006-Recomp](https://github.com/portingpete/Black-2006-Recomp) — *Static recompilation.*
+- **Black (Android, Black-Continue)** — [UnknuwProjects/Black-Continue](https://github.com/UnknuwProjects/Black-Continue) — *Static recompilation.*
+- **Black (Android, RanggaCasper)** — [RanggaCasper/Black-Android](https://github.com/RanggaCasper/Black-Android) — *Static recompilation.*
+- **Black (Black - XBE Recomp)** — [TGP482/BLACK-XBERecomp](https://github.com/TGP482/BLACK-XBERecomp) — *Static recompilation.*
+- **BLACK (black-pc)** — [Spark198rus/black-pc](https://github.com/Spark198rus/black-pc) — *Port.*
+- **Black (macOS)** — [elpetese/black-macos-recomp](https://github.com/elpetese/black-macos-recomp) — *Static recompilation.*
+- **Black (XBE Multiplayer)** — [Peterson047/BLACK-XBEMultiplayer](https://github.com/Peterson047/BLACK-XBEMultiplayer) — *Static recompilation.*
+- **Blinx 2: Masters of Time and Space** — [apexJCL/blinx2-recomp](https://github.com/apexJCL/blinx2-recomp) — *Static recompilation.*
+- **Blood Wake** — [minimalice92/bloodwake-recomp](https://github.com/minimalice92/bloodwake-recomp) — *Static recompilation.*
+- **Bloody Roar Extreme** — [bromurok/BloodyRoarExtremeRecomp](https://github.com/bromurok/BloodyRoarExtremeRecomp) — *Static recompilation.*
+- **Bloody Roar Extreme (Switch)** — [xsaja/brextreme-nx](https://github.com/xsaja/brextreme-nx) — *Static recompilation.*
+- **Breakdown** — [Heromachine/Breakdown-Recompilation](https://github.com/Heromachine/Breakdown-Recompilation) — *Static recompilation.*
+- **Breakdown (Breakdown-XBERecomp)** — [vini1264/Breakdown-XBERecomp](https://github.com/vini1264/Breakdown-XBERecomp) — *Static recompilation.*
+- **Brute Force** — [Tzeentchnet/BruteForce](https://github.com/Tzeentchnet/BruteForce) — *Static recompilation.*
+- **Buffy the Vampire Slayer** — [wiluss/btvs-recomp](https://github.com/wiluss/btvs-recomp) — *Static recompilation.*
+- **Buffy the Vampire Slayer (Hellmouth)** — [djrobson5/Hellmouth-buffy-recomp](https://github.com/djrobson5/Hellmouth-buffy-recomp) — *Static recompilation.*
+- **Buffy the Vampire Slayer: Chaos Bleeds** — [KaikoClanworth1/buffy-chaos-bleeds-pc](https://github.com/KaikoClanworth1/buffy-chaos-bleeds-pc) — *Port.*
+- **Burnout** — [Heromachine/Burnout-Recompilation](https://github.com/Heromachine/Burnout-Recompilation) — *Static recompilation.*
+- **Burnout 2: Point of Impact** — [timftw21/burnout2-recompilation](https://github.com/timftw21/burnout2-recompilation) — *Static recompilation.*
+- **Burnout 3** — [mxmstr/Burnout3Recomp](https://github.com/mxmstr/Burnout3Recomp)
+- **Burnout 3: Takedown** — [sp00nznet/burnout3](https://github.com/sp00nznet/burnout3)
+- **Burnout 3: Takedown** — [xenophobentx/takedawn](https://github.com/xenophobentx/takedawn) — *Static recompilation.*
+- **Burnout 3: Takedown (PS5)** — [griches/PS5_Burnout3](https://github.com/griches/PS5_Burnout3) — *Port.*
+- **Call of Duty 2: Big Red One (native loader)** — [SmokeDoggy044/CoD2-BRO-Native-Loader](https://github.com/SmokeDoggy044/CoD2-BRO-Native-Loader) — *Port.*
+- **Call of Duty: Finest Hour (Finest Hour Remastered)** — [crazyriddler/FinestHourRemastered](https://github.com/crazyriddler/FinestHourRemastered) — *Port.*
+- **Castlevania: Curse of Darkness** — [Neguchads/Castlevania-COD-Recomp](https://github.com/Neguchads/Castlevania-COD-Recomp) — *Static recompilation.*
+- **The Chronicles of Riddick: Escape from Butcher Bay (Riddick Recompiled)** — [jeremybris/Riddick-Recompiled](https://github.com/jeremybris/Riddick-Recompiled) — *Native PC static recompilation of the US Xbox release.*
+- **Codename: Kids Next Door – Operation: V.I.D.E.O.G.A.M.E.** — [Pallypots/Kids-Next-Door-D.E.C.O.M.P.](https://github.com/Pallypots/Kids-Next-Door-D.E.C.O.M.P.)
+- **Colin McRae Rally 2005** — [projectedan/McRae05-XBE-Recomp](https://github.com/projectedan/McRae05-XBE-Recomp) — *Static recompilation.*
+- **Conflict: Global Terror** — [PotatoRecomp/CGT-XBERecomp](https://github.com/PotatoRecomp/CGT-XBERecomp) — *Static recompilation.*
+- **Conker: Live & Reloaded (Android)** — [codepdbh/conker-android-evolved](https://github.com/codepdbh/conker-android-evolved) — *Static recompilation.*
+- **Conker: Live & Reloaded (cdetv)** — [cdetv/conker-live-recompiled](https://github.com/cdetv/conker-live-recompiled) — *Static recompilation.*
+- **Conker: Live & Reloaded (conker-lr-recomp)** — [rashevskyv/conker-lr-recomp](https://github.com/rashevskyv/conker-lr-recomp) — *Static recompilation.*
+- **Conker: Live & Reloaded (live-and-recompiled)** — [giacomozama/live-and-recompiled](https://github.com/giacomozama/live-and-recompiled) — *Static recompilation.*
+- **Conker: Live & Reloaded (Recomped & Reloaded)** — [Mabec-games/Conker-Recomped-and-Reloaded](https://github.com/Mabec-games/Conker-Recomped-and-Reloaded) — *Static recompilation.*
+- **Counter-Strike (Xbox)** — [randomize6711/csx-recomp](https://github.com/randomize6711/csx-recomp) — *Static recompilation.*
+- **Crimson Skies: High Road to Revenge** — [saironbusatto/CrimsonSkiesRecomp](https://github.com/saironbusatto/CrimsonSkiesRecomp) — *Static recompilation.*
+- **Darkwatch (arizona-vamp-recomp)** — [Clergyman0013/arizona-vamp-recomp](https://github.com/Clergyman0013/arizona-vamp-recomp) — *Static recompilation.*
+- **Darkwatch (Darker Edition)** — [linkssy2/DarkwatchDarkerEdition](https://github.com/linkssy2/DarkwatchDarkerEdition) — *Static recompilation.*
+- **Dead or Alive 2 Ultimate** — [parkerallan/doa2u-recomp](https://github.com/parkerallan/doa2u-recomp) — *Static recompilation.*
+- **Dead or Alive 2 Ultimate (doa2u-re)** — [NoRain211/doa2u-re](https://github.com/NoRain211/doa2u-re) — *Static recompilation.*
+- **Dead or Alive 2 Ultimate (DOA2U-XBERecomp)** — [vini1264/DOA2U-XBERecomp](https://github.com/vini1264/DOA2U-XBERecomp) — *Static recompilation.*
+- **Dead or Alive 3** — [parkerallan/doa3-recomp](https://github.com/parkerallan/doa3-recomp) — *Static recompilation.*
+- **Dead or Alive 3** — [NoRain211/doa3-re](https://github.com/NoRain211/doa3-re) — *Static recompilation.*
+- **Dead or Alive 3 (Android)** — [Wannamingo/DOA3](https://github.com/Wannamingo/DOA3) — *Port.*
+- **Dead or Alive Xtreme Beach Volleyball** — [NoRain211/doaxvb-re](https://github.com/NoRain211/doaxvb-re)
+- **Dead or Alive Xtreme Beach Volleyball (doaxbv-re)** — [NoRain211/doaxbv-re](https://github.com/NoRain211/doaxbv-re) — *Static recompilation.*
+- **Def Jam: Fight for NY** — [vyanhursky/DefJamFFNY-recomp](https://github.com/vyanhursky/DefJamFFNY-recomp) — *Static recompilation.*
+- **Def Jam: Fight for NY** — [comoria08/defjam_recomp](https://github.com/comoria08/defjam_recomp) — *Static recompilation.*
+- **Def Jam: Fight for NY** — [R-drg/defjam-sw](https://github.com/R-drg/defjam-sw) — *Static recompilation.*
+- **Dynasty Warriors 5 (Android)** — [datfooldive/DW5-Android](https://github.com/datfooldive/DW5-Android) — *Static recompilation.*
+- **Enter the Matrix (Xbox Recomp)** — [jeremybris/enter-the-matrix-recomp](https://github.com/jeremybris/enter-the-matrix-recomp) — *Static recompilation of the original Xbox release for Windows.*
+- **Far Cry Instincts** — [VinceIP/fci-recomp](https://github.com/VinceIP/fci-recomp) — *Static recompilation.*
+- **Far Cry Instincts** — [bassobr/Far-Cry-Instincts-Recomp](https://github.com/bassobr/Far-Cry-Instincts-Recomp) — *Static recompilation.*
+- **FlatOut & FlatOut 2 (Apple Silicon)** — [sanyokkua/flatout-xbox-port](https://github.com/sanyokkua/flatout-xbox-port) — *Native Apple Silicon builds based on the original Xbox versions.*
+- **Forza Motorsport (OgForzaRecomp)** — [dimitris-lagos/OgForzaRecomp](https://github.com/dimitris-lagos/OgForzaRecomp) — *Static recompilation of the original Xbox release for Windows.*
+- **Forza Motorsport (Redline Recompiled)** — [DivxPlays/redline-recompiled](https://github.com/DivxPlays/redline-recompiled) — *Static recompilation.*
+- **Frogger Beyond (XBE Recomp)** — [jeremybris/FroggerBeyond-Recompiled](https://github.com/jeremybris/FroggerBeyond-Recompiled) — *Native PC static recompilation of the Xbox release.*
+- **Frogger: Ancient Shadow (Xbox Recompiled)** — [jeremybris/FroggerAncientShadow-Recompiled](https://github.com/jeremybris/FroggerAncientShadow-Recompiled) — *Static recompilation for PC.*
+- **Futurama** — [hiburn8/Futurama-The-Game-The-Recomp](https://github.com/hiburn8/Futurama-The-Game-The-Recomp) — *Static recompilation.*
+- **Futurama (Apple Silicon port)** — [sanyokkua/futurama-xbox-port](https://github.com/sanyokkua/futurama-xbox-port) — *Experimental native port of the Xbox release for Apple Silicon macOS.*
+- **Gauntlet: Dark Legacy (Project Gauntlet)** — [AlexanderGatesDev/Project-Gauntlet](https://github.com/AlexanderGatesDev/Project-Gauntlet) — *Static recompilation.*
+- **Genma Onimusha** — [rafaelkenedy/genma-recomp](https://github.com/rafaelkenedy/genma-recomp) — *Static recompilation.*
+- **The Godfather (Switch)** — [CYBERPUNK20/godfather-nx](https://github.com/CYBERPUNK20/godfather-nx) — *Static recompilation.*
+- **Godzilla: Save the Earth** — [JLAgamer/Godzilla-Save-the-Earth-Xbox-static-recompilation](https://github.com/JLAgamer/Godzilla-Save-the-Earth-Xbox-static-recompilation) — *Static recompilation.*
+- **Grabbed by the Ghoulies** — [SeveerJ/Ghoulies_PC_Recomp](https://github.com/SeveerJ/Ghoulies_PC_Recomp) — *Static recompilation.*
+- **Grabbed by the Ghoulies (kingzmanh)** — [kingzmanh/grabbed-by-the-ghoulies-pc](https://github.com/kingzmanh/grabbed-by-the-ghoulies-pc) — *Static recompilation.*
+- **Gunmetal** — [dingusdev/gunmetal-decomp](https://github.com/dingusdev/gunmetal-decomp)
+- **Half-Life 2** — [sp00nznet/hl2-recomp](https://github.com/sp00nznet/hl2-recomp) — *Static recompilation.*
+- **Halo 2** ✦ — [kirklandsig/halo2-decompiled](https://github.com/kirklandsig/halo2-decompiled)
+- **Halo 2** — [TheRunaway5/Halo-2-Decompiled](https://github.com/TheRunaway5/Halo-2-Decompiled)
+- **Halo 2 (engine recovery)** — [BirchWoodGod/halo2-decomp](https://github.com/BirchWoodGod/halo2-decomp)
+- **Halo 2 (h2recomp)** — [0xdeafcafe/h2r](https://github.com/0xdeafcafe/h2r) — *Static recompilation for macOS and Linux.*
+- **Halo: Combat Evolved** — [halo-re/halo](https://github.com/halo-re/halo) · [punpckhdq/halo](https://github.com/punpckhdq/halo)
+- **Halo: Combat Evolved (Anbernic RG35XX H)** — [kirklandsig/halo-ce-anbernic-rg35xx](https://github.com/kirklandsig/halo-ce-anbernic-rg35xx) — *Port.*
+- **Halo: Combat Evolved (Apple Vision Pro)** — [mitchaiet/master-chef](https://github.com/mitchaiet/master-chef) — *Port.*
+- **Halo: Combat Evolved (ChupathingyCE)** — [ChupathingyCE/chupathingyce](https://github.com/ChupathingyCE/chupathingyce) — *Port.*
+- **Halo: Combat Evolved (Halo 64)** — [JackTulli/halo-64](https://github.com/JackTulli/halo-64) — *Port.*
+- **Halo: Combat Evolved (Project Reach)** — [chrissotraidis/projectreach](https://github.com/chrissotraidis/projectreach) — *Port.*
+- **Halo: Combat Evolved (PS Vita)** — [BirchWoodGod/halo-ce-vita](https://github.com/BirchWoodGod/halo-ce-vita) — *Port.*
+- **Halo: Combat Evolved (VR)** — [moistman42069/HaloCE-DecompRemix-VR-PC-Android](https://github.com/moistman42069/HaloCE-DecompRemix-VR-PC-Android) — *Port.*
+- **Halo: Combat Evolved (warthog-xbox)** — [ChupathingyCE/warthog-xbox](https://github.com/ChupathingyCE/warthog-xbox) — *Port.*
+- **Harry Potter and the Chamber of Secrets** — [MiddleDucky/HP-COS-Xbox-Recomp](https://github.com/MiddleDucky/HP-COS-Xbox-Recomp) — *Static recompilation.*
+- **Harry Potter and the Philosopher's Stone** — [MiddleDucky/HP-PS-Xbox-Recomp](https://github.com/MiddleDucky/HP-PS-Xbox-Recomp) — *Static recompilation.*
+- **The Hobbit (BilboRecomp)** — [Wakiry/BilboRecomp](https://github.com/Wakiry/BilboRecomp) — *Native PC port of the Xbox release by static recompilation.*
+- **I-Ninja (I-Ninja Recompiled)** — [jeremybris/I-Ninja-Recompiled](https://github.com/jeremybris/I-Ninja-Recompiled) — *Static recompilation.*
+- **The Incredible Hulk: Ultimate Destruction** — [lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-](https://github.com/lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-) — *Static recompilation.*
+- **Iron Phoenix** — [godspirit00/IronPhoenix_port](https://github.com/godspirit00/IronPhoenix_port) — *Static recompilation.*
+- **Jade Empire (JadeEmpire-Recompiled)** — [jeremybris/JadeEmpire-Recompiled](https://github.com/jeremybris/JadeEmpire-Recompiled) — *Static recompilation.*
+- **Jet Set Radio Future** — [KeybadeBlox/JSRF-Decompilation](https://codeberg.org/KeybadeBlox/JSRF-Decompilation)
+- **Jet Set Radio Future (Jet Set Radio Future Unleashed)** — [JuMatt/JetSetRadioFuture-Unleashed](https://github.com/JuMatt/JetSetRadioFuture-Unleashed) — *Port.*
+- **Jet Set Radio Future (JSRF Unleashed NX)** — [Eladerino/JetSetRadioFuture-Unleashed-NX](https://github.com/Eladerino/JetSetRadioFuture-Unleashed-NX) — *Static recompilation.*
+- **Jet Set Radio Future (jsrf-decomp)** — [andrewnakas/jsrf-decomp](https://github.com/andrewnakas/jsrf-decomp) — *Matching decompilation of the original Xbox release.*
+- **Jet Set Radio Future (JSRF-PC)** — [spriteice/JSRF-PC](https://github.com/spriteice/JSRF-PC) — *Port based on JSRF Unleashed with Windows and Linux support.*
+- **Jet Set Radio Future (JSRF-Recomp)** — [Miggas/JSRF-Recomp](https://github.com/Miggas/JSRF-Recomp) — *Static recompilation.*
+- **Jet Set Radio Future (Recomp)** — [andeecollard/jsrf-recomp](https://github.com/andeecollard/jsrf-recomp)
+- **Jet Set Radio Future (Xbox 360)** — [EduDicaseGameplay/JetSetRadioFuture-X360](https://github.com/EduDicaseGameplay/JetSetRadioFuture-X360) — *Static recompilation.*
+- **Juiced (Android)** — [Ihor-Ihorevych/JuicedRecomp](https://github.com/Ihor-Ihorevych/JuicedRecomp) — *Static recompilation.*
+- **Land of the Dead: Road to Fiddler's Green (papabearltxxp)** — [papabearltxxp/fiddlers-green-xbox-recomp](https://github.com/papabearltxxp/fiddlers-green-xbox-recomp) — *Static recompilation of the Xbox game for Windows.*
+- **The Legend of Spyro: A New Beginning (spyro-anb-pc)** — [Starkka15/spyro-anb-pc](https://github.com/Starkka15/spyro-anb-pc) — *Static recompilation.*
+- **Links 2004** — [cgpartlow/Links2004-XBERecomp](https://github.com/cgpartlow/Links2004-XBERecomp) — *Static recompilation.*
+- **The Lord of the Rings: The Two Towers** — [Gumpolas/TooTawersRecomp](https://github.com/Gumpolas/TooTawersRecomp) — *Static recompilation.*
+- **Lord of the Rings; The Third Age** — [Revan67/ThirdAge-Recomp](https://github.com/Revan67/ThirdAge-Recomp) — *Static recompilation.*
+- **Madagascar** — [gerisson1996/MADAGASCAR-NX-PORT](https://github.com/gerisson1996/MADAGASCAR-NX-PORT) — *Static recompilation.*
+- **Marvel Nemesis: Rise of the Imperfects** — [15Cyber/marvel-nemesis-recomp](https://github.com/15Cyber/marvel-nemesis-recomp) — *Static recompilation.*
+- **Marvel vs. Capcom 2** — [dalves408/mvsc2-recomp](https://github.com/dalves408/mvsc2-recomp) — *Static recompilation.*
+- **The Matrix: Path of Neo (XBE Recomp)** — [jeremybris/PathOfNeo-Recomp](https://github.com/jeremybris/PathOfNeo-Recomp) — *Native Windows static recompilation of the US Xbox release.*
+- **Max Payne** — [phobos665/payne-recomp](https://github.com/phobos665/payne-recomp) — *Static recompilation.*
+- **MechAssault** — [maxscipio/SlopAssault](https://github.com/maxscipio/SlopAssault) — *Static recompilation.*
+- **MechAssault 2: Lone Wolf** — [LegendaryXP/Mechassault2-recomp](https://github.com/LegendaryXP/Mechassault2-recomp) — *Static recompilation.*
+- **Medal of Honor: Rising Sun** — [neonoxd/MOHRS-XBERecomp](https://github.com/neonoxd/MOHRS-XBERecomp) — *Static recompilation.*
+- **Mercenaries: Playground of Destruction** — [KraftMacAndChee/Mercenaries-Recompiled](https://github.com/KraftMacAndChee/Mercenaries-Recompiled)
+- **Midnight Club 3: DUB Edition (mc3-web, WebAssembly)** — [LeandroDettmer/mc3-web](https://github.com/LeandroDettmer/mc3-web) — *Static recompilation.*
+- **Midnight Club 3: DUB Edition Remix** — [Masterllgod/midnight-club-3-dub-edition-remix-port-nativo](https://github.com/Masterllgod/midnight-club-3-dub-edition-remix-port-nativo) — *Static recompilation.*
+- **Midnight Club 3: DUB Edition Remix (MC3 Remix Recomp)** — [victorgbd/MC3-Remix-Recomp](https://github.com/victorgbd/MC3-Remix-Recomp) — *Static recompilation for Windows and Xbox One or Series consoles in Developer Mode.*
+- **Midtown Madness 3** — [lakshya16157/midtown-madness-3-PC-Native](https://github.com/lakshya16157/midtown-madness-3-PC-Native) — *Static recompilation.*
+- **Midtown Madness 3** — [MattSG/mm3-recomp](https://github.com/MattSG/mm3-recomp) — *Static recompilation.*
+- **Mortal Kombat: Shaolin Monks** — [OAleex/ShaolinMonksRecomp](https://github.com/OAleex/ShaolinMonksRecomp) — *Static recompilation.*
+- **Mortal Kombat: Shaolin Monks (Android)** — [RanggaCasper/ShaolinMonks-Android](https://github.com/RanggaCasper/ShaolinMonks-Android) — *Static recompilation.*
+- **Mortal Kombat: Shaolin Monks (mksm-recomp)** — [OGmidway/mksm-recomp](https://github.com/OGmidway/mksm-recomp) — *Static recompilation.*
+- **Mortal Kombat: Shaolin Monks (OpenShao)** — [OAleex/OpenShao](https://github.com/OAleex/OpenShao) — *Static recompilation.*
+- **Mortal Kombat: Shaolin Monks (Shaolin Monks NX)** — [Thorhax/ShaolinMonks-NX](https://github.com/Thorhax/ShaolinMonks-NX) — *Static recompilation.*
+- **NBA Street V3 (Android)** — [PrdnID/NSV3-Android](https://github.com/PrdnID/NSV3-Android) — *Android port via static recompilation with Vulkan and SDL3.*
+- **NBA Street Vol. 2 (Gamebreaker)** — [GamebreakerDev/Gamebreaker](https://github.com/GamebreakerDev/Gamebreaker) — *Static recompilation.*
+- **Need for Speed: Most Wanted (Android)** — [RanggaCasper/MostWanted-Android](https://github.com/RanggaCasper/MostWanted-Android) — *Static recompilation.*
+- **Need for Speed: Underground 2 (PS5)** — [bystritskiy/reUndr2-ps5](https://github.com/bystritskiy/reUndr2-ps5) — *Static recompilation.*
+- **Need for Speed: Underground 2 (Switch port)** — [antoxa2584x/nfsu2-sw](https://github.com/antoxa2584x/nfsu2-sw) — *Port.*
+- **New Legends (New-Legends-Recomp)** — [mkalkhoven-po/New-Legends-Recomp](https://github.com/mkalkhoven-po/New-Legends-Recomp) — *Static recompilation.*
+- **NHL Hitz Pro** — [dalves408/nhlhitzpro-recomp](https://github.com/dalves408/nhlhitzpro-recomp) — *Static recompilation.*
+- **The Nightmare Before Christmas: Oogie's Revenge** — [josiahg2502-glitch/OogiesRevengeRecompiled](https://github.com/josiahg2502-glitch/OogiesRevengeRecompiled) — *Static recompilation.*
+- **Ninja Gaiden Black** — [gamboozino/ngbrecomp](https://github.com/gamboozino/ngbrecomp) — *Static recompilation.*
+- **Ninja Gaiden Black / Ninja Gaiden 2** — [mehmetalinya/DECOMP__Ninja](https://github.com/mehmetalinya/DECOMP__Ninja) — *Inactive or archived.*
+- **OpenCE** — [OpenCommunityEdition/OpenCE](https://github.com/OpenCommunityEdition/OpenCE)
+- **Otogi 2: Immortal Warriors (otogi2-recomp)** — [Aghostinbloom/otogi2-recomp](https://github.com/Aghostinbloom/otogi2-recomp) — *Static recompilation.*
+- **Otogi: Myth of Demons** — [Guuzzeji/otogi-xunchain](https://github.com/Guuzzeji/otogi-xunchain) — *Static recompilation.*
+- **Outlaw Golf 2** — [projectedan/OutlawGolf2-XBE-Recomp](https://github.com/projectedan/OutlawGolf2-XBE-Recomp) — *Static recompilation.*
+- **Panzer Dragoon Orta** — [almost-drowned-rat/Orta-Recompiled](https://github.com/almost-drowned-rat/Orta-Recompiled) — *Static recompilation.*
+- **Panzer Dragoon Orta (Android)** — [almost-drowned-rat/Orta-Recompiled-Android](https://github.com/almost-drowned-rat/Orta-Recompiled-Android) — *Static recompilation.*
+- **Panzer Dragoon Orta (SeveerJ)** — [SeveerJ/Orta_PC_Recomp](https://github.com/SeveerJ/Orta_PC_Recomp) — *Static recompilation.*
+- **Predator: Concrete Jungle** — [Adolini1715/Concrete-Jungle-PC](https://github.com/Adolini1715/Concrete-Jungle-PC) — *Static recompilation.*
+- **Prince of Persia: The Sands of Time (reSOT)** — [FulGerNet/rePOP](https://github.com/FulGerNet/rePOP) — *Static recompilation.*
+- **Prince of Persia: Warrior Within (XBE Recomp)** — [jeremybris/WarriorWithin-Recompiled](https://github.com/jeremybris/WarriorWithin-Recompiled) — *Native PC static recompilation of the Xbox release.*
+- **Pro Evolution Soccer 5 (Android)** — [datfooldive/PES5-Android](https://github.com/datfooldive/PES5-Android) — *Static recompilation.*
+- **Project Gotham Racing** — [hk21x/pgr1-recomp](https://github.com/hk21x/pgr1-recomp) — *Static recompilation.*
+- **Project Gotham Racing 2** — [hk21x/pgr2-recomp](https://github.com/hk21x/pgr2-recomp) — *Static recompilation.*
+- **The Punisher (macOS recompilation)** — [erikomis/punisher-recomp](https://github.com/erikomis/punisher-recomp) — *Static recompilation for Apple Silicon macOS with a Metal renderer. The first mission is playable according to the author.*
+- **Quantum Redshift** — [apexJCL/quantum-redshift-recomp](https://github.com/apexJCL/quantum-redshift-recomp) — *Static recompilation.*
+- **RalliSport Challenge 2 (RalliSport Challenge 2 — static recompilation)** — [Mortify7612/RallisportChallenge2-decomp](https://github.com/Mortify7612/RallisportChallenge2-decomp) — *Static recompilation.*
+- **Red Dead Revolver** — [dennisabalo18-bot/red-dead-revolver-pc](https://github.com/dennisabalo18-bot/red-dead-revolver-pc) — *Static recompilation.*
+- **Red Dead Revolver** — [TGP482/RDR-XBERecomp](https://github.com/TGP482/RDR-XBERecomp) — *Static recompilation.*
+- **Scarface: The World Is Yours** — [scarface-decomp/scarface_decomp](https://github.com/scarface-decomp/scarface_decomp)
+- **Scarface: The World Is Yours (scarfacenx)** — [VadimVF2312/scarface-nx](https://github.com/VadimVF2312/scarface-nx) — *Static recompilation of the Xbox release for Nintendo Switch homebrew.*
+- **Shin Megami Tensei: NINE** — [gymzatan/smt-nine-recomp](https://github.com/gymzatan/smt-nine-recomp) — *Static recompilation.*
+- **Silent Hill 4: The Room (Xbox Recomp)** — [AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp](https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp) — *Native Windows static recompilation of the Xbox release.*
+- **The Simpsons: Hit & Run (Xbox recomp)** — [VetTV-Studios/simpsons-hit-and-run-recomp](https://github.com/VetTV-Studios/simpsons-hit-and-run-recomp) — *Static recompilation.*
+- **The Sims** — [abilliontokens/sims1-recomp](https://github.com/abilliontokens/sims1-recomp) — *Static recompilation.*
+- **The Sims 2** — [abilliontokens/sims2-recomp](https://github.com/abilliontokens/sims2-recomp) — *Static recompilation.*
+- **The Sims Bustin' Out** — [sombertwilight-maker/sims-bustin-out-pc-port](https://github.com/sombertwilight-maker/sims-bustin-out-pc-port) — *Static recompilation.*
+- **The Sims: Bustin' Out** — [abilliontokens/bustinout-recomp](https://github.com/abilliontokens/bustinout-recomp) — *Static recompilation.*
+- **Soulcalibur II** — [tmcleroy/soulcalibur2-recomp](https://github.com/tmcleroy/soulcalibur2-recomp) — *Static recompilation.*
+- **Spider-Man (2002)** — [xdivorex-gif/spiderman-2002-pc](https://github.com/xdivorex-gif/spiderman-2002-pc) — *Static recompilation.*
+- **Spider-Man 2** — [SirSymo/SM2-Recomp](https://github.com/SirSymo/SM2-Recomp) — *Static recompilation.*
+- **Spider-Man 2 (Switch)** — [SantiBros/SpiderMan2-2004-NX](https://github.com/SantiBros/SpiderMan2-2004-NX) — *Static recompilation.*
+- **Splashdown (Xbox Recompiled)** — [jeremybris/Splashdown-Recompiled](https://github.com/jeremybris/Splashdown-Recompiled) — *Static recompilation of the US Xbox release for Windows.*
+- **Splinter Cell: Chaos Theory (Switch)** — [itouchdennis/scct-nx](https://github.com/itouchdennis/scct-nx) — *Static recompilation.*
+- **Spyro: A Hero's Tail (spyro-aht-pc)** — [Starkka15/spyro-aht-pc](https://github.com/Starkka15/spyro-aht-pc) — *Static recompilation.*
+- **SSX 3** — [koenhendriks/SSX3-recomp](https://github.com/koenhendriks/SSX3-recomp) — *Static recompilation.*
+- **SSX 3** — [bertibertig/SSX3-Recomp](https://github.com/bertibertig/SSX3-Recomp) — *Static recompilation.*
+- **SSX Tricky** — [GiZcesi/OpenTricky](https://github.com/GiZcesi/OpenTricky) — *Static recompilation.*
+- **SSX Tricky** — [reindance/ssx-tricky-recomp](https://github.com/reindance/ssx-tricky-recomp) — *Static recompilation.*
+- **SSX Tricky** — [MatiasRiveraC/SSX-Tricky-PC](https://github.com/MatiasRiveraC/SSX-Tricky-PC) — *Static recompilation.*
+- **Star Wars: Episode III – Revenge of the Sith (SWROTS-PC)** — [jedijosh920/SWROTS-PC](https://github.com/jedijosh920/SWROTS-PC) — *Port.*
+- **Star Wars: The Clone Wars** — [GTTeancum/StarWars-CloneWars-PC](https://github.com/GTTeancum/StarWars-CloneWars-PC) — *Static recompilation.*
+- **StarCraft: Ghost** — [aknavj/scghost-recomp](https://github.com/aknavj/scghost-recomp) — *Static recompilation.*
+- **Super Monkey Ball Deluxe** — [timftw21/smbd-recompilation](https://github.com/timftw21/smbd-recompilation) — *Static recompilation.*
+- **Tenchu: Return from Darkness** — [Llamapixels/TenchuRFDRecomp](https://github.com/Llamapixels/TenchuRFDRecomp) — *Static recompilation.*
+- **Tenchu: Return from Darkness (matching decompilation)** — [Fuuzetsu/tenchu-3-decomp](https://github.com/Fuuzetsu/tenchu-3-decomp) — *Matching C++ decompilation of the retail Xbox release.*
+- **Tiger Woods PGA Tour 2004** — [projectedan/TigerWoods2004-XBE-Recomp](https://github.com/projectedan/TigerWoods2004-XBE-Recomp) — *Static recompilation.*
+- **TimeSplitters 2** — [phobos665/split2-recomp](https://github.com/phobos665/split2-recomp) — *Static recompilation.*
+- **TimeSplitters: Future Perfect** — [TheDoffman/timesplitters-future-perfect-pc](https://github.com/TheDoffman/timesplitters-future-perfect-pc) — *Port.*
+- **TimeSplitters: Future Perfect (TSFP-XBE)** — [navasemanuel-lab/TSFP-XBE](https://github.com/navasemanuel-lab/TSFP-XBE) — *Static recompilation.*
+- **TimeSplitters: Future Perfect (Xbox decomp)** — [nrgst183/timesplitters-fp-xbox-decomp](https://github.com/nrgst183/timesplitters-fp-xbox-decomp) — *Matching decompilation of the original Xbox release.*
+- **Tom Clancy's Ghost Recon 2** — [ElKev118/ghostrecon2-recomp](https://github.com/ElKev118/ghostrecon2-recomp) — *Static recompilation.*
+- **Tom Clancy's Ghost Recon 2: Summit Strike** — [ElKev118/summitstrike-recomp](https://github.com/ElKev118/summitstrike-recomp) — *Static recompilation.*
+- **Tom Clancy's Splinter Cell: Double Agent** — [TGP482/SCDA-XBERecomp](https://github.com/TGP482/SCDA-XBERecomp) — *Static recompilation.*
+- **Tony Hawk's Pro Skater 2X** — [almost-drowned-rat/THPS2X-Recompiled](https://github.com/almost-drowned-rat/THPS2X-Recompiled) — *Static recompilation.*
+- **Tony Hawk's Underground (thug-pc-port)** — [cdleveille/thug-pc-port](https://github.com/cdleveille/thug-pc-port) — *Static recompilation.*
+- **Tony Hawk's Underground 2 (XBE Recomp)** — [jeremybris/THUG2-Recompiled](https://github.com/jeremybris/THUG2-Recompiled) — *Static recompilation for Windows.*
+- **Top Spin (Max-Spin)** — [djultra64/Max-Spin](https://github.com/djultra64/Max-Spin) — *Static recompilation.*
+- **True Crime: New York City** — [roz1077/true-crime-new-york-city-recomp](https://github.com/roz1077/true-crime-new-york-city-recomp) — *Static recompilation.*
+- **Turok Evolution** — [MarkPremier/EvolutionRecomp](https://github.com/MarkPremier/EvolutionRecomp) — *Static recompilation.*
+- **Turok: Evolution** — [danfreitas97/turok-evolution-recomp](https://github.com/danfreitas97/turok-evolution-recomp) — *Static recompilation.*
+- **Ultimate Spider-Man (Xbox Recompilation)** — [kivi-man/usm-recomp](https://github.com/kivi-man/usm-recomp) — *Static recompilation for Windows and Android.*
+- **Unreal Championship 2** — [ClydeyEXE/uc2-recomp](https://github.com/ClydeyEXE/uc2-recomp) — *Static recompilation.*
+- **Urban Chaos: Riot Response (Burner Edition)** — [linkssy2/UrbanChaosRiotResponseBurnerEdition](https://github.com/linkssy2/UrbanChaosRiotResponseBurnerEdition) — *Static recompilation.*
+- **The Urbz: Sims in the City** — [abilliontokens/urbz-recomp](https://github.com/abilliontokens/urbz-recomp) — *Static recompilation.*
+- **The Warriors** — [Antriksh1984/TheWarriors-XBERecomp](https://github.com/Antriksh1984/TheWarriors-XBERecomp) — *Static recompilation.*
+- **The Warriors** — [Matt-code-d/TheWarriorsRecomp](https://github.com/Matt-code-d/TheWarriorsRecomp) — *Static recompilation.*
+- **Whiplash (Unchained)** — [devall96/Unchained](https://github.com/devall96/Unchained) — *Static recompilation for Windows and Linux.*
+- **Wreckless: The Yakuza Missions** — [sp00nznet/wreckless](https://github.com/sp00nznet/wreckless) — *Static recompilation.*
+- **WWE RAW 2 (RAW 2 Reloaded)** — [elripalda/raw2-reloaded](https://github.com/elripalda/raw2-reloaded) — *Native Windows static recompilation of the original Xbox release.*
+- **X-Men Legends** — [GTTeancum/OpenXML1xbox](https://github.com/GTTeancum/OpenXML1xbox) — *Static recompilation.*
+- **X-Men Legends** — [GTTeancum/XML1-recomp](https://github.com/GTTeancum/XML1-recomp) — *Static recompilation.*
+- **Yu-Gi-Oh! The Dawn of Destiny (yugioh-tdod-pc)** — [dennisabalo18-bot/yugioh-tdod-pc](https://github.com/dennisabalo18-bot/yugioh-tdod-pc) — *Static recompilation of the PAL Xbox release.*
+
+---
+
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)

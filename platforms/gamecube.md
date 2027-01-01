@@ -1,0 +1,217 @@
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
+
+# GameCube
+
+> 📦 **207 projects**
+
+- **Aggressive Inline** — [Spaced1127/Aggressive-Inline-Static-Recomp](https://github.com/Spaced1127/Aggressive-Inline-Static-Recomp) — *Static recompilation.*
+- **Amazing Island** — [EltaleLibrarian/Amazing](https://github.com/EltaleLibrarian/Amazing)
+- **Animal Crossing** — [acreteam/ac-decomp](https://github.com/acreteam/ac-decomp)
+- **Animal Crossing** — [flyngmt/ACGC-PC-Port](https://github.com/flyngmt/ACGC-PC-Port) — *Port.*
+- **Animal Crossing** — [ACreTeam/forest](https://github.com/ACreTeam/forest) — *Port.*
+- **Animal Crossing ( animalcrossing-visionos)** — [chrissotraidis/bellpad](https://github.com/chrissotraidis/bellpad) — *Port.*
+- **Animal Crossing (ACGC-Android-Port)** — [zwaetschge/ACGC-Android-Port](https://github.com/zwaetschge/ACGC-Android-Port) — *Port.*
+- **Animal Crossing (Animal Crossing PC Port - Deluxe Edition)** — [imcynic/ACGC-Deluxe-PC-Port](https://github.com/imcynic/ACGC-Deluxe-PC-Port) — *Port.*
+- **Animal Crossing (gcNX, Switch port)** — [digdat0/ACGC-Switch-Port](https://github.com/digdat0/ACGC-Switch-Port) — *Port.*
+- **Animal Crossing (Nookery)** — [flyngmt/Nookery](https://github.com/flyngmt/Nookery) — *Port.*
+- **Animal Crossing (OpenCrossing-Anbernic)** — [TechProGabe/OpenCrossing-Anbernic](https://github.com/TechProGabe/OpenCrossing-Anbernic) — *Port.*
+- **Animal Crossing (OpenCrossing-Dreamcast)** — [TechProGabe/OpenCrossing-Dreamcast](https://github.com/TechProGabe/OpenCrossing-Dreamcast) — *Port.*
+- **Animal Crossing (OpenCrossing-Xbox)** — [TechProGabe/OpenCrossing-Xbox](https://github.com/TechProGabe/OpenCrossing-Xbox)
+- **Animal Forest e+** — [acreteam/afe-decomp](https://github.com/acreteam/afe-decomp)
+- **Animaniacs: The Great Edgar Hunt** — [ant0-blase/ANIMANIACS-GC-RECOMP](https://github.com/ant0-blase/ANIMANIACS-GC-RECOMP) — *Static recompilation. Inactive or archived.*
+- **Batman Begins (VANDAV0ID)** — [VANDAV0ID/batman-begins-gcn-decomp](https://github.com/VANDAV0ID/batman-begins-gcn-decomp) — *Work-in-progress matching decompilation.*
+- **Battle for Bikini Bottom (Fork: AI)** — [zcanann/bfbb](https://github.com/zcanann/bfbb)
+- **Billy Hatcher and the Giant Egg (EggGame)** — [MedicineHatMan/EggGame](https://github.com/MedicineHatMan/EggGame) — *Decompilation project.*
+- **Chibi-Robo!** — [eavpsp/cbr_decomp](https://github.com/eavpsp/cbr_decomp)
+- **Crash Bandicoot: The Wrath of Cortex** — [denzi-gh/crashwoc-decomp-gc](https://github.com/denzi-gh/crashwoc-decomp-gc)
+- **Crash Bandicoot: The Wrath of Cortex (crashwoc-nuworld)** — [denzi-gh/crashwoc-nuworld](https://github.com/denzi-gh/crashwoc-nuworld) — *Port.*
+- **Crash Bandicoot: The Wrath of Cortex (crashwoc-vita)** — [sebaz07/crashwoc-vita](https://github.com/sebaz07/crashwoc-vita) — *Port.*
+- **Custom Robo (New 3DS)** — [alexander-clawthorne/custom-robo-recomp](https://github.com/alexander-clawthorne/custom-robo-recomp) — *Static recompilation.*
+- **Digimon Battle Chronicle / Rumble Arena 2** — [aoxzh/DigimonBattleChronicleRecomp](https://github.com/aoxzh/DigimonBattleChronicleRecomp) — *Static recompilation.*
+- **Digimon World 4** — [ivanno4317/dw4-gc](https://github.com/ivanno4317/dw4-gc)
+- **Disney Piglet's Big Game** — [tgsm/pbg](https://github.com/tgsm/pbg)
+- **Doshin the Giant** — [break-core/doshin-gc](https://github.com/break-core/doshin-gc)
+- **Eternal Darkness (PS5)** — [griches/PS5_EternalDarkness](https://github.com/griches/PS5_EternalDarkness) — *Port.*
+- **Eternal Darkness: Sanity's Requiem** — [PattyTrish/unending-occlusion](https://github.com/PattyTrish/unending-occlusion)
+- **Eternal Darkness: Sanity's Requiem** — [griches/EternalDarknessRecomp](https://github.com/griches/EternalDarknessRecomp) — *Static recompilation.*
+- **Eternal Darkness: Sanity's Requiem (Eternal-Darkness---Decompile)** — [psdwizzard/Eternal-Darkness---Decompile](https://github.com/psdwizzard/Eternal-Darkness---Decompile)
+- **F-Zero GX (F-ZERO GLINUX)** — [Mabec-games/F-ZERO-GLINUX](https://github.com/Mabec-games/F-ZERO-GLINUX) — *Port.*
+- **F-Zero GX (FZeroGX-nx)** — [Thaolia/FZeroGX-nx](https://github.com/Thaolia/FZeroGX-nx) — *Decompilation-based Nintendo Switch port.*
+- **F-Zero GX (fzerogx-recomp)** — [ethannicholas/fzerogx-recomp](https://github.com/ethannicholas/fzerogx-recomp) — *Static recompilation.*
+- **F-Zero GX (karamzov123)** — [karamzov123/fzero-gx-decomp](https://github.com/karamzov123/fzero-gx-decomp)
+- **F-Zero GX (rayanht)** — [rayanht/fzgx](https://github.com/rayanht/fzgx)
+- **Final Fantasy Crystal Chronicles** — [zcanann/FFCC-Decomp](https://github.com/zcanann/FFCC-Decomp)
+- **Fire Emblem: Path of Radiance (Cenzo239)** — [Cenzo239/path-of-radiance-decomp](https://github.com/Cenzo239/path-of-radiance-decomp) — *Matching decompilation project.*
+- **Fire Emblem: Path of Radiance (eduffd)** — [eduffd/fire-emblem-path-of-radiance-decomp](https://github.com/eduffd/fire-emblem-path-of-radiance-decomp) — *Matching decompilation of the GameCube release.*
+- **Fire Emblem: Path of Radiance (fe9gc)** — [fluxcompile/fe9gc](https://github.com/fluxcompile/fe9gc) — *GameCube decompilation.*
+- **Fire Emblem: Path of Radiance (fepor)** — [fire-emblem-decomp/fepor](https://github.com/fire-emblem-decomp/fepor) — *Decompilation and native PC port.*
+- **Gauntlet Dark Legacy** — [sabishii-bit/Gauntlet-Dark-Legacy-Decompilation](https://github.com/sabishii-bit/Gauntlet-Dark-Legacy-Decompilation)
+- **Gauntlet: Dark Legacy (PC port)** — [sabishii-bit/Gauntlet-Dark-Legacy-PC-Port](https://github.com/sabishii-bit/Gauntlet-Dark-Legacy-PC-Port) — *Port.*
+- **GoldenEye: Rogue Agent** — [ant0-blase/goldeneye-rag-decomp](https://github.com/ant0-blase/goldeneye-rag-decomp)
+- **Gyakuten Saiban 3 (kiosk demo)** — [atasro2/pwaa3demo](https://github.com/atasro2/pwaa3demo) — *Disassembly.*
+- **Harry Potter and the Chamber of Secrets** — [ant0-blase/HPCOS-GC-RECOMP](https://github.com/ant0-blase/HPCOS-GC-RECOMP) — *Static recompilation. Inactive or archived.*
+- **Harvest Moon: A Wonderful Life** — [ChrisNonyminus/hmawl](https://github.com/ChrisNonyminus/hmawl)
+- **Hot Wheels: Velocity X (VelocityX-GC-Decompilation)** — [Octoblimp/VelocityX-GC-Decompilation](https://github.com/Octoblimp/VelocityX-GC-Decompilation) — *Decompilation project.*
+- **The Incredibles** — [seilc/incredibles](https://github.com/seilc/incredibles)
+- **Kirby Air Ride** — [doldecomp/kar](https://github.com/doldecomp/kar)
+- **Kirby Air Ride (KAR)** — [wowjinxy/KAR](https://github.com/wowjinxy/KAR)
+- **Kirby Air Ride (sonsegajp)** — [sonsegajp/Kirby-Air-Ride-Recompiled](https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled) — *Static recompilation.*
+- **The Legend of Spyro: A New Beginning** — [pabhb2-bnnuy/purple-dragon-recomp](https://github.com/pabhb2-bnnuy/purple-dragon-recomp) — *Native PC port by static recompilation.*
+- **The Legend of Zelda: Four Swords Adventures** — [sh1ftmaker/fsa](https://github.com/sh1ftmaker/fsa)
+- **The Legend of Zelda: The Wind Waker** — [zeldaret/tww](https://github.com/zeldaret/tww)
+- **The Legend of Zelda: The Wind Waker** — [centollOS/SwitchWaker](https://github.com/centollOS/SwitchWaker) — *Port.*
+- **The Legend of Zelda: The Wind Waker (BlueWake)** — [chrissotraidis/bluewake](https://github.com/chrissotraidis/bluewake)
+- **The Legend of Zelda: The Wind Waker (Deep Sea)** — [AH64-dll/DeepSea](https://github.com/AH64-dll/DeepSea) — *Port.*
+- **The Legend of Zelda: The Wind Waker (Recomp)** — [elliotttate/Wind-Waker-Recomp](https://github.com/elliotttate/Wind-Waker-Recomp)
+- **The Legend of Zelda: The Wind Waker (WindowWaker)** — [MaskeZenY/WindowWaker](https://github.com/MaskeZenY/WindowWaker) — *Port.*
+- **The Legend of Zelda: The Wind Waker (ww)** — [sp00nznet/ww](https://github.com/sp00nznet/ww)
+- **The Legend of Zelda: Twilight Princess** — [zeldaret/tp](https://github.com/zeldaret/tp) — *GameCube version.*
+- **The Legend of Zelda: Twilight Princess** — [BgbrhrWatchinOVO/dusklight-ps4](https://github.com/BgbrhrWatchinOVO/dusklight-ps4)
+- **The Legend of Zelda: Twilight Princess (dusklight (HayatoG Switch fork))** — [HayatoG/dusklight](https://github.com/HayatoG/dusklight)
+- **The Legend of Zelda: Twilight Princess (Dusklight)** — [TwilitRealm/dusklight](https://github.com/TwilitRealm/dusklight) — *Port.*
+- **The Legend of Zelda: Twilight Princess (tp-port (mbayonal))** — [mbayonal/tp-port](https://github.com/mbayonal/tp-port) — *Port.*
+- **LEGO Star Wars: The Video Game** — [ellierocks767/lsw1-decomp](https://github.com/ellierocks767/lsw1-decomp)
+- **LEGO Star Wars: The Video Game (lsw1-decomp)** — [ellierocks/lsw1-decomp](https://github.com/ellierocks/lsw1-decomp)
+- **Luigi's Mansion** — [sage-of-mirrors/zmansion](https://github.com/sage-of-mirrors/zmansion)
+- **Luigi's Mansion** — [sp00nznet/luigismansion](https://github.com/sp00nznet/luigismansion) — *Static recompilation.*
+- **Luigi's Mansion (Android)** — [JayElDragon/luigis-mansion-android](https://github.com/JayElDragon/luigis-mansion-android) — *Port.*
+- **Luigi's Mansion (lm-decomp)** — [SomeJakeGuy/lm-decomp](https://github.com/SomeJakeGuy/lm-decomp)
+- **Luigi's Mansion (Luigi's Mansion Recompiled)** — [rob646464/luigis-mansion-recompiled](https://github.com/rob646464/luigis-mansion-recompiled) — *Static recompilation.*
+- **Luigi's Mansion (PS5)** — [leafyjerk/PS5_LuigisMansion](https://github.com/leafyjerk/PS5_LuigisMansion) — *Port.*
+- **Luigi's Mansion (Switch)** — [StevensND/lm-nx](https://github.com/StevensND/lm-nx) — *Port.*
+- **Luigi's Mansion (ThePlayerRolo)** — [ThePlayerRolo/lm-decomp](https://github.com/ThePlayerRolo/lm-decomp)
+- **Mario Kart: Double Dash!!** — [doldecomp/mkdd](https://github.com/doldecomp/mkdd)
+- **Mario Kart: Double Dash!!** — [ethannicholas/mariokartdd-recomp](https://github.com/ethannicholas/mariokartdd-recomp) — *Static recompilation.*
+- **Mario Kart: Double Dash!! (project-tandem, badcompany94)** — [badcompany94-rcmp/project-tandem](https://github.com/badcompany94-rcmp/project-tandem) — *Static recompilation.*
+- **Mario Party 4** — [mariopartyrd/marioparty4](https://github.com/mariopartyrd/marioparty4)
+- **Mario Party 4** — [mariopartyrd/partyboard](https://github.com/mariopartyrd/partyboard) — *Port.*
+- **Mario Party 4 (Party Board (zeranemesis port))** — [zeranemesis/Marioparty4](https://github.com/zeranemesis/Marioparty4) — *Port.*
+- **Mario Party 5** — [mariopartyrd/marioparty5](https://github.com/mariopartyrd/marioparty5)
+- **Mario Party 6** — [mariopartyrd/marioparty6](https://github.com/mariopartyrd/marioparty6)
+- **Mario Party 6** — [iirg4x/mp6-native-port](https://github.com/iirg4x/mp6-native-port) — *Port.*
+- **Mario Party 6 (marioparty6)** — [iirg4x/marioparty6](https://github.com/iirg4x/marioparty6)
+- **Mario Party 7** — [mariopartyrd/marioparty7](https://github.com/mariopartyrd/marioparty7)
+- **Mario Party 7 (ChanceTimeGame)** — [ChanceTimeGame/marioparty7](https://github.com/ChanceTimeGame/marioparty7) — *GameCube decompilation project.*
+- **Mario Party 7 (MP7 Recompiled)** — [Vyzroh/mp7-recomp](https://github.com/Vyzroh/mp7-recomp) — *Static recompilation project for the US GameCube release.*
+- **Mario Superstar Baseball** — [roeming/mssb-dtk](https://github.com/roeming/mssb-dtk)
+- **Mario Superstar Baseball** — [roeming/mssbDecomp](https://github.com/roeming/mssbDecomp) — *Inactive or archived.*
+- **Mario Superstar Baseball (mssb-decomp)** — [nlopez99/mssb-decomp](https://github.com/nlopez99/mssb-decomp)
+- **Medal of Honor: Frontline** — [kyleckroeger/moh-frontline-decomp](https://github.com/kyleckroeger/moh-frontline-decomp)
+- **Medal of Honor: Frontline** — [ant0-blase/MOHFrontline-GC-RECOMP](https://github.com/ant0-blase/MOHFrontline-GC-RECOMP) — *Static recompilation. Inactive or archived.*
+- **Medal of Honor: Frontline** — [goodshepherd23/MOHFrontline-Recomp](https://github.com/goodshepherd23/MOHFrontline-Recomp) — *Static recompilation.*
+- **Medal of Honor: Rising Sun** — [lifewillbeokay/moh-rising-sun](https://github.com/lifewillbeokay/moh-rising-sun)
+- **MeleePC** — [999sian/melee-pc](https://github.com/999sian/melee-pc)
+- **Metal Gear Solid: The Twin Snakes** — [GirianSeed/mgstts](https://github.com/GirianSeed/mgstts)
+- **Metal Gear Solid: The Twin Snakes (Recomp)** — [alphanu1/msg-twinsnakes-recomp](https://github.com/alphanu1/msg-twinsnakes-recomp)
+- **Metal Gear Solid: The Twin Snakes (Twin Snakes Recomp)** — [gminustwo/mgs-snakes](https://github.com/gminustwo/mgs-snakes) — *Static recompilation.*
+- **Metroid Prime 1** — [primedecomp/prime](https://github.com/primedecomp/prime)
+- **Metroid Prime 2** — [primedecomp/echoes](https://github.com/primedecomp/echoes)
+- **Metroid Prime 2: Echoes** — [Odrannnn/MetroidPrime2Port](https://github.com/Odrannnn/MetroidPrime2Port) — *Port.*
+- **Metroid Prime 3: Corruption E3 Prototype** — [PrimeDecomp/corruption-proto](https://github.com/PrimeDecomp/corruption-proto)
+- **Metroid Prime Port** — [Odrannnn/MetroidPrimePort](https://github.com/Odrannnn/MetroidPrimePort) — *Port.*
+- **Mortal Kombat: Deadly Alliance** — [ShulkMaster/mk-da](https://github.com/ShulkMaster/mk-da)
+- **MVP Baseball 2005** — [mitsevox/mvp2005](https://github.com/mitsevox/mvp2005)
+- **MVP Baseball 2005 (MVP05-Plus)** — [spy-jam/MVP05-Plus](https://github.com/spy-jam/MVP05-Plus) — *Static recompilation.*
+- **Naruto: Gekitō Ninja Taisen! 4** — [doldecomp/gnt4](https://github.com/doldecomp/gnt4)
+- **NASCAR: Dirt to Daytona** — [ABadGame/dirt-to-daytona-decomp](https://github.com/ABadGame/dirt-to-daytona-decomp)
+- **NBA Street V3** — [recomp-code/street-recomp-v3](https://github.com/recomp-code/street-recomp-v3) — *Static recompilation.*
+- **NDDEMO (tech demo)** — [cualquiercosa327/nddemo](https://github.com/cualquiercosa327/nddemo) — *Inactive or archived.*
+- **NDDEMO (tech demo)** — [CelestialAmber/nddemo](https://github.com/CelestialAmber/nddemo)
+- **Need for Speed: Underground (nfsu1web, browser)** — [yurasmetanka/nfsu1web](https://github.com/yurasmetanka/nfsu1web) — *Static recompilation.*
+- **Need for Speed: Underground 2 (GameCube)** — [octavioCuatrochio/nfsu2-gcpc](https://github.com/octavioCuatrochio/nfsu2-gcpc)
+- **NFL Blitz 2003** — [8bitninja64/NFLBlitz2003-PC](https://github.com/8bitninja64/NFLBlitz2003-PC) — *Static recompilation.*
+- **NFL Street 2** — [mitsevox/nflstreet2](https://github.com/mitsevox/nflstreet2)
+- **NFL Street 2 (NFLStreet2-Recomp)** — [rac08241988/NFLStreet2-Recomp](https://github.com/rac08241988/NFLStreet2-Recomp) — *Static recompilation.*
+- **Nintendo Puzzle Collection: Dr. Mario 64** — [NewGBAXL/drmario64-gc](https://github.com/NewGBAXL/drmario64-gc)
+- **Paper Mario: The Thousand-Year Door** — [doldecomp/ttyd](https://github.com/doldecomp/ttyd)
+- **Paper Mario: The Thousand-Year Door** — [NWPlayer123/PaperMario2](https://github.com/NWPlayer123/PaperMario2) — *Inactive or archived.*
+- **Paper Mario: The Thousand-Year Door (all seven versions)** — [LLCOOLT/ttyd](https://github.com/LLCOOLT/ttyd)
+- **Paper Mario: The Thousand-Year Door (Paper Cut)** — [LLCOOLT/paper-cut](https://github.com/LLCOOLT/paper-cut) — *Port.*
+- **Phantasy Star Online Episode I & II Plus** — [zeroz41/pso-decomp](https://github.com/zeroz41/pso-decomp)
+- **Pikmin (Open Nectar PC Port)** — [SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port](https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port)
+- **Pikmin (PS3)** — [MattyKen619/Pikmin-PS3-Port](https://github.com/MattyKen619/Pikmin-PS3-Port) — *Port.*
+- **Pikmin 1** — [projectPiki/pikmin](https://github.com/projectPiki/pikmin)
+- **Pikmin 2** — [projectPiki/pikmin2](https://github.com/projectPiki/pikmin2)
+- **Pokemon Colosseum** — [dougchansan/pkmn-colosseum](https://github.com/dougchansan/pkmn-colosseum)
+- **Pokémon Channel** — [imyourhuckleberryponcho/Pokemon-Channel-Decomp](https://github.com/imyourhuckleberryponcho/Pokemon-Channel-Decomp)
+- **Pokémon Channel (PkmnChannelRecomp)** — [GameRecomp/PkmnChannelRecomp](https://github.com/GameRecomp/PkmnChannelRecomp) — *Static recompilation with native and browser targets, built from the player's disc image.*
+- **Pokémon Colosseum (colosseum-mb)** — [pret/colosseum-mb](https://github.com/pret/colosseum-mb) — *Inactive or archived.*
+- **Pokémon Colosseum (launcher)** — [chasem-dev/colosseum-launcher](https://github.com/chasem-dev/colosseum-launcher) — *Port.*
+- **Ratatouille** — [ZounaModding/RatDecomp](https://github.com/ZounaModding/RatDecomp)
+- **Ratatouille (January 2006 prototype)** — [seilc/rat](https://github.com/seilc/rat)
+- **Resident Evil 0 (re0gc)** — [fluxcompile/re0gc](https://github.com/fluxcompile/re0gc) — *Matching GameCube decompilation.*
+- **Resident Evil 3: Nemesis (re3gc)** — [fluxcompile/re3gc](https://github.com/fluxcompile/re3gc) — *Decompilation of the GameCube version.*
+- **Resident Evil 4** — [adonis-singh/re4](https://github.com/adonis-singh/re4)
+- **Resident Evil – Code: Veronica X** — [fmil95/recvx-gc-decomp](https://github.com/fmil95/recvx-gc-decomp)
+- **Scooby-Doo! Night of 100 Frights** — [josiahg2502-glitch/Scooby-Doo-Refrightened](https://github.com/josiahg2502-glitch/Scooby-Doo-Refrightened) — *Static recompilation.*
+- **Scooby-Doo! Unmasked** — [josiahg2502-glitch/Scooby-Doo-ReMasked](https://github.com/josiahg2502-glitch/Scooby-Doo-ReMasked) — *Static recompilation.*
+- **Shadow the Hedgehog** — [dev-camo/shadow-decomp](https://github.com/dev-camo/shadow-decomp)
+- **Shadow the Hedgehog** — [BigSnek9/ShadowRecomp](https://github.com/BigSnek9/ShadowRecomp) — *Static recompilation.*
+- **Shadow the Hedgehog (NukkoroRecomp)** — [ZenKazeX/NukkoroRecomp](https://github.com/ZenKazeX/NukkoroRecomp) — *Static recompilation.*
+- **Shadow the Hedgehog (STH-Recompiled)** — [FlyinRabit205/STH-Recompiled](https://github.com/FlyinRabit205/STH-Recompiled) — *Static recompilation.*
+- **The Sims 2** — [natebag/Sims2DECOMP](https://github.com/natebag/Sims2DECOMP)
+- **Skies of Arcadia Legends** — [rainchus/SkiesofArcadiaLegends](https://github.com/rainchus/SkiesofArcadiaLegends)
+- **Skies of Arcadia Legends** — [ogdanimal/SkiesOfArcadiaLegends-Recomp](https://github.com/ogdanimal/SkiesOfArcadiaLegends-Recomp) — *Static recompilation.*
+- **Sonic Adventure 2: Battle** — [roeming/SA2B](https://github.com/roeming/SA2B)
+- **Sonic Adventure 2: Battle (OpenSA2)** — [kittycache9/OpenSA2](https://github.com/kittycache9/OpenSA2) — *Static recompilation.*
+- **Sonic Adventure 2: Battle (sa2-nx)** — [ChanseyIsTheBest/sa2-nx](https://github.com/ChanseyIsTheBest/sa2-nx) — *Static recompilation.*
+- **Sonic CD (Sonic Gems Collection)** — [Clownacy/Sonic-CD-Decompilation](https://github.com/Clownacy/Sonic-CD-Decompilation)
+- **Sonic Heroes** — [teclilla18/sonic-heroes-recomp](https://github.com/teclilla18/sonic-heroes-recomp) — *Static recompilation.*
+- **Sonic Riders** — [doldecomp/sonicriders](https://github.com/doldecomp/sonicriders)
+- **Sonic Riders** — [teclilla18/sonic-riders-recomp](https://github.com/teclilla18/sonic-riders-recomp) — *Static recompilation.*
+- **Sonic Riders (Tournament Edition)** — [RidersBoulevard/sonicriderste](https://github.com/RidersBoulevard/sonicriderste)
+- **Sonic the Hedgehog CD (Sonic Gems Collection version)** — [~benoitren/soniccddecompilation](https://git.sr.ht/~benoitren/soniccddecompilation)
+- **Soulcalibur II** — [jackpoison-prog/RingOut](https://github.com/jackpoison-prog/RingOut)
+- **Spawn: Armageddon (Spawn-Armageddon-PC)** — [ErasedSin/Spawn-Armageddon-PC](https://github.com/ErasedSin/Spawn-Armageddon-PC) — *Static recompilation of the US GameCube release for Windows.*
+- **SpongeBob SquarePants (SpongeBobRecomp)** — [Spaced1127/SpongeBobRecomp](https://github.com/Spaced1127/SpongeBobRecomp) — *Static recompilation.*
+- **The Spongebob Squarepants Movie** — [decomp.dev](https://decomp.dev/bfbbdecomp/tssm)
+- **The SpongeBob SquarePants Movie** — [bfbbdecomp/tssm](https://github.com/bfbbdecomp/tssm)
+- **SpongeBob SquarePants: Battle for Bikini Bottom** — [bfbbdecomp/bfbb](https://github.com/bfbbdecomp/bfbb)
+- **SSX on Tour** — [highcmd/ssx-on-tour-psp-recomp](https://github.com/highcmd/ssx-on-tour-psp-recomp) — *Static recompilation.*
+- **Star Fox Adventures** — [renakunisaki/sfadebug](https://github.com/renakunisaki/sfadebug)
+- **Star Fox Adventures (foxhollow)** — [JackPriceBurns/foxhollow](https://github.com/JackPriceBurns/foxhollow)
+- **Star Fox Adventures (PS Vita)** — [tchisholm20/starfox-adventures-vita](https://github.com/tchisholm20/starfox-adventures-vita) — *Port.*
+- **Star Fox Adventures (SFA-Decomp)** — [zcanann/SFA-Decomp](https://github.com/zcanann/SFA-Decomp)
+- **Star Fox: Assault** — [xSNAIRZx/star-fox-assault-recomp](https://github.com/xSNAIRZx/star-fox-assault-recomp) — *Static recompilation.*
+- **Star Wars: Rogue Squadron II – Rogue Leader (Red Two)** — [gminustwo/red_two](https://github.com/gminustwo/red_two) — *Static recompilation.*
+- **Super Mario Strikers** — [yannicksuter/smstrikers-decomp](https://github.com/yannicksuter/smstrikers-decomp)
+- **Super Mario Strikers** — [aharonahdoot/StrikersRecomp](https://github.com/aharonahdoot/StrikersRecomp) — *Static recompilation.*
+- **Super Mario Strikers (BallPad)** — [chrissotraidis/ballpad](https://github.com/chrissotraidis/ballpad) — *Port.*
+- **Super Mario Strikers (PC Port)** — [new-coke/strikers](https://github.com/new-coke/strikers)
+- **Super Mario Strikers (Quest 3 Strikers)** — [LanceSweatpants/Strikers-Quest-MR](https://github.com/LanceSweatpants/Strikers-Quest-MR)
+- **Super Mario Sunshine** — [doldecomp/sms](https://github.com/doldecomp/sms)
+- **Super Mario Sunshine** — [griches/PS5_Sunshine](https://github.com/griches/PS5_Sunshine)
+- **Super Mario Sunshine** — [chasem-dev/sms-pc-port](https://github.com/chasem-dev/sms-pc-port) — *Port.*
+- **Super Mario Sunshine** — [QbeRoot/sms](https://github.com/QbeRoot/sms) — *Inactive or archived.*
+- **Super Mario Sunshine (Android)** — [jbcgames/sms-android](https://github.com/jbcgames/sms-android) — *Port.*
+- **Super Mario Sunshine (Graffito, Japan)** — [ryanbevins/Graffito-Decomp](https://github.com/ryanbevins/Graffito-Decomp)
+- **Super Mario Sunshine (Recomp)** — [chrissotraidis/sunpad](https://github.com/chrissotraidis/sunpad)
+- **Super Mario Sunshine (SMS)** — [JimB16/SMS](https://github.com/JimB16/SMS) — *Disassembly. Inactive or archived.*
+- **Super Mario Sunshine (sms-launcher)** — [chasem-dev/sms-launcher](https://github.com/chasem-dev/sms-launcher) — *Static recompilation.*
+- **Super Mario Sunshine (sms-pc-port)** — [TekRantGaming/sms-pc-port](https://github.com/TekRantGaming/sms-pc-port) — *Port.*
+- **Super Mario Sunshine (sms-port, PAL)** — [zeranemesis/sms-port](https://github.com/zeranemesis/sms-port) — *Port.*
+- **Super Mario Sunshine (sms-switch)** — [chasem-dev/sms-switch](https://github.com/chasem-dev/sms-switch) — *Port.*
+- **Super Monkey Ball** — [camthesaxman/smb-decomp](https://github.com/camthesaxman/smb-decomp/)
+- **Super Monkey Ball 2 (libmkb)** — [ComplexPlane/libmkb](https://github.com/ComplexPlane/libmkb) — *Inactive or archived.*
+- **Super Smash Bros. Melee** — [doldecomp/melee](https://github.com/doldecomp/melee)
+- **Super Smash Bros. Melee** — [TechProGabe/Melee-X](https://github.com/TechProGabe/Melee-X) — *Port.*
+- **Super Smash Bros. Melee (FRAY)** — [PsiLupan/FRAY](https://github.com/PsiLupan/FRAY) — *Static recompilation. Inactive or archived.*
+- **Super Smash Bros. Melee (gd-melee-workspace)** — [GurekamDhillon/gd-melee-workspace](https://github.com/GurekamDhillon/gd-melee-workspace) — *Port.*
+- **Super Smash Bros. Melee (Melee Unlocked)** — [Hero88go/melee-unlocked](https://github.com/Hero88go/melee-unlocked)
+- **Super Smash Bros. Melee (melee360, Xbox 360)** — [codepdbh/melee360](https://github.com/codepdbh/melee360) — *Port.*
+- **Super Smash Bros. Melee (MeleePad)** — [chrissotraidis/meleepad](https://github.com/chrissotraidis/meleepad) — *Port.*
+- **Super Smash Bros. Melee (OpenSmash (Melee engine: opensmash-melee-pc))** — [turtlesoupy/opensmash](https://github.com/turtlesoupy/opensmash) — *Port.*
+- **Super Smash Bros. Melee (PS3)** — [Mayo1970/melee-ps3](https://github.com/Mayo1970/melee-ps3) — *Port.*
+- **Super Smash Bros. Melee (YAMPP)** — [sonsegajp/YAMPP](https://github.com/sonsegajp/YAMPP) — *Port.*
+- **Tales of Symphonia (Competing Worlds)** — [MolotovMan1263/competingworlds-recomp](https://github.com/MolotovMan1263/competingworlds-recomp) — *Recompilation of the US GameCube release.*
+- **Viewtiful Joe (Recompful Joe)** — [IlluminaeX/Recompful-Joe](https://github.com/IlluminaeX/Recompful-Joe) — *Static recompilation of the US GameCube release for Windows.*
+- **Viewtiful Joe 2 (Recompful Joe 2)** — [IlluminaeX/Recompful-Joe-2](https://github.com/IlluminaeX/Recompful-Joe-2) — *Static recompilation of the US GameCube release for Windows.*
+- **Wario World** — [sabishii-bit/wwdcmp](https://github.com/sabishii-bit/wwdcmp)
+- **Wario World (BigSnek9)** — [BigSnek9/wario-world-recomp](https://github.com/BigSnek9/wario-world-recomp) — *Static recompilation.*
+- **Wave Race: Blue Storm** — [ethannicholas/bluestorm-recomp](https://github.com/ethannicholas/bluestorm-recomp) — *Static recompilation.*
+- **WWE Day of Reckoning 2** — [Spaced1127/DOR2-Static-Recomp](https://github.com/Spaced1127/DOR2-Static-Recomp) — *Static recompilation.*
+- **XD: Gale of Darkness** — [TeamOrre/xd-decomp](https://github.com/TeamOrre/xd-decomp)
+
+---
+
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)

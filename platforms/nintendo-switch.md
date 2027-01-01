@@ -1,0 +1,174 @@
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
+
+# Nintendo Switch
+
+> 📦 **164 projects**
+
+- **13 Sentinels: Aegis Rim (13SentinelsRecomp)** — [WenVil/13SentinelsRecomp](https://github.com/WenVil/13SentinelsRecomp) — *Static recompilation.*
+- **Animal Crossing: New Horizons (ACNHRecomp)** — [Nycolazs/ACNHRecomp](https://github.com/Nycolazs/ACNHRecomp) — *Static recompilation.*
+- **ARMS** — [VirtuaQuest/Arms-Rearmed](https://github.com/VirtuaQuest/Arms-Rearmed) — *Static recompilation.*
+- **Astral Chain** — [captainj-sparrow/astral-chain-pc-recomp](https://github.com/captainj-sparrow/astral-chain-pc-recomp) — *Static recompilation.*
+- **Astral Chain (AC-Recomp)** — [swaymun/AC-Recomp](https://github.com/swaymun/AC-Recomp) — *Static recompilation.*
+- **Astral Chain (Astral Chain PC)** — [Puddz/AstralChain-PC](https://github.com/Puddz/AstralChain-PC) — *Static recompilation.*
+- **Bayonetta 2 (B2recomp)** — [K0NL/B2recomp](https://github.com/K0NL/B2recomp) — *Static recompilation.*
+- **Bayonetta 3 (B3-Express)** — [LuvAbyss/B3-Express](https://github.com/LuvAbyss/B3-Express) — *Static recompilation.*
+- **Bayonetta 3 (bayo3-recomp)** — [aoxzh/bayo3-recomp](https://github.com/aoxzh/bayo3-recomp) — *Static recompilation.*
+- **Bayonetta 3 (Witch Time)** — [Zexyen/Witch-Time](https://github.com/Zexyen/Witch-Time) — *Static recompilation.*
+- **Cruis'n Blast** — [darkuni/cruisn-blast-recomp](https://github.com/darkuni/cruisn-blast-recomp) — *Static recompilation.*
+- **Dark Souls Remastered (Android)** — [kvse/DarkSoulsDroidRecomp](https://github.com/kvse/DarkSoulsDroidRecomp) — *Static recompilation.*
+- **Dark Souls Remastered (lordran-native)** — [Nishikori-Yui/lordran-native](https://github.com/Nishikori-Yui/lordran-native) — *Port.*
+- **Diablo II: Resurrected (d2r-mobile)** — [jhaizhou-ops/d2r-mobile](https://github.com/jhaizhou-ops/d2r-mobile) — *Port.*
+- **Diablo II: Resurrected (d2r-mobile)** — [d2r-mobile/d2r-mobile](https://github.com/d2r-mobile/d2r-mobile) — *Port.*
+- **Diablo III (Android port)** — [Desm0nt/diablo3-port](https://github.com/Desm0nt/diablo3-port) — *Port.*
+- **Donkey Kong Bananza (Switch 2, DKB Recomp)** — [Lucas-blip-png/dkb-pc-recomp](https://github.com/Lucas-blip-png/dkb-pc-recomp) — *Static recompilation.*
+- **Fire Emblem Engage** — [xgc1986/engage-pc-recomp](https://github.com/xgc1986/engage-pc-recomp) — *Static recompilation.*
+- **Fire Emblem Engage (imalti0r)** — [imalti0r/engage-pc-recomp](https://github.com/imalti0r/engage-pc-recomp) — *Static recompilation.*
+- **Fire Emblem Warriors (fefw)** — [vexcited/fefw](https://github.com/vexcited/fefw)
+- **Fire Emblem: Fortune's Weave (decomp)** — [vexcited/FireEmblemFortunesWeave](https://github.com/vexcited/FireEmblemFortunesWeave)
+- **Fire Emblem: Fortune's Weave (fefw-recomp)** — [Goldoire/fefw-recomp](https://github.com/Goldoire/fefw-recomp) — *Static recompilation.*
+- **Fire Emblem: Fortune's Weave (Switch 2, EmblemWeave)** — [XiONDiGiTaL/EmblemWeave](https://github.com/XiONDiGiTaL/EmblemWeave) — *Static recompilation of the Switch 2 game; Windows x64.*
+- **Fire Emblem: Three Houses** — [jaigner-hub/fe3h-pc-recomp](https://github.com/jaigner-hub/fe3h-pc-recomp) — *Static recompilation.*
+- **Hyrule Warriors: Age of Imprisonment** — [Alano6678/hwaoi-recomp](https://github.com/Alano6678/hwaoi-recomp) — *Static recompilation.*
+- **Hyrule Warriors: Definitive Edition (HWDER)** — [blocker-3/HWDER](https://github.com/blocker-3/HWDER) — *Static recompilation.*
+- **Hyrule Warriors: Definitive Edition (Hyrule Warriors: Definitive Edition Recomp)** — [sonsegajp/HWDER](https://github.com/sonsegajp/HWDER) — *Static recompilation.*
+- **Kirby Air Riders (Switch 2)** — [voerasdotcom/Kirby-Air-Riders-Recomp](https://github.com/voerasdotcom/Kirby-Air-Riders-Recomp) — *Static recompilation.*
+- **Kirby Star Allies (Dreamstar Recomp)** — [pixelnorth/DreamstarRecomp](https://github.com/pixelnorth/DreamstarRecomp) — *Static recompilation.*
+- **Kirby's Return to Dream Land Deluxe (Coolsbiii)** — [Coolsbiii/kirbys-return-to-dream-land-pc](https://github.com/Coolsbiii/kirbys-return-to-dream-land-pc) — *Native Windows and Linux port using static recompilation.*
+- **The Legend of Zelda: Breath of the Wild** — [zeldaret/botw](https://github.com/zeldaret/botw) — *Wii U and Switch.*
+- **The Legend of Zelda: Breath of the Wild (Android)** — [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) — *Static recompilation.*
+- **The Legend of Zelda: Breath of the Wild (PS4)** — [iHaiDeeZ/BOTW](https://github.com/iHaiDeeZ/BOTW) — *Static recompilation.*
+- **The Legend of Zelda: Breath of the Wild (SavageWindRecomp)** — [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) — *Static recompilation.*
+- **The Legend of Zelda: Breath of the Wild (SavageWindRecomp-Android)** — [deivid22srk/SavageWindRecomp-Android](https://github.com/deivid22srk/SavageWindRecomp-Android) — *Static recompilation.*
+- **The Legend of Zelda: Breath of the Wild (VR)** — [guideahon/BOTW-VR-RECOMP](https://github.com/guideahon/BOTW-VR-RECOMP) — *Port.*
+- **The Legend of Zelda: Echoes of Wisdom** — [Nycolazs/EoWRecomp](https://github.com/Nycolazs/EoWRecomp) — *Static recompilation.*
+- **The Legend of Zelda: Link's Awakening (969981)** — [969981/LASRecomp](https://github.com/969981/LASRecomp) — *Static recompilation.*
+- **The Legend of Zelda: Link's Awakening (LAS Recomp for Android)** — [mamcjr/LASRecompAndroid](https://github.com/mamcjr/LASRecompAndroid) — *Static recompilation.*
+- **The Legend of Zelda: Link's Awakening (LAS Recomp)** — [peiikai/LASRecomp](https://github.com/peiikai/LASRecomp) — *Static recompilation.*
+- **The Legend of Zelda: Link's Awakening (LAS)** — [peiikai/las-decomp-cc0](https://github.com/peiikai/las-decomp-cc0) — *Byte-matching decompilation of the Switch release.*
+- **The Legend of Zelda: Link's Awakening (ZLAA, Android)** — [timbo722/ZLAA](https://github.com/timbo722/ZLAA) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2 remake, Hookshot)** — [NotRexed/Hookshot](https://github.com/NotRexed/Hookshot) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, echora)** — [Mars7x/echora](https://github.com/Mars7x/echora) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, GreenKid-MV)** — [adi0900/GreenKid-MV](https://github.com/adi0900/GreenKid-MV) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, HookLink)** — [dsi-hub/HookLink](https://github.com/dsi-hub/HookLink) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, jabroni1kanobi)** — [jabroni1kanobi/ocarina-of-time-recomp](https://github.com/jabroni1kanobi/ocarina-of-time-recomp) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, Longshot)** — [Recomper/Longshot](https://github.com/Recomper/Longshot) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, NX2Navi)** — [ZuanCrisp/NX2Navi-Zelda-OOT-Port](https://github.com/ZuanCrisp/NX2Navi-Zelda-OOT-Port) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, NX2navi)** — [tangerineturtle1/NX2navi](https://github.com/tangerineturtle1/NX2navi) — *Port.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, Ocarina Recomp)** — [sostenesfreitas/ocarina-recomp](https://github.com/sostenesfreitas/ocarina-recomp) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, Ocarune)** — [TechHookDev/Ocarune](https://github.com/TechHookDev/Ocarune) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, oot-pc-recomp)** — [Chiuauaa/oot-pc-recomp](https://github.com/Chiuauaa/oot-pc-recomp) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, oot2-native)** — [RealZotto/oot2-native](https://github.com/RealZotto/oot2-native) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, OoT2026-PC-Recomp)** — [misterrageguy-cyber/OoT2026-PC-Recomp](https://github.com/misterrageguy-cyber/OoT2026-PC-Recomp) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, sw2re)** — [polaco1782/sw2re](https://github.com/polaco1782/sw2re) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, Zelda-OOT-Port)** — [ZuanCrisp/Zelda-OOT-Port](https://github.com/ZuanCrisp/Zelda-OOT-Port) — *Static recompilation.*
+- **The Legend of Zelda: Skyward Sword HD (Sky Recomp)** — [Apolinario-coder/SkyRecomp](https://github.com/Apolinario-coder/SkyRecomp) — *Static recompilation.*
+- **The Legend of Zelda: Skyward Sword HD (SkyRecomp-Android)** — [printfFriendo/SkyRecomp-Android](https://github.com/printfFriendo/SkyRecomp-Android) — *Static recompilation.*
+- **The Legend of Zelda: Skyward Sword HD (SkywardRecomp)** — [Ramasanjaya22/SkywardRecomp](https://github.com/Ramasanjaya22/SkywardRecomp) — *Static recompilation for Windows, Linux and macOS.*
+- **The Legend of Zelda: Tears of the Kingdom (PS4)** — [iHaiDeeZ/TOTK-PS4](https://github.com/iHaiDeeZ/TOTK-PS4) — *Static recompilation.*
+- **The Legend of Zelda: Tears of the Kingdom (TotK Native, Android)** — [AurelioB/totk-android](https://github.com/AurelioB/totk-android) — *Port.*
+- **The Legend of Zelda: Tears of the Kingdom (totk-pc-recomp)** — [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) — *Static recompilation.*
+- **The Legend of Zelda: Tears of the Kingdom (totk-recomp, Linux/Steam Deck)** — [Muhammad1259-sigma/totk-recomp](https://github.com/Muhammad1259-sigma/totk-recomp) — *Static recompilation.*
+- **The Legend of Zelda: Tears of the Kingdom (TOTKDroid)** — [mamcjr/TOTKDroid](https://github.com/mamcjr/TOTKDroid) — *Static recompilation.*
+- **The Legend of Zelda: Tears of the Kingdom (ultratears)** — [kuraeow/ultratears](https://github.com/kuraeow/ultratears) — *Static recompilation.*
+- **The Legend of Zelda: Tears of the Kingdom (VR)** — [guideahon/TOTK-VR-RECOMP](https://github.com/guideahon/TOTK-VR-RECOMP) — *Port.*
+- **The Legend of Zelda: Tears of the Kingdom (Weeping of the Empire)** — [daniel-madrid-07/weeping-of-the-empire](https://github.com/daniel-madrid-07/weeping-of-the-empire) — *Static recompilation.*
+- **The Legend of Zelda: Tears of the Kingdom (Zelda-TOTK-Port)** — [ZuanCrisp/Zelda-TOTK-Port](https://github.com/ZuanCrisp/Zelda-TOTK-Port) — *Static recompilation.*
+- **Link's Awakening (Switch)** — [Owen-Splat/las-decomp](https://github.com/Owen-Splat/las-decomp)
+- **Mario & Luigi: Brothership (Brothership Recomp)** — [Coaltergeist/Brothership-Recomp](https://github.com/Coaltergeist/Brothership-Recomp) — *Static recompilation.*
+- **Mario + Rabbids Kingdom Battle (XRabbids)** — [MobiusRJ/XRabbids](https://github.com/MobiusRJ/XRabbids) — *Native Windows x64 recompilation targeting version 1.9.589692.*
+- **Mario Kart 8 Deluxe** — [dougchansan/mk8-recomp](https://github.com/dougchansan/mk8-recomp)
+- **Mario Kart 8 Deluxe (HelixNX)** — [HelixNX/mk8dx](https://github.com/HelixNX/mk8dx) — *Static recompilation.*
+- **Mario Kart 8 Deluxe (MK8-online)** — [Vnnc1/MK8-online](https://github.com/Vnnc1/MK8-online) — *Static recompilation.*
+- **Mario Kart 8 Deluxe (mush8, iOS/macOS)** — [c22dev/mush8](https://github.com/c22dev/mush8) — *Static recompilation.*
+- **Mario Kart 8 Deluxe (Racing 8 DX Recomp)** — [galarianpikachu2021-hue/Racing-8-DX-Recomp](https://github.com/galarianpikachu2021-hue/Racing-8-DX-Recomp) — *Static recompilation.*
+- **Mario Kart World (mkw-recomp)** — [adriadam10/mkw-recomp](https://github.com/adriadam10/mkw-recomp) — *Static recompilation.*
+- **Mario Kart World (mkwrecomp)** — [visibou/mkwrecomp](https://github.com/visibou/mkwrecomp) — *Static recompilation.*
+- **Mario Kart World (Plumber Racer 2, iPhone/Mac)** — [cheemu21/plumber-racer-2](https://github.com/cheemu21/plumber-racer-2) — *Static recompilation.*
+- **Mario Kart World (Switch 2, MKW-THWOMP)** — [STS78721/MKW-THWOMP](https://github.com/STS78721/MKW-THWOMP)
+- **Mario Strikers: Battle League** — [MTG9T4/strikers-recomp](https://github.com/MTG9T4/strikers-recomp) — *Static recompilation.*
+- **Mario Tennis Fever (Switch 2)** — [kayochiaradia/mtf-recomp](https://github.com/kayochiaradia/mtf-recomp) — *Static recompilation.*
+- **Metroid Dread** — [yozander2009-stack/Metroid-Dread-Recomp](https://github.com/yozander2009-stack/Metroid-Dread-Recomp) — *Static recompilation.*
+- **Metroid Prime 4: Beyond (jaigner-hub)** — [jaigner-hub/metroid-prime-4-recomp](https://github.com/jaigner-hub/metroid-prime-4-recomp) — *Static recompilation.*
+- **Metroid Prime 4: Beyond (mp4-recomp)** — [linuxopt/mp4-recomp](https://github.com/linuxopt/mp4-recomp) — *Static recompilation.*
+- **Metroid Prime 4: Beyond (salsburysteaks)** — [PlagueDrRiess/salsburysteaks](https://github.com/PlagueDrRiess/salsburysteaks) — *Static recompilation.*
+- **Metroid Prime Remastered (drakolordx7)** — [drakolordx7/MetroidPrimeRemasteredRecomp](https://github.com/drakolordx7/MetroidPrimeRemasteredRecomp) — *Static recompilation.*
+- **Metroid Prime Remastered (PrimeRecomp)** — [gminustwo/primerecomp](https://github.com/gminustwo/primerecomp) — *Static recompilation.*
+- **Minecraft: Nintendo Switch Edition** — [granimated/MinecraftLCE](https://github.com/granimated/MinecraftLCE)
+- **Monster Hunter Generations Ultimate** — [morerokk/MHGURecomp](https://github.com/morerokk/MHGURecomp) — *Static recompilation.*
+- **Monster Hunter Generations Ultimate (Android)** — [Kesurage/MHGURecomp-Android](https://github.com/Kesurage/MHGURecomp-Android) — *Static recompilation.*
+- **Murder House (Android)** — [Guixs232/MurderHouse-Android-Port](https://github.com/Guixs232/MurderHouse-Android-Port) — *Port.*
+- **New Pokémon Snap** — [finalpantasy/new-pokemon-snap-recomp](https://github.com/finalpantasy/new-pokemon-snap-recomp) — *Static recompilation.*
+- **Orbitals (Switch 2, Liftoff)** — [Dimi-Sama/OrbitalsPCRecomp](https://github.com/Dimi-Sama/OrbitalsPCRecomp) — *Static recompilation for Windows and Linux.*
+- **Paper Mario: The Origami King (PMTOK Recomp)** — [ElKiro1311/pmtok-recompiled](https://github.com/ElKiro1311/pmtok-recompiled) — *Static recompilation.*
+- **Persona 5 Royal (Android)** — [Brandon04Gonzalez/p5r-android](https://github.com/Brandon04Gonzalez/p5r-android) — *Port.*
+- **Persona 5 Royal (Megami-Decomps)** — [Megami-Decomps/p5r-decomp](https://github.com/Megami-Decomps/p5r-decomp) — *Matching decompilation of the Switch release.*
+- **Pokopia (Desktop Edition)** — [aleksandarsimjanoski/pokopia-desktop-edition](https://github.com/aleksandarsimjanoski/pokopia-desktop-edition) — *Port.*
+- **Pokopia (Pokopia-Recomp-Port)** — [ZuanCrisp/Pokopia-Recomp-Port](https://github.com/ZuanCrisp/Pokopia-Recomp-Port) — *Static recompilation.*
+- **Pokopia (Switch 2)** — [drakolordx7/switch2-recomp](https://github.com/drakolordx7/switch2-recomp) — *Static recompilation.*
+- **Pokémon Brilliant Diamond (Strahlender XNU)** — [Veemyu/strahlender-xnu](https://github.com/Veemyu/strahlender-xnu) — *Port.*
+- **Pokémon Brilliant Diamond and Shining Pearl (mobile)** — [Deleter08/BDSP-Recomp](https://github.com/Deleter08/BDSP-Recomp) — *Static recompilation.*
+- **Pokémon Legends: Arceus (Arceuszada)** — [CarlosExabyte/Arceuszada](https://github.com/CarlosExabyte/Arceuszada) — *Static recompilation.*
+- **Pokémon Legends: Arceus (PLA Recomp)** — [fabioschmidt01/PokeL-ARecomp](https://github.com/fabioschmidt01/PokeL-ARecomp) — *Static recompilation.*
+- **Pokémon Legends: Arceus (project-arceus)** — [NicoRuedaA/project-arceus](https://github.com/NicoRuedaA/project-arceus)
+- **Pokémon Legends: Z-A (ZA Recomp)** — [Hexveil404/PokeZ-ARecomp](https://github.com/Hexveil404/PokeZ-ARecomp) — *Static recompilation.*
+- **Pokémon Pokopia (PS5)** — [Pasqcu/Pokopia-Native-PS5](https://github.com/Pasqcu/Pokopia-Native-PS5) — *Static recompilation.*
+- **Pokémon Pokopia (Switch 2, Recompia)** — [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia) — *Static recompilation.*
+- **Pokémon Scarlet (Tera-recomp)** — [tukidev-lgtm/Tera-recomp](https://github.com/tukidev-lgtm/Tera-recomp) — *Static recompilation.*
+- **Pokémon Scarlet and Violet (KarPur)** — [Grunttanamo/KarPur](https://github.com/Grunttanamo/KarPur) — *Static recompilation.*
+- **Pokémon Shield (Android, Galar Native)** — [simipoB/Galar-Native-Android](https://github.com/simipoB/Galar-Native-Android) — *Static recompilation.*
+- **Pokémon Sword** — [charlieduzstuf/pokesword](https://github.com/charlieduzstuf/pokesword)
+- **Pokémon Sword / Shield** — [raulzrrs/swsh-recomp](https://github.com/raulzrrs/swsh-recomp) — *Static recompilation.*
+- **Pokémon Violet (HelixNX)** — [HelixNX/pkmn-violet](https://github.com/HelixNX/pkmn-violet) — *Static recompilation.*
+- **Pokémon: Let's Go, Eevee!** — [raulzrrs/letsgo-recomp](https://github.com/raulzrrs/letsgo-recomp) — *Static recompilation.*
+- **Scott Pilgrim vs. The World: The Game - Complete Edition** — [jwfeniello/scott-pilgrim-switch-decomp](https://github.com/jwfeniello/scott-pilgrim-switch-decomp)
+- **Shadow Fight 2 (SF2Recomp)** — [bipinkrish/sf2recomp](https://github.com/bipinkrish/sf2recomp) — *Static recompilation.*
+- **Splatoon 2 3.1.0** — [YoshiCrystal9/Blitz_MasterVer22-Decomp](https://github.com/YoshiCrystal9/Blitz_MasterVer22-Decomp) — *Inactive or archived.*
+- **Splatoon Raiders (Switch 2, SPR Recomp)** — [Elie-0066/SPR-Recomp-Project](https://github.com/Elie-0066/SPR-Recomp-Project) — *Static recompilation.*
+- **Star Fox (Switch 2 remake, SpaceAnimalsRecomp)** — [SerenityG4K/SpaceAnimalsRecomp](https://github.com/SerenityG4K/SpaceAnimalsRecomp) — *Static recompilation.*
+- **Star Fox (Switch 2)** — [sasantos/starfox-recomp](https://github.com/sasantos/starfox-recomp) — *Static recompilation.*
+- **Super Kirby Clash** — [xtamqispeak/KirbyRecomp](https://github.com/xtamqispeak/KirbyRecomp) — *Static recompilation.*
+- **Super Mario 3D World + Bowser's Fury** — [shibbo/3DWDecomp](https://github.com/shibbo/3DWDecomp)
+- **Super Mario 3D World + Bowser's Fury (RedCarpet-S)** — [fruityloops1/RedCarpet-S](https://github.com/fruityloops1/RedCarpet-S) — *Inactive or archived.*
+- **Super Mario Bros. 35** — [sm35recomp/sm35recomp](https://github.com/sm35recomp/sm35recomp) — *Static recompilation.*
+- **Super Mario Bros. Wonder** — [BelmanteGu/SuperMarioWonderRecomp](https://github.com/BelmanteGu/SuperMarioWonderRecomp) — *Static recompilation.*
+- **Super Mario Bros. Wonder** — [BluetufieBugado/SuperMarioWonderRecomp](https://github.com/BluetufieBugado/SuperMarioWonderRecomp) — *Static recompilation.*
+- **Super Mario Bros. Wonder (PS4)** — [iHaiDeeZ/SMW](https://github.com/iHaiDeeZ/SMW) — *Static recompilation.*
+- **Super Mario Bros. Wonder (SuperWonders)** — [vfjoo888/SuperWonders](https://github.com/vfjoo888/SuperWonders) — *Static recompilation.*
+- **Super Mario Maker 2** — [smm2recomp/smm2recomp](https://github.com/smm2recomp/smm2recomp) — *Static recompilation.*
+- **Super Mario Maker 2 (MushroomMakerRecomp)** — [Apolinario-coder/MushroomMakerRecomp](https://github.com/Apolinario-coder/MushroomMakerRecomp) — *Static recompilation.*
+- **Super Mario Odyssey** — [MonsterDruide1/OdysseyDecomp](https://github.com/MonsterDruide1/OdysseyDecomp)
+- **Super Mario Odyssey** — [Coz-0/smo-recomp](https://github.com/Coz-0/smo-recomp) — *Static recompilation.*
+- **Super Mario Odyssey (Android)** — [Deez-coder/SMO-android-port](https://github.com/Deez-coder/SMO-android-port) — *Port.*
+- **Super Mario Odyssey (OdysseyRecomp)** — [rwwo8/OdysseyRecomp](https://github.com/rwwo8/OdysseyRecomp) — *Static recompilation.*
+- **Super Mario Odyssey (Quest VR, Project Plumb)** — [2whitelol/project-plumb-vr](https://github.com/2whitelol/project-plumb-vr) — *Port.*
+- **Super Mario Odyssey (super-odyssey-pc-recomp)** — [Simon3Sarkis/super-odyssey-pc-recomp](https://github.com/Simon3Sarkis/super-odyssey-pc-recomp) — *Static recompilation.*
+- **Super Mario Odyssey 1.0.0** — [odyssey-modding/odyssey](https://github.com/odyssey-modding/odyssey) — *Inactive or archived.*
+- **Super Mario RPG (2023, smrpg-recompiled)** — [ElKiro1311/smrpg-recompiled](https://github.com/ElKiro1311/smrpg-recompiled) — *Static recompilation.*
+- **Super Smash Bros. Ultimate** — [sbergeron42/ssbu-decomp](https://github.com/sbergeron42/ssbu-decomp)
+- **Super Smash Bros. Ultimate (OpenSmash-Ultimate)** — [OpenSmash-Ultimate/OpenSmash-Ultimate](https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate) — *Static recompilation.*
+- **Super Smash Bros. Ultimate (PS4)** — [iHaiDeeZ/SSBU](https://github.com/iHaiDeeZ/SSBU) — *Static recompilation.*
+- **Super Smash Bros. Ultimate (ssbu-recomp)** — [Denkishi/ssbu-recomp](https://github.com/Denkishi/ssbu-recomp) — *Static recompilation.*
+- **Super Smash Bros. Ultimate (ssbu-recomp)** — [OpenSmash-Ultimate/ssbu-recomp](https://github.com/OpenSmash-Ultimate/ssbu-recomp) — *Static recompilation.*
+- **Super Smash Bros. Ultimate (WindowSmash)** — [OpenSmash-Ultimate/WindowSmash](https://github.com/OpenSmash-Ultimate/WindowSmash) — *Static recompilation.*
+- **Tokyo Mirage Sessions #FE Encore (TMSRecomp)** — [godofknife/TMSRecomp](https://github.com/godofknife/TMSRecomp) — *Static recompilation.*
+- **Tomodachi Life: Living the Dream** — [kuosuko/tomodachi-native](https://github.com/kuosuko/tomodachi-native) — *Port.*
+- **Tomodachi Life: Living the Dream** — [josiahg2502-glitch/TomodachiLife-recomp](https://github.com/josiahg2502-glitch/TomodachiLife-recomp) — *Static recompilation.*
+- **Tomodachi Life: Living the Dream (iOS)** — [herrtenma/tomodachi-life-ios](https://github.com/herrtenma/tomodachi-life-ios) — *Static recompilation.*
+- **Tomodachi Life: Living the Dream (Tomodachi LTD Recomp)** — [RussoPhone/tomodachi-ltd-recomp](https://github.com/RussoPhone/tomodachi-ltd-recomp) — *Static recompilation.*
+- **Touhou Hayarigami (hayarigami-recomp)** — [ACGNnsj/hayarigami-recomp](https://github.com/ACGNnsj/hayarigami-recomp) — *Static recompilation.*
+- **Tsukihime -A piece of blue glass moon- (PC port)** — [Broomstick-Girl-Magical-Amber/tsukire-pc-port](https://github.com/Broomstick-Girl-Magical-Amber/tsukire-pc-port) — *Port.*
+- **The World Ends with You: Final Remix (TWEWY Recomp)** — [kforbus3/twewy-recomp](https://github.com/kforbus3/twewy-recomp) — *Static recompilation for Linux with gamepad controls.*
+- **Xenoblade Chronicles 2** — [KevinBonnoron/xc2-decomp](https://github.com/KevinBonnoron/xc2-decomp)
+- **Xenoblade Chronicles 2 (Switch 2 Edition)** — [weile10000/xc2-ns2-recomp](https://github.com/weile10000/xc2-ns2-recomp) — *Static recompilation for Windows. Work in progress.*
+- **Xenoblade Chronicles 2 (XC2 Recomp)** — [AksharDP/xc2-recomp](https://github.com/AksharDP/xc2-recomp) — *Static recompilation.*
+- **Xenoblade Chronicles 3 (XC3 Recomp)** — [jmars125/xc3-recomp](https://github.com/jmars125/xc3-recomp) — *Static recompilation.*
+- **Xenoblade Chronicles series (XenobladeChroniclesRecompiled)** — [Glitxhhh/XenobladeChroniclesRecompiled](https://github.com/Glitxhhh/XenobladeChroniclesRecompiled) — *Static recompilation.*
+- **Xenoblade Chronicles X (XCX Recomp)** — [jmars125/xcx-recomp](https://github.com/jmars125/xcx-recomp) — *Static recompilation.*
+- **Xenoblade Chronicles: Definitive Edition (Monado)** — [Ivanprestef2/Monado-FIX-Portable](https://github.com/Ivanprestef2/Monado-FIX-Portable) — *Static recompilation.*
+- **Yo-kai Watch 4++** — [ILFforever/YW4Recomp](https://github.com/ILFforever/YW4Recomp) — *Static recompilation.*
+- **Yoshi and the Mysterious Book** — [nawnie/yoshi4pc](https://github.com/nawnie/yoshi4pc) — *Static recompilation.*
+- **Yoshi's Crafted World (CraftedRecomp)** — [kirianL/CraftedRecomp](https://github.com/kirianL/CraftedRecomp) — *Static recompilation for Windows x64.*
+
+---
+
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)

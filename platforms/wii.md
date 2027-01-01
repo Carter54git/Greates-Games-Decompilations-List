@@ -1,0 +1,129 @@
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
+
+# Wii
+
+> 📦 **119 projects**
+
+- **Animal Crossing: City Folk** — [ACreTeam/cf-decomp](https://github.com/ACreTeam/cf-decomp)
+- **Animal Crossing: City Folk (CrossingWASM)** — [vmbrz/CrossingWASM](https://github.com/vmbrz/CrossingWASM) — *Recompilation to WebAssembly with a WebGPU renderer.*
+- **Animal Crossing: City Folk (Recomp)** — [rob646464/city-folk-recompiled](https://github.com/rob646464/city-folk-recompiled) — *Static recompilation.*
+- **Ben 10: Protector of Earth** — [pedrohenrique505/relogio-esquisito](https://github.com/pedrohenrique505/relogio-esquisito) — *Static recompilation.*
+- **Big Brain Academy: Wii Degree** — [vabold/bba-wd](https://github.com/vabold/bba-wd)
+- **Castlevania: The Adventure ReBirth** — [darkuni/castlevania-rebirth-recomp](https://github.com/darkuni/castlevania-rebirth-recomp) — *Static recompilation.*
+- **Contra ReBirth** — [darkuni/contra-rebirth-recomp](https://github.com/darkuni/contra-rebirth-recomp) — *Static recompilation.*
+- **Crash: Mind over Mutant (MindOverMutant-Wiicompiled)** — [jaylikesbunda/MindOverMutant-Wiicompiled](https://github.com/jaylikesbunda/MindOverMutant-Wiicompiled) — *Static recompilation.*
+- **de Blob** — [AdventureT/OpenToshi](https://github.com/AdventureT/OpenToshi)
+- **Donkey Kong Country Returns** — [Wexos/DKCR-Decompilation](https://github.com/Wexos/DKCR-Decompilation)
+- **Excite Truck** — [orangedude27/excite-truck](https://github.com/orangedude27/excite-truck)
+- **Fire Emblem: Radiant Dawn (radiant-dawn-decomp)** — [Cenzo239/radiant-dawn-decomp](https://github.com/Cenzo239/radiant-dawn-decomp) — *Work-in-progress matching decompilation for the US Wii release.*
+- **Forecast Channel** — [GuestDreemurr/forecast](https://github.com/GuestDreemurr/forecast)
+- **Fortune Street** — [FortuneStreetModding/boom-street-decomp](https://github.com/FortuneStreetModding/boom-street-decomp)
+- **Ghost Squad** — [darkuni/ghost-squad-recomp](https://github.com/darkuni/ghost-squad-recomp) — *Static recompilation.*
+- **Go Vacation** — [Moddimation/GoVacation-Decompilation](https://github.com/Moddimation/GoVacation-Decompilation)
+- **Gradius ReBirth** — [darkuni/gradius-rebirth-recomp](https://github.com/darkuni/gradius-rebirth-recomp) — *Static recompilation.*
+- **Gunslingers** — [darkuni/gunslingers-recomp](https://github.com/darkuni/gunslingers-recomp) — *Static recompilation.*
+- **The House of the Dead: Overkill** — [darkuni/house-of-the-dead-overkill-recomp](https://github.com/darkuni/house-of-the-dead-overkill-recomp) — *Static recompilation.*
+- **Inazuma Eleven Strikers** — [SwareJonge/IEStrikers](https://github.com/SwareJonge/IEStrikers)
+- **Just Dance 2020** — [Tori-is-here/jd-is-2020](https://github.com/Tori-is-here/jd-is-2020) — *Work-in-progress matching decompilation.*
+- **Kirby's Dream Collection - Special Edition** — [Swiftshine/kdc](https://github.com/Swiftshine/kdc)
+- **Kirby's Epic Yarn** — [swiftshine/key](https://github.com/swiftshine/key)
+- **Kirby's Epic Yarn (Kirby's Epic Yarn Recompiled)** — [RivierGrullon/kirby-epic-yarn-recomp](https://github.com/RivierGrullon/kirby-epic-yarn-recomp) — *Static recompilation.*
+- **Kirby's Return to Dream Land** — [AP-NJA/KRTDL-Decomp](https://github.com/AP-NJA/KRTDL-Decomp)
+- **Kirby's Return to Dream Land (Kirby Wii Recomp)** — [ExpansionPak/ModernGekko](https://github.com/ExpansionPak/ModernGekko)
+- **Kirby's Return To Dreamland** — [ThePlayerRolo/KRTDLDecomp](https://github.com/ThePlayerRolo/KRTDLDecomp)
+- **The Last Story** — [vs-sr-dev/pc-thelaststory](https://github.com/vs-sr-dev/pc-thelaststory) — *Static recompilation.*
+- **The Last Story (native)** — [thebradshaw/laststory-native](https://github.com/thebradshaw/laststory-native) — *Port.*
+- **The Legend of Zelda: Ocarina of Time (Wii Virtual Console)** — [zeldaret/oot-vc](https://github.com/zeldaret/oot-vc)
+- **The Legend of Zelda: Skyward Sword** — [zeldaret/ss](https://github.com/zeldaret/ss)
+- **The Legend of Zelda: Skyward Sword (Skybreak)** — [Kyra422/skybreak](https://github.com/Kyra422/skybreak) — *Port.*
+- **LEGO Racers: The Video Game (Torisutan)** — [Torisutan/racers-wii-decomp](https://github.com/Torisutan/racers-wii-decomp) — *Restoration and decompilation of the cancelled Wii game.*
+- **Lego Star Wars III: The Clone Wars** — [decomp.dev](https://decomp.dev/ThePlayerRolo/LegoCloneWarsWii)
+- **Lego Star Wars III: The Clone Wars** — [ThePlayerRolo/LegoCloneWarsWii](https://github.com/ThePlayerRolo/LegoCloneWarsWii)
+- **Mario Kart Wii** — [riidefi/mkw](https://github.com/riidefi/mkw)
+- **Mario Kart Wii** — [dorPXP/driftdroid](https://github.com/dorPXP/driftdroid) — *Static recompilation.*
+- **Mario Kart Wii (DisMKW)** — [aplumafreak500/DisMKW](https://github.com/aplumafreak500/DisMKW) — *Disassembly. Inactive or archived.*
+- **Mario Kart Wii (doldecomp)** — [doldecomp/mkw](https://github.com/doldecomp/mkw)
+- **Mario Kart Wii (KartPad)** — [chrissotraidis/kartpad](https://github.com/chrissotraidis/kartpad)
+- **Mario Kart Wii (mkw)** — [snailspeed3/mkw](https://github.com/snailspeed3/mkw)
+- **Mario Kart Wii (mkw)** — [vabold/mkw](https://github.com/vabold/mkw)
+- **Mario Kart Wii (MKW-3DS)** — [MiniBandit/MKW-3DS](https://github.com/MiniBandit/MKW-3DS) — *Port.*
+- **Mario Kart Wii (mkw-structures)** — [SeekyCt/mkw-structures](https://github.com/SeekyCt/mkw-structures) — *Inactive or archived.*
+- **Mario Kart Wii (mkw-switch-recomp)** — [LockingFR/mkw-switch-recomp](https://github.com/LockingFR/mkw-switch-recomp) — *Static recompilation.*
+- **Mario Kart Wii (mkwii-ps5)** — [Phi1ow/mkwii-ps5](https://github.com/Phi1ow/mkwii-ps5) — *Static recompilation.*
+- **Mario Kart Wii (Recomp)** — [patchzyy/Wiicompiled](https://github.com/patchzyy/Wiicompiled)
+- **Mario Kart Wii (WiiCompiled-Switch)** — [yashin-sh/WiiCompiled-Switch](https://github.com/yashin-sh/WiiCompiled-Switch) — *Static recompilation.*
+- **Mario Kart Wii (WiiCompiled-Xbox-UWP)** — [itzjuan612/WiiCompiled-Xbox-UWP](https://github.com/itzjuan612/WiiCompiled-Xbox-UWP) — *Static recompilation.*
+- **Mario Kart Wii - Service Pack (mkw-sp)** — [mkw-sp/mkw-sp](https://github.com/mkw-sp/mkw-sp) — *Port.*
+- **Mario Party 8** — [mariopartyrd/marioparty8](https://github.com/mariopartyrd/marioparty8)
+- **Mario Party 9** — [mariopartyrd/marioparty9](https://github.com/mariopartyrd/marioparty9)
+- **Mario Party 9 (marioparty9)** — [ricky074game/marioparty9](https://github.com/ricky074game/marioparty9)
+- **Mario Sport Mix** — [EltyDev/MSM-decomp](https://github.com/EltyDev/MSM-decomp)
+- **Mario Strikers Charged** — [yannicksuter/mscharged-decomp](https://github.com/yannicksuter/mscharged-decomp)
+- **Mario Strikers Charged (mscharged-port)** — [previouslevelgames/recharged](https://github.com/previouslevelgames/recharged) — *Port.*
+- **Mario Strikers Charged (Strikers-WiiCompiled)** — [BlackAndBlue95/Strikers-WiiCompiled](https://github.com/BlackAndBlue95/Strikers-WiiCompiled) — *Static recompilation.*
+- **Martian Panic** — [darkuni/martian-panic-recomp](https://github.com/darkuni/martian-panic-recomp) — *Static recompilation.*
+- **Metroid Prime 3: Corruption** — [bonllavier/Corruption_3-PC](https://github.com/bonllavier/Corruption_3-PC) — *Static recompilation.*
+- **Metroid: Other M (Other M Recompiled)** — [gminustwo/otherm-recomp](https://github.com/gminustwo/otherm-recomp) — *Native PC static recompilation. Requires the original Wii game data.*
+- **MLB Power Pros 2008** — [HopeAero/mlbpp08-decomp](https://github.com/HopeAero/mlbpp08-decomp) — *Matching decompilation of the Wii release.*
+- **Muscle March** — [tmcleroy/muscle-march-recomp](https://github.com/tmcleroy/muscle-march-recomp) — *Static recompilation.*
+- **New Play Control! Pikmin** — [projectPiki/pik1wii](https://github.com/projectPiki/pik1wii)
+- **New Play Control! Pikmin 2** — [projectPiki/pik2wii](https://github.com/projectPiki/pik2wii)
+- **New Super Mario Bros. Wii** — [NSMBW-Community/NSMBW-Decomp](https://github.com/NSMBW-Community/NSMBW-Decomp)
+- **New Super Mario Bros. Wii** — [ral1009/NSMBWiicompiled](https://github.com/ral1009/NSMBWiicompiled) — *Static recompilation.*
+- **New Super Mario Bros. Wii (NSMB Wii Multiplayer Decompilation)** — [WitherBlitz/NSMB-Wii-Multiplayer-Recompilation](https://github.com/WitherBlitz/NSMB-Wii-Multiplayer-Recompilation) — *Static recompilation.*
+- **New Super Mario Bros. Wii (NSMB-Wii-Recompilation)** — [WitherBlitz/NSMB-Wii-Recompilation](https://github.com/WitherBlitz/NSMB-Wii-Recompilation) — *Static recompilation.*
+- **New Super Mario Bros. Wii (NSMBWii-3DS-Recomp)** — [itsinspector/NSMBWii-3DS-Recomp](https://github.com/itsinspector/NSMBWii-3DS-Recomp) — *Static recompilation for Windows and New Nintendo 3DS.*
+- **Pandora's Tower** — [RecompPort/pandora-tower-pc](https://github.com/RecompPort/pandora-tower-pc) — *Static recompilation.*
+- **Pokemon Battle Revolution** — [bgsamm/pbr-dtk](https://github.com/bgsamm/pbr-dtk)
+- **Pokemon Battle Revolution** — [pbr-ret/pbr-decomp](https://github.com/pbr-ret/pbr-decomp)
+- **Pokepark Wii: Pikachu's Adventure** — [sephdb/pokepark-wii-decomp](https://github.com/sephdb/pokepark-wii-decomp)
+- **Pokémon Battle Revolution (pokerevo)** — [pret/pokerevo](https://github.com/pret/pokerevo)
+- **Pokémon Rumble** — [KooShnoo/pokemon-rumble](https://github.com/KooShnoo/pokemon-rumble)
+- **PokéPark Wii: Pikachu's Adventure** — [MildRain479/PokePark-Wiicompiled](https://github.com/MildRain479/PokePark-Wiicompiled) — *Static recompilation.*
+- **Rabbids Go Home** — [rghdecomp/rgh](https://github.com/rghdecomp/rgh)
+- **Radio Helicopter** — [Bsquo/pcopter_wii](https://github.com/Bsquo/pcopter_wii)
+- **Red Steel 2 (red-steel-2-decomp)** — [bigmak94/red-steel-2-decomp](https://github.com/bigmak94/red-steel-2-decomp) — *Work-in-progress decompilation of the US Wii release with a planned PC and VR port.*
+- **Resident Evil: The Darkside Chronicles** — [darkuni/resident-evil-darkside-chronicles-recomp](https://github.com/darkuni/resident-evil-darkside-chronicles-recomp) — *Static recompilation.*
+- **Resident Evil: The Umbrella Chronicles** — [solleo95/reuc-recomp](https://github.com/solleo95/reuc-recomp) — *Static recompilation.*
+- **Resident Evil: The Umbrella Chronicles (darkuni)** — [darkuni/resident-evil-umbrella-chronicles-recomp](https://github.com/darkuni/resident-evil-umbrella-chronicles-recomp) — *Static recompilation.*
+- **Rhythm Heaven Fever** — [conhlee/rhf](https://github.com/conhlee/rhf)
+- **Rock Band 3** — [DarkRTA/rb3](https://github.com/DarkRTA/rb3)
+- **Sonic and the Black Knight** — [yunophilia/BlackKnightRecomp](https://github.com/yunophilia/BlackKnightRecomp) — *Static recompilation.*
+- **Sonic Riders: Zero Gravity** — [m0ester/SRZGDecomp](https://github.com/m0ester/SRZGDecomp)
+- **Sonic Riders: Zero Gravity (SRGZ-PC)** — [TheFunHero/SRGZ-PC](https://github.com/TheFunHero/SRGZ-PC) — *Static recompilation.*
+- **Sonic Unleashed (Unwiished)** — [K-r0zen/Unwiished-Recomp](https://github.com/K-r0zen/Unwiished-Recomp) — *Static recompilation.*
+- **Speed Racer** — [farisawan-2000/speedracer](https://github.com/farisawan-2000/speedracer) — *Inactive or archived.*
+- **Super Mario All-Stars 25th Anniversary Edition** — [ThePlayerRolo/Super-Mario-All-Star-Decomp](https://github.com/ThePlayerRolo/Super-Mario-All-Star-Decomp)
+- **Super Mario Galaxy ( PS4 recomp)** — [chrissotraidis/galaxypad](https://github.com/chrissotraidis/galaxypad) — *Static recompilation.*
+- **Super Mario Galaxy (Galaxy Android)** — [OpenPort-Labs/Galaxy-Android](https://github.com/OpenPort-Labs/Galaxy-Android) — *Port.*
+- **Super Mario Galaxy (GalaxyFrame)** — [PodeCaradox/GalaxyFrame](https://github.com/PodeCaradox/GalaxyFrame) — *Port.*
+- **Super Mario Galaxy (GalaxyQuest (Meta Quest 3 VR))** — [bigmak94/GalaxyQuest](https://github.com/bigmak94/GalaxyQuest)
+- **Super Mario Galaxy (MacioGalaxy)** — [classicrob/MacioGalaxy](https://github.com/classicrob/MacioGalaxy) — *Port.*
+- **Super Mario Galaxy (Nebula)** — [keepvaibin/nebula](https://github.com/keepvaibin/nebula) — *Static recompilation.*
+- **Super Mario Galaxy (Nintendo 3DS)** — [cmyksoda/SMG-3DS](https://github.com/cmyksoda/SMG-3DS) — *Port. Inactive or archived.*
+- **Super Mario Galaxy (PS2 fan port)** — [danielnuld/smg-ps2](https://github.com/danielnuld/smg-ps2) — *Port.*
+- **Super Mario Galaxy (PS5)** — [griches/PS5_MarioGalaxy](https://github.com/griches/PS5_MarioGalaxy) — *Static recompilation.*
+- **Super Mario Galaxy (SMGDecompilation)** — [snailspeed3/SMGDecompilation](https://github.com/snailspeed3/SMGDecompilation) — *Inactive or archived.*
+- **Super Mario Galaxy 1** — [SMGCommunity/Petari](https://github.com/SMGCommunity/Petari)
+- **Super Mario Galaxy 2** — [SMGCommunity/Garigari](https://github.com/SMGCommunity/Garigari)
+- **Super Mario Galaxy 2 (SMG2 Recompiled)** — [Vyzroh/smg2-recomp](https://github.com/Vyzroh/smg2-recomp) — *Static recompilation for Windows, Linux and Apple Silicon macOS.*
+- **Super Paper Mario** — [SeekyCt/spm-decomp](https://github.com/SeekyCt/spm-decomp)
+- **Super Paper Mario** — [josiahg2502-glitch/NewSuperPaperBros](https://github.com/josiahg2502-glitch/NewSuperPaperBros) — *Static recompilation.*
+- **Super Smash Bros. Brawl** — [doldecomp/brawl](https://github.com/doldecomp/brawl)
+- **Super Smash Bros. Brawl (BrawlRecompiled)** — [josiahg2502-glitch/BrawlRecompiled](https://github.com/josiahg2502-glitch/BrawlRecompiled) — *Static recompilation.*
+- **Taiko No Tatsujin Wii Ketteiban** — [CalebPancake/Taiko-No-Tatsujin-Wii-Ketteiban](https://github.com/CalebPancake/Taiko-No-Tatsujin-Wii-Ketteiban)
+- **Wario Land: Shake It!** — [Swiftshine/wlsi](https://github.com/Swiftshine/wlsi)
+- **Wario Land: Shake It!** — [santiagovalencia109/Wario-Land-Shake-It-Native-PC](https://github.com/santiagovalencia109/Wario-Land-Shake-It-Native-PC) — *Static recompilation.*
+- **Wii Fit Plus** — [Tanline666/veryfat-dungeon](https://github.com/Tanline666/veryfat-dungeon)
+- **Wii Party** — [arelkair/wiiparty-recomp](https://github.com/arelkair/wiiparty-recomp) — *Static recompilation.*
+- **Wii Play** — [akiramusic000/Rhae](https://github.com/akiramusic000/Rhae)
+- **Wii Sports** — [doldecomp/ogws](https://github.com/doldecomp/ogws)
+- **Wii Sports (EliteDro2003)** — [EliteDro2003/wii-sports-decompilation](https://github.com/EliteDro2003/wii-sports-decompilation) — *Independent spin-off of doldecomp/ogws targeting US Revision 1.*
+- **Wii Sports Resort** — [frootloops-1/SlopSportsResort](https://github.com/frootloops-1/SlopSportsResort)
+- **World of Goo** — [Fancy2209/wog-wiiware](https://github.com/Fancy2209/wog-wiiware)
+- **WWE '12 (PS Vita)** — [Arfatnaik0/CLN-WWE-12-psvita](https://github.com/Arfatnaik0/CLN-WWE-12-psvita) — *Static recompilation.*
+- **Xenoblade** — [xbret/xenoblade](https://github.com/xbret/xenoblade)
+
+---
+
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)

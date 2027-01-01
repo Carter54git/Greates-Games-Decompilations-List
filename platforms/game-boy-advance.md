@@ -1,0 +1,149 @@
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
+
+# Game Boy Advance
+
+> 📦 **139 projects**
+
+- **Advance Wars** — [ketsuban/advancewars](https://github.com/ketsuban/advancewars) — *Inactive or archived.*
+- **Advance Wars (Pelikast)** — [Pelikast/advance-wars-decomp](https://github.com/Pelikast/advance-wars-decomp) — *Matching decompilation of the US game.*
+- **Advance Wars 2: Black Hole Rising** — [Eebit/aw2bhr](https://github.com/Eebit/aw2bhr)
+- **Ancient Empires** — [Atomk/ancient-empires-1-decompilation](https://github.com/Atomk/ancient-empires-1-decompilation)
+- **Animal Crossing multiboot ROM (needle-loader)** — [BluRosie/needle-loader-mb](https://github.com/BluRosie/needle-loader-mb) — *Disassembly.*
+- **Armored Unit** — [Normmatt/unarmoredunit](https://github.com/Normmatt/unarmoredunit)
+- **Asterix & Obelix XXL (gba-sterix-xl)** — [sparklinghammer/gba-sterix-xl](https://github.com/sparklinghammer/gba-sterix-xl) — *Decompilation and documentation of the GBA version.*
+- **Banjo-Kazooie: Grunty's Revenge** — [jellees/bkgr](https://github.com/jellees/bkgr)
+- **Berry Fix Program** — [PikalaxALT/berry_fix_program](https://github.com/PikalaxALT/berry_fix_program) — *Disassembly. Inactive or archived.*
+- **Berry Fix Program included in Pokémon Emerald and FireRed/LeafGreen** — [pret/berry-fix](https://github.com/pret/berry-fix)
+- **Beyblade VForce: Ultimate Blader Jam** — [marijnvdwerf/gba-beyblade-vforce](https://github.com/marijnvdwerf/gba-beyblade-vforce)
+- **Boktai 2: Solar Boy Django** ✦ — [akatsuki105/boktai2](https://github.com/akatsuki105/boktai2) — *Japanese version 1.1.*
+- **Breath Of Fire** — [Normmatt/bof](https://github.com/Normmatt/bof)
+- **Breath of Fire** — [StanHash/bof_old](https://github.com/StanHash/bof_old) — *Inactive or archived.*
+- **Butt-Ugly Martians: B.K.M. Battles** ✦ — [CasualYT31/BKMBattles](https://github.com/CasualYT31/BKMBattles)
+- **Castlevania: Aria of Sorrow** — [testyourmine/cvaos](https://github.com/testyourmine/cvaos)
+- **Crash Bandicoot: XS (The Huge Adventure)** — [Almamu/CrashBandicootXS-decomp](https://github.com/Almamu/CrashBandicootXS-decomp)
+- **Custom Robo GX** — [pizdex/robogx](https://github.com/pizdex/robogx)
+- **Dragon Ball Z: Buu's Fury** — [mstan/DragonBallZBuusFuryRecomp](https://github.com/mstan/DragonBallZBuusFuryRecomp)
+- **Dragon Ball Z: Buu's Fury** — [FMB237/DragonBallZBuusFuryRecomp](https://github.com/FMB237/DragonBallZBuusFuryRecomp) — *Static recompilation.*
+- **Dragon Ball Z: The Legacy of Goku** — [mstan/DragonBallZLegacyOfGokuRecomp](https://github.com/mstan/DragonBallZLegacyOfGokuRecomp) — *Static recompilation.*
+- **Dragon Ball Z: The Legacy of Goku II** — [mstan/DragonBallZLegacyofGokuIIRecomp](https://github.com/mstan/DragonBallZLegacyofGokuIIRecomp)
+- **Final Fantasy Tactics Advance** — [Jorge262007/FFTARecomp](https://github.com/Jorge262007/FFTARecomp) — *Static recompilation.*
+- **Final Fantasy Tactics Advance** — [james2doyle/ffta-recomp](https://github.com/james2doyle/ffta-recomp) — *Static recompilation.*
+- **Fire Emblem MultiBoot Payload** — [StanHash/mgfembp](https://github.com/StanHash/mgfembp) — *Inactive or archived.*
+- **Fire Emblem: Seima no Kouseki** — [laqieer/fireemblem8j](https://github.com/laqieer/fireemblem8j)
+- **Fire Emblem: The Binding Blade** — [StanHash/fe6](https://github.com/StanHash/fe6)
+- **Fire Emblem: The Binding Blade** — [FireEmblemUniverse/fireemblem6j](https://github.com/FireEmblemUniverse/fireemblem6j)
+- **Fire Emblem: The Blazing Blade** — [MokhaLeee/FireEmblem7J](https://github.com/MokhaLeee/FireEmblem7J)
+- **Fire Emblem: The Blazing Blade (fe7_us)** — [StanHash/fe7_us](https://github.com/StanHash/fe7_us) — *Disassembly. Inactive or archived.*
+- **Fire Emblem: The Sacred Stones** — [FireEmblemUniverse/fireemblem8u](https://github.com/FireEmblemUniverse/fireemblem8u)
+- **Fire Emblem: The Sacred Stones** — [Lordingard/SacredStonesRecomp](https://github.com/Lordingard/SacredStonesRecomp) — *Static recompilation.*
+- **Fire Emblem: The Sacred Stones (fireemblem8u)** — [laqieer/fireemblem8u](https://github.com/laqieer/fireemblem8u)
+- **Frogger's Adventures: Temple of the Frog** — [JRickey/frog-adv-temple-decomp](https://github.com/JRickey/frog-adv-temple-decomp)
+- **GAX sound engine (Shin'en)** — [beanieaxolotl/shinen-gax-decomp](https://github.com/beanieaxolotl/shinen-gax-decomp)
+- **Golden Sun** — [gsret/goldensun](https://github.com/gsret/goldensun)
+- **Golden Sun (alchemy)** — [PascalPixel/alchemy](https://github.com/PascalPixel/alchemy)
+- **Golden Sun (Android)** — [wootbeer/gsrandroid](https://github.com/wootbeer/gsrandroid) — *Static recompilation.*
+- **Golden Sun (GoldenSunRecomp)** — [Spacekillerz/GoldenSunRecomp](https://github.com/Spacekillerz/GoldenSunRecomp) — *Experimental static recompilation for Linux, Steam Deck and Windows.*
+- **Golden Sun (GSRecomp (Golden Sun Recompiled))** — [Shmargus/GSRecomp](https://github.com/Shmargus/GSRecomp) — *Static recompilation.*
+- **Golden Sun: The Broken Seal** — [Coaltergeist/goldensun-decomp](https://github.com/Coaltergeist/goldensun-decomp)
+- **Grand Theft Auto Advance (AdvanceLiberty-Enhanced)** — [AnriTool/AdvanceLiberty-Enhanced](https://github.com/AnriTool/AdvanceLiberty-Enhanced) — *Port.*
+- **GT Advance 3: Pro Concept Racing** — [722rsr/gtadv3-decomp](https://github.com/722rsr/gtadv3-decomp)
+- **Gundam SEED: Battle Assault** — [omegakatana92/Gundam-Seed-Battle-Assault-Recomp](https://github.com/omegakatana92/Gundam-Seed-Battle-Assault-Recomp) — *Static recompilation.*
+- **Hamtaro: Ham-Ham Games** — [XOlifreX/hhg-decompilation](https://github.com/XOlifreX/hhg-decompilation) — *Inactive or archived.*
+- **Harry Potter and the Prisoner of Azkaban** — [holly-hacker/hp3-gba-decomp](https://github.com/holly-hacker/hp3-gba-decomp)
+- **Harvest Moon: Friends Of Mineral Town** — [StanHash/fomt](https://github.com/StanHash/fomt)
+- **Harvest Moon: Friends of Mineral Town (hmfomt)** — [not-alons/hmfomt](https://github.com/not-alons/hmfomt) — *Disassembly. Inactive or archived.*
+- **Jazz Jackrabbit (jazz-gba-decomp)** — [turboboy215/jazz-gba-decomp](https://github.com/turboboy215/jazz-gba-decomp) — *Work-in-progress matching decompilation.*
+- **Kingdom Hearts: Chain of Memories** — [Pheenoh/khcom](https://github.com/Pheenoh/khcom)
+- **Kingdom Hearts: Chain of Memories** — [MatyMeatBoy/ReKHCoM](https://github.com/MatyMeatBoy/ReKHCoM)
+- **Kingdom Hearts: Chain of Memories (KH_COM_VITA)** — [ggdrn/KH_COM_VITA](https://github.com/ggdrn/KH_COM_VITA)
+- **Kirby & The Amazing Mirror** — [jiangzhengwenjz/katam](https://github.com/jiangzhengwenjz/katam)
+- **Kirby & The Amazing Mirror (AmazingMirrorRecomp)** — [LuisDevGaming/AmazingMirrorRecomp](https://github.com/LuisDevGaming/AmazingMirrorRecomp) — *Static recompilation.*
+- **Kirby: Nightmare in Dream Land** — [overjt/knidl](https://github.com/overjt/knidl)
+- **Klonoa: Empire of Dreams** — [Dream-Atelier/kl-eod-decomp](https://github.com/Dream-Atelier/kl-eod-decomp)
+- **Klonoa: Empire of Dreams (kleod)** — [testyourmine/kleod](https://github.com/testyourmine/kleod)
+- **The Legend of Zelda: A Link to the Past & Four Swords (zeldaalttp)** — [camthesaxman/zeldaalttp](https://github.com/camthesaxman/zeldaalttp) — *Disassembly. Inactive or archived.*
+- **The Legend of Zelda: The Minish Cap** — [zeldaret/tmc](https://github.com/zeldaret/tmc)
+- **The Legend of Zelda: The Minish Cap** — [EstebanPdN/zelda-tmc-3ds](https://github.com/EstebanPdN/zelda-tmc-3ds)
+- **The Legend of Zelda: The Minish Cap** — [MatheoVignaud/tmc](https://github.com/MatheoVignaud/tmc)
+- **The Legend of Zelda: The Minish Cap** — [HayatoG/tmc](https://github.com/HayatoG/tmc)
+- **The Legend of Zelda: The Minish Cap (Project Picori)** — [999sian/tmc](https://github.com/999sian/tmc)
+- **The Legend of Zelda: The Minish Cap (Recomp)** — [mstan/MinishCapRecomp](https://github.com/mstan/MinishCapRecomp)
+- **Mario & Luigi: Superstar Saga** — [jellees/mlss](https://github.com/jellees/mlss)
+- **Mario & Luigi: The Superstar Saga** — [nstearns96/MLSuperstarSaga](https://github.com/nstearns96/MLSuperstarSaga)
+- **Mario Kart: Super Circuit** — [jellees/mksc](https://github.com/jellees/mksc)
+- **Mario Kart: Super Circuit (mksc-decompilation)** — [XOlifreX/mksc-decompilation](https://github.com/XOlifreX/mksc-decompilation) — *Inactive or archived.*
+- **Mario Kart: Super Circuit (Recomp)** — [mstan/MarioKartSuperCircuitRecomp](https://github.com/mstan/MarioKartSuperCircuitRecomp)
+- **Mario VS Donkey Kong** — [camthesaxman/mariovsdk](https://github.com/camthesaxman/mariovsdk)
+- **Mega Man Battle Network** — [Silenthal/bn1](https://github.com/Silenthal/bn1) — *Disassembly.*
+- **Mega Man Battle Network 6** — [dism-exe/bn6f](https://github.com/dism-exe/bn6f)
+- **Mega Man Zero** — [mstan/MegaManZeroRecomp](https://github.com/mstan/MegaManZeroRecomp)
+- **Megaman Zero 3** — [mmzret/rmz3](https://github.com/mmzret/rmz3)
+- **Metroid Fusion** — [metroidret/mf](https://github.com/metroidret/mf)
+- **Metroid: Zero Mission** — [metroidret/mzm](https://github.com/metroidret/mzm)
+- **Mother 1+2 (Japan)** — [Normmatt/m12](https://github.com/Normmatt/m12)
+- **Mother 3** ✦ — [Kurausukun/mother3](https://github.com/Kurausukun/mother3)
+- **MOTHER 3** — [josiahg2502-glitch/Mother3Recomp](https://github.com/josiahg2502-glitch/Mother3Recomp) — *Static recompilation.*
+- **Mother 3 (Recomp)** — [agray0425/Mother3Recomp](https://github.com/agray0425/Mother3Recomp)
+- **NASCAR Heat 2002** — [shohamc1/heat2002](https://github.com/shohamc1/heat2002)
+- **Phoenix Wright: Ace Attorney** — [atasro2/pwaa1](https://github.com/atasro2/pwaa1)
+- **Phoenix Wright: Ace Attorney – Justice for All** — [atasro2/pwaa2](https://github.com/atasro2/pwaa2)
+- **Pokemon Emerald** — [pret/pokeemerald](https://github.com/pret/pokeemerald)
+- **Pokemon Emerald (JP)** — [pret/pokeemerald-jp](https://github.com/pret/pokeemerald-jp)
+- **Pokemon Emerald 3D (pokeemerald-3d)** — [tripplyons/pokeemerald-3d](https://github.com/tripplyons/pokeemerald-3d) — *Static recompilation.*
+- **Pokemon FireRed** — [pret/pokefirered](https://github.com/pret/pokefirered)
+- **Pokemon MD Red** — [pret/pmd-red](https://github.com/pret/pmd-red)
+- **Pokemon Pinball Ruby & Sapphire** — [pret/pokepinballrs](https://github.com/pret/pokepinballrs)
+- **Pokemon Ruby** — [pret/pokeruby](https://github.com/pret/pokeruby)
+- **Pokémon Aurora Ticket distribution cartridge** — [jiangzhengwenjz/auroraticket](https://github.com/jiangzhengwenjz/auroraticket) — *Inactive or archived.*
+- **Pokémon Emerald** — [mstan/EmeraldRecomp](https://github.com/mstan/EmeraldRecomp)
+- **Pokémon Emerald** — [ZallaxDev/emerald-3ds](https://github.com/ZallaxDev/emerald-3ds) — *Port.*
+- **Pokémon Emerald (3DS port)** — [kovarridev/emerald-3ds](https://github.com/kovarridev/emerald-3ds) — *Port.*
+- **Pokémon Emerald (macOS port)** — [dbut2/emerald](https://github.com/dbut2/emerald) — *Port.*
+- **Pokémon Emerald (PlayStation 2)** — [dnllnoe/pokeemerald-ps2](https://github.com/dnllnoe/pokeemerald-ps2) — *Port.*
+- **Pokémon Emerald (pokeemerald-multiplatform)** — [gradenGnostic/pokeemerald-multiplatform](https://github.com/gradenGnostic/pokeemerald-multiplatform) — *Decompilation-based multiplatform port with experimental rendering features.*
+- **Pokémon Emerald (pokeemerald-rogue)** — [Pokabbie/pokeemerald-rogue](https://github.com/Pokabbie/pokeemerald-rogue)
+- **Pokémon FireRed (early disassembly)** — [cosarara/pokefirered](https://github.com/cosarara/pokefirered) — *Disassembly. Inactive or archived.*
+- **Pokémon FireRed and LeafGreen (DisFire)** — [shinyquagsire23/DisFire](https://github.com/shinyquagsire23/DisFire) — *Disassembly. Inactive or archived.*
+- **Pokémon FireRed and Pokémon LeafGreen** — [mstan/FireRedLeafGreenRecomp](https://github.com/mstan/FireRedLeafGreenRecomp)
+- **Pokémon Mystery Dungeon: Red Rescue Team** — [Asphaltian/pmd-green](https://github.com/Asphaltian/pmd-green) — *Static recompilation.*
+- **Pokémon Mystery Dungeon: Red Rescue Team (pokemdred)** — [PikalaxALT/pokemdred](https://github.com/PikalaxALT/pokemdred) — *Disassembly. Inactive or archived.*
+- **Pokémon Pinball: Ruby & Sapphire (Pokemon-Pinball-RS-Disassembly-Project)** — [Normmatt/Pokemon-Pinball-RS-Disassembly-Project](https://github.com/Normmatt/Pokemon-Pinball-RS-Disassembly-Project) — *Disassembly. Inactive or archived.*
+- **Pokémon Ruby and Pokémon Sapphire** — [mstan/RubySapphireRecomp](https://github.com/mstan/RubySapphireRecomp)
+- **Rayman 3: Hoodlum Havoc** — [RayCarrot/Rayman3Readvanced](https://github.com/RayCarrot/Rayman3Readvanced)
+- **RockMan EXE 4** — [dism-exe/exe4rs](https://github.com/dism-exe/exe4rs)
+- **RockMan EXE 6** — [dism-exe/exe6f](https://github.com/dism-exe/exe6f)
+- **Shin Bokura no Taiyou: Gyakushuu no Sabata** — [moozilla/boktai3-decomp](https://github.com/moozilla/boktai3-decomp)
+- **The Sims 2** — [tssoret/S2GBADecomp](https://github.com/tssoret/S2GBADecomp) — *Inactive or archived.*
+- **The Sims 2 (GBA)** — [SimsAdvanceRet/S2GBADecomp](https://github.com/SimsAdvanceRet/S2GBADecomp)
+- **The Sims: Bustin' Out** — [SimsAdvanceRet/BustinOutGBADecomp](https://github.com/SimsAdvanceRet/BustinOutGBADecomp)
+- **Sonic Advance** — [smiluredev/SonicAdvanceRecomp](https://github.com/smiluredev/SonicAdvanceRecomp)
+- **Sonic Advance (Sonic GBA (sonicgba))** — [ImmutableOctet/sonicgba](https://github.com/ImmutableOctet/sonicgba) — *Inactive or archived.*
+- **Sonic Advance 1** — [SAT-R/sa1](https://github.com/SAT-R/sa1)
+- **Sonic Advance 2** — [SAT-R/sa2](https://github.com/SAT-R/sa2)
+- **Sonic Advance 2** — [froggestspirit/SoAdvance2](https://github.com/froggestspirit/SoAdvance2) — *Disassembly. Inactive or archived.*
+- **Sonic Advance 3** — [SAT-R/sa3](https://github.com/SAT-R/sa3)
+- **Sonic Battle** — [cypressru/SonicBattleDecomp](https://github.com/cypressru/SonicBattleDecomp)
+- **Summon Night Swordcraft Story 3** — [jiangzhengwenjz/csm3](https://github.com/jiangzhengwenjz/csm3)
+- **Super Mario Advance 2: Super Mario World** — [atasro2/sma2](https://github.com/atasro2/sma2)
+- **Super Mario Advance 2: Super Mario World** — [KarisaAdvynia/sma2-disasm](https://github.com/KarisaAdvynia/sma2-disasm) — *Disassembly. Inactive or archived.*
+- **Super Mario Advance 2: Super Mario World (Recomp)** — [mstan/SuperMarioAdvance2Recomp](https://github.com/mstan/SuperMarioAdvance2Recomp)
+- **Super Mario Advance 4: Super Mario Bros. 3** — [mstan/SuperMarioAdvance4Recomp](https://github.com/mstan/SuperMarioAdvance4Recomp)
+- **Super Mario Advance 4: Super Mario Bros. 3 (sma4-disasm)** — [KarisaAdvynia/sma4-disasm](https://github.com/KarisaAdvynia/sma4-disasm)
+- **Super Monkey Ball Jr. (supermonkeyballjr-recomp)** — [gusdslara/supermonkeyballjr-recomp](https://github.com/gusdslara/supermonkeyballjr-recomp) — *Static recompilation for Wear OS, Android, desktop and WebAssembly.*
+- **Tactics Ogre: The Knight of Lodis** — [jiangzhengwenjz/totkol](https://github.com/jiangzhengwenjz/totkol)
+- **The Urbz: Sims in the City** — [SimsAdvanceRet/UrbzGBADecomp](https://github.com/SimsAdvanceRet/UrbzGBADecomp)
+- **Wario Land 4** — [lilDavid/warioland4](https://github.com/lilDavid/warioland4)
+- **Wario Land 4** — [wario-land/warioland4](https://github.com/wario-land/warioland4)
+- **Wario Land 4 (warioland4)** — [TsilaAllaoui/warioland4](https://github.com/TsilaAllaoui/warioland4)
+- **WarioWare, Inc.: Mega Microgames!** ✦ — [ShaffySwitcher/wariowareinc](https://github.com/ShaffySwitcher/wariowareinc)
+- **WarioWare: Twisted!** — [mstan/WarioWareTwistedRecomp](https://github.com/mstan/WarioWareTwistedRecomp)
+- **Winx Club** — [Matt-Hurd/WinxClub](https://github.com/Matt-Hurd/WinxClub) — *Disassembly.*
+- **Yoshi's Island: Super Mario Advance 3** — [KarisaAdvynia/sma3-disasm](https://github.com/KarisaAdvynia/sma3-disasm) — *Disassembly.*
+- **Yoshi's Island: Super Mario Advance 3 (SMA3 Recomp Android – Yoshi's Island: Super Mario Advance 3 PC port)** — [Edwin2929/sma3-recomp-android.](https://github.com/Edwin2929/sma3-recomp-android.) — *Static recompilation.*
+- **Yu-Gi-Oh! Reshef of Destruction** — [shinny456/ygodm8](https://github.com/shinny456/ygodm8)
+- **Yu-Gi-Oh! The Eternal Duelist Soul** — [CosmicScribe64/eds-decomp](https://github.com/CosmicScribe64/eds-decomp)
+- **Zoids Legacy** ✦ — [jmacato/ZoidsLegacyDecomp](https://github.com/jmacato/ZoidsLegacyDecomp)
+
+---
+
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)

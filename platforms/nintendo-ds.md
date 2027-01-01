@@ -1,0 +1,113 @@
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
+
+# Nintendo DS
+
+> 📦 **103 projects**
+
+- **Advance Wars: Dual Strike** — [sturmds/advance-wars-dual-strike-decomp](https://github.com/sturmds/advance-wars-dual-strike-decomp)
+- **Air Traffic Chaos** — [sasja-san/atc](https://github.com/sasja-san/atc)
+- **Alice in Wonderland** — [Alice-2010/Decomp](https://github.com/Alice-2010/Decomp)
+- **Animal Crossing: Wild World** — [6elphegor/acww-decomp](https://github.com/6elphegor/acww-decomp)
+- **Animal Crossing: Wild World** — [7ucina/acww-decomp](https://github.com/7ucina/acww-decomp)
+- **Animal Crossing: Wild World (Korea)** — [banatic/acww-decomp](https://github.com/banatic/acww-decomp)
+- **Are You Smarter Than a 5th Grader: Make the Grade** — [Gmon20/makethedecomp](https://github.com/Gmon20/makethedecomp)
+- **Black** — [squiddonaut/pokeblack](https://github.com/squiddonaut/pokeblack)
+- **Bomberman Land Touch 2** — [gamemasterplc/bltouch2](https://github.com/gamemasterplc/bltouch2)
+- **Brain Age: Train Your Brain in Minutes a Day!** — [rustygraham/brainage-decomp](https://github.com/rustygraham/brainage-decomp) — *Matching decompilation targeting both CPUs of the US Rev 1 release.*
+- **Castlevania: Order of Ecclesia** — [lagolunatic/ooe](https://github.com/lagolunatic/ooe)
+- **Chrono Trigger (egg-of-time)** — [power-pudu/egg-of-time](https://github.com/power-pudu/egg-of-time) — *Static recompilation.*
+- **Digimon World Dawn** — [HexxerDR/digimon-world-dawn](https://github.com/HexxerDR/digimon-world-dawn) — *Matching decompilation.*
+- **Digimon World DS** — [ReGame-Labs/dwds_decomp](https://github.com/ReGame-Labs/dwds_decomp)
+- **Dragon Quest IV** — [GoldieLeGenie/DQIV-DECOMP](https://github.com/GoldieLeGenie/DQIV-DECOMP)
+- **Dragon Quest IV: Chapters of the Chosen (DQIV-Recompiled)** — [GoldieLeGenie/DQIV-Recompiled](https://github.com/GoldieLeGenie/DQIV-Recompiled) — *Static recompilation.*
+- **Dragon Quest IX** — [DQIX/dqix-decomp](https://github.com/DQIX/dqix-decomp)
+- **Dragon Quest IX: Sentinels of the Starry Skies** — [0bAndyWirus/DQ9-Decomp](https://github.com/0bAndyWirus/DQ9-Decomp) — *Static recompilation.*
+- **Dragon Quest IX: Sentinels of the Starry Skies** — [dq9-remastered/DQ9-Remastered](https://github.com/dq9-remastered/DQ9-Remastered) — *Static recompilation.*
+- **Dragon Quest Monsters: Joker** ✦ — [FantasmaGlad/DQMJ1_Ultimate_Decompilation](https://github.com/FantasmaGlad/DQMJ1_Ultimate_Decompilation)
+- **Dragon Quest Monsters: Joker (playdqmj1)** — [FantasmaGlad/playdqmj1-decomp](https://github.com/FantasmaGlad/playdqmj1-decomp) — *C decompilation and ROM map.*
+- **DS Protect** — [taxicat1/dsprot](https://github.com/taxicat1/dsprot)
+- **Final Fantasy Crystal Chronicles: Echoes of Time** — [JonathanDC64/FFCCEOT-Recomp](https://github.com/JonathanDC64/FFCCEOT-Recomp) — *Static recompilation.*
+- **Final Fantasy IV (3D Remake)** — [GlitchedDeveloper/Babil-Decompilation-Project](https://github.com/GlitchedDeveloper/Babil-Decompilation-Project)
+- **Fire Emblem: Shadow Dragon** — [Eebit/fe11-us](https://github.com/Eebit/fe11-us)
+- **Fire Emblem: Shadow Dragon** — [MokhaLeee/fe11us-arm9](https://github.com/MokhaLeee/fe11us-arm9)
+- **Ghost Trick: Phantom Detective (code reference)** — [Ed-1T/GTPD-Code-Reference](https://github.com/Ed-1T/GTPD-Code-Reference) — *Inactive or archived.*
+- **Golden Sun: Dark Dawn** — [aitorcachero/GS3-Recomp](https://github.com/aitorcachero/GS3-Recomp) — *Static recompilation.*
+- **Grand Theft Auto: Chinatown Wars** — [official-kryo-to/ctw-native](https://github.com/official-kryo-to/ctw-native/tree/main/port) · [PC Port](https://github.com/official-kryo-to/ctw-native)
+- **Harvest Moon DS (EU)** — [Wiesel-1A4/Harvest_Moon_DS_EU_decomp](https://github.com/Wiesel-1A4/Harvest_Moon_DS_EU_decomp) — *Matching decompilation of the European release.*
+- **Inazuma Eleven 3 - Sekai e no Chousen: The Ogre!!** — [CacaBueno64/ie3ogres](https://github.com/CacaBueno64/ie3ogres)
+- **Inazuma Eleven 3: The Ogre** — [matheus2x/ie3ogre-nds-recomp](https://github.com/matheus2x/ie3ogre-nds-recomp) — *Static recompilation.*
+- **Iriya no Sora UFO no Natsu (PC port)** — [Kumiko7/iriya-port](https://github.com/Kumiko7/iriya-port) — *Port.*
+- **Jump Ultimate Stars** — [piuzera/JUSDecomp](https://github.com/piuzera/JUSDecomp) — *Static recompilation.*
+- **Kingdom Hearts 358/2 Days** ✦ — [Yokimitsuro/khdays-decomp](https://github.com/Yokimitsuro/khdays-decomp)
+- **Kingdom Hearts 358/2 Days** — [Yokimitsuro/khdays-port](https://github.com/Yokimitsuro/khdays-port) — *Port.*
+- **Kingdom Hearts 358/2 Days (Android)** — [sonofskywalker3/khdays-358-android](https://github.com/sonofskywalker3/khdays-358-android) — *Port.*
+- **Kingdom Hearts 358/2 Days (khdays-vita)** — [ggdrn/KH-DAYS-VITA](https://github.com/ggdrn/KH-DAYS-VITA)
+- **Kingdom Hearts Re:coded** — [kh-recoded-decomp/kh-recoded-decomp](https://github.com/kh-recoded-decomp/kh-recoded-decomp)
+- **Kingdom Hearts Re:coded** — [Yokimitsuro/khrecoded-decomp](https://github.com/Yokimitsuro/khrecoded-decomp)
+- **The Legend of Zelda: Four Swords Anniversary Edition** — [999sian/four-swords-anniversary-decomp](https://github.com/999sian/four-swords-anniversary-decomp) — *Matching decompilation of the DSiWare release.*
+- **The Legend of Zelda: Phantom Hourglass** — [zeldaret/ph](https://github.com/zeldaret/ph)
+- **The Legend of Zelda: Phantom Hourglass** — [dguillot-gh/phantom-hourglass-recomp](https://github.com/dguillot-gh/phantom-hourglass-recomp) — *Static recompilation.*
+- **The Legend of Zelda: Spirit Tracks** — [yanis002/st](https://github.com/yanis002/st)
+- **The Legend of Zelda: Spirit Tracks (st)** — [zeldaret/st](https://github.com/zeldaret/st)
+- **Lego Battles** — [LiruJ/Lego-Battles-Decomp](https://github.com/LiruJ/Lego-Battles-Decomp)
+- **LEGO Pirates of the Caribbean: The Video Game (lasscat)** — [lasscat/lego-pirates-of-the-caribbean-decomp](https://github.com/lasscat/lego-pirates-of-the-caribbean-decomp) — *Matching decompilation project for the US release.*
+- **LEGO Star Wars II: The Original Trilogy** — [liolu/lego-star-wars-ii-the-original-trilogy-decomp](https://github.com/liolu/lego-star-wars-ii-the-original-trilogy-decomp)
+- **Lock's Quest** — [redraincatching/locksmith](https://github.com/redraincatching/locksmith)
+- **Magical Starsign (magical-starsign-decomp)** — [Sunchock/magical-starsign-decomp](https://github.com/Sunchock/magical-starsign-decomp) — *Matching decompilation project for the European release.*
+- **Mario & Luigi - Partners in Time** — [rainchus/partnersintime-decomp](https://github.com/rainchus/partnersintime-decomp)
+- **Mario & Luigi: Bowser's Inside Story** — [istornz/bowsers-inside-story-decomp](https://github.com/istornz/bowsers-inside-story-decomp)
+- **Mario Kart DS** — [XorTroll/mkds-re](https://github.com/XorTroll/mkds-re)
+- **Mario Kart DS** — [AlonsoTlol/DS-Kart-Recompiled](https://github.com/AlonsoTlol/DS-Kart-Recompiled) — *Static recompilation.*
+- **Mario Kart DS** — [RonyxDumb/mkds](https://github.com/RonyxDumb/mkds)
+- **Mario Party DS** — [mariopartyrd/mariopartyds](https://github.com/mariopartyrd/mariopartyds)
+- **Metroid Prime Hunters** — [mstan/MetroidPrimeHuntersRecomp](https://github.com/mstan/MetroidPrimeHuntersRecomp)
+- **Metroid Prime Hunters (HuntersRecomp (AYN Thor))** — [aabrole/HuntersRecomp](https://github.com/aabrole/HuntersRecomp) — *Static recompilation.*
+- **New Super Mario Bros.** — [NSMB-Decomp/nsmb](https://github.com/NSMB-Decomp/nsmb)
+- **New Super Mario Bros. (code reference)** — [MammaMiaTeam/NSMB-Code-Reference](https://github.com/MammaMiaTeam/NSMB-Code-Reference)
+- **Nintendogs: Dachshund & Friends** — [liolu/nintendogs](https://github.com/liolu/nintendogs)
+- **Osu! Tatakae! Ouendan / Moero (ossu-moero-recomp)** — [Flezzonkeys/ossu-moero-recomp](https://github.com/Flezzonkeys/ossu-moero-recomp) — *Static recompilation.*
+- **Plants vs Zombies GOTY** — [Bamcane/re-plants-vs-zombies](https://github.com/Bamcane/re-plants-vs-zombies)
+- **Pokemon Diamond** — [pret/pokediamond](https://github.com/pret/pokediamond)
+- **Pokemon HeartGold** — [pret/pokeheartgold](https://github.com/pret/pokeheartgold)
+- **Pokemon MD Sky** — [pret/pmd-sky](https://github.com/pret/pmd-sky)
+- **Pokemon Platinum** — [pret/pokeplatinum](https://github.com/pret/pokeplatinum)
+- **Pokemon Platinum (pokeplatinum)** — [cybervisi0n/pokeplatinum](https://github.com/cybervisi0n/pokeplatinum)
+- **Pokémon Black** — [pokemodding/pokeblack](https://github.com/pokemodding/pokeblack)
+- **Pokémon Black 2 and White 2** — [fuddlesworth/pokebw2](https://github.com/fuddlesworth/pokebw2)
+- **Pokémon Black 2 and White 2 (epigonoi)** — [Project-Holon/epigonoi](https://github.com/Project-Holon/epigonoi) — *Decompilation of the Nintendo DS games.*
+- **Pokémon Black 2 and White 2 (Frigate)** — [CallanCampos/Frigate](https://github.com/CallanCampos/Frigate) — *Port.*
+- **Pokémon Black and White (Aletheia)** — [Project-Holon/aletheia](https://github.com/Project-Holon/aletheia) — *Matching decompilation of both games.*
+- **Pokémon Black and White (Eidos)** — [Project-Holon/eidos](https://github.com/Project-Holon/eidos) — *Port.*
+- **Pokémon Diamond and Pearl (Wii connection program)** — [PikalaxALT/eoo](https://github.com/PikalaxALT/eoo) — *Disassembly. Inactive or archived.*
+- **Pokémon HeartGold and SoulSilver (portemon)** — [portemon-nitro/portemon](https://github.com/portemon-nitro/portemon) — *Port.*
+- **Pokémon HeartGold and SoulSilver (single-screen build)** — [ClickingMaster/pokeheartgold-single-screen](https://github.com/ClickingMaster/pokeheartgold-single-screen) — *Port.*
+- **Pokémon Mystery Dungeon: Explorers of Sky (pmdsky-debug (symbol database))** — [UsernameFodder/pmdsky-debug](https://github.com/UsernameFodder/pmdsky-debug)
+- **Pokémon Mystery Dungeon: Explorers of Sky (SkyRecompiled)** — [DarthMDev/pmd-sky-recomp](https://github.com/DarthMDev/pmd-sky-recomp) — *Static recompilation.*
+- **Pokémon Platinum** — [JimB16/PokePlat](https://github.com/JimB16/PokePlat)
+- **Pokémon Platinum (Nintendo 3DS)** — [GabeSud0/pokeplatinum-3ds](https://github.com/GabeSud0/pokeplatinum-3ds) — *Port.*
+- **Pokémon Platinum and SoulSilver (PSP)** — [IbrahimIrfan/pspoke](https://github.com/IbrahimIrfan/pspoke) — *Port.*
+- **Pokémon Ranger: Shadows of Almia** — [Kuruyia/pokeranger2](https://github.com/Kuruyia/pokeranger2)
+- **Pokémon SoulSilver** — [ClickingMaster/ssrecomp](https://github.com/ClickingMaster/ssrecomp) — *Static recompilation.*
+- **Rayman Raving Rabbids** — [liolu/Rayman-RR-usa-decomp](https://github.com/liolu/Rayman-RR-usa-decomp)
+- **Resident Evil: Deadly Silence** — [liolu/resident-evil-deadly-silence-decomp](https://github.com/liolu/resident-evil-deadly-silence-decomp)
+- **Rhythm Heaven** — [patataofcourse/rhgold](https://github.com/patataofcourse/rhgold)
+- **Rock Band 3 (Nintendo DS)** — [ieee802dot11ac/rb3ds](https://github.com/ieee802dot11ac/rb3ds)
+- **The Sims 3 (OpenTS3-DS)** — [luispolis124/OpenTS3-DS](https://github.com/luispolis124/OpenTS3-DS)
+- **Sonic Rush** — [Tekkra-Pi/rushrecomp](https://github.com/Tekkra-Pi/rushrecomp) — *Static recompilation.*
+- **Sonic Rush (ZinexDa)** — [ZinexDa/Sonic-Rush-PC-and-Android-Port](https://github.com/ZinexDa/Sonic-Rush-PC-and-Android-Port) — *Native Windows x64 and Android port with a combined view of both DS screens.*
+- **Sonic Rush Adventure** — [RushRE/SonicRushAdventure-Decomp](https://github.com/RushRE/SonicRushAdventure-Decomp)
+- **Star Fox Command (native)** — [SerenityG4K/starfox-command-native](https://github.com/SerenityG4K/starfox-command-native) — *Static recompilation.*
+- **Super Mario 64 DS** — [matty45/sm64ds-decomp](https://github.com/matty45/sm64ds-decomp)
+- **Super Mario 64 DS** — [mstan/supermario64dsrecomp](https://github.com/mstan/supermario64dsrecomp) — *Static recompilation.*
+- **Super Mario 64 DS (sm64ds-decomp)** — [tangosdev/sm64ds-decomp](https://github.com/tangosdev/sm64ds-decomp)
+- **Tales of Hearts** — [To-Recomp/toh-recomp](https://github.com/To-Recomp/toh-recomp) — *Static recompilation for a native PC program.*
+- **Ultimate Spider-Man** — [liolu/ultimate-spider-man-decomp](https://github.com/liolu/ultimate-spider-man-decomp)
+- **The World Ends with You** — [Yotona/twewy](https://github.com/Yotona/twewy)
+- **Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus** — [xabier2012/yugioh2011decomp](https://github.com/xabier2012/yugioh2011decomp) — *Matching decompilation.*
+- **Yu-Gi-Oh! GX Spirit Caller** — [cntrl-alt-lenny/gx-spirit-caller](https://github.com/cntrl-alt-lenny/gx-spirit-caller)
+- **Yu-Gi-Oh! Nightmare Troubadour** — [cntrl-alt-lenny/nightmare-troubadour](https://github.com/cntrl-alt-lenny/nightmare-troubadour) — *Matching decompilation of the Nintendo DS game.*
+- **Ōkamiden** — [dothacktranslate/okamiden-decomp](https://github.com/dothacktranslate/okamiden-decomp)
+
+---
+
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)

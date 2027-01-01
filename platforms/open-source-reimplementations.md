@@ -1,0 +1,336 @@
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
+
+# Open-source reimplementations
+
+> 📦 **324 projects**
+
+Open engines that recreate the original games.
+
+- **007: The World Is Not Enough (TWINE-pc)** — [CipherNovaa/twine-pc](https://github.com/CipherNovaa/twine-pc) — *Engine reimplementation, PlayStation.*
+- **4D Sports Boxing (Open4DBoxing)** — [ToolAssisted-run/Open4DBoxing](https://github.com/ToolAssisted-run/Open4DBoxing) — *Engine reimplementation, PC / DOS.*
+- **The 7th Guest (v64tng)** — [mattseabrook/v64tng](https://github.com/mattseabrook/v64tng) — *Engine reimplementation, PC / DOS. Requires original game files.*
+- **Alone in the Dark 1–3 (Dream in the Dark)** — [Corbachu/DITD](https://github.com/Corbachu/DITD) — *Engine reimplementation, Dreamcast.*
+- **Alone in the Dark 1–3 (Free in the Dark)** — [yaz0r/FITD](https://github.com/yaz0r/FITD) — *Engine reimplementation, PC / DOS.*
+- **Angry Birds (linnut1.6.2-decomp)** — [BurnerAccount-dec/linnut1.6.2-decomp](https://github.com/BurnerAccount-dec/linnut1.6.2-decomp) — *Engine reimplementation, PC / DOS. C++ engine running original Lua scripts; requires game data.*
+- **Assetto Corsa (rustyAC)** — [thesupersupersigma/rustyAC](https://github.com/thesupersupersigma/rustyAC) — *Rust reimplementation with a desktop build and a WebAssembly browser build.*
+- **Bully: Scholarship Edition (bully-re)** — [LiquidSnake0/bully-re](https://github.com/LiquidSnake0/bully-re) — *Engine reimplementation, PC / DOS. Work in progress.*
+- **Chrono Cross: The Radical Dreamers Edition (OpenCross)** — [sp-hy/OpenCross](https://github.com/sp-hy/OpenCross) — *Engine reimplementation, PlayStation.*
+- **Chrono Trigger (Belthasar Project)** — [TemplarServant/BelthasarProject](https://github.com/TemplarServant/BelthasarProject) — *Engine reimplementation, SNES.*
+- **ChuChu Rocket! (Re-Nyastered)** — [TideGear/ChuChu-Rocket-Re-Nyastered](https://github.com/TideGear/ChuChu-Rocket-Re-Nyastered) — *Engine reimplementation using Dreamcast, GBA and mobile releases. Work in progress.*
+- **Command & Conquer: Tiberian Sun (OpenTS)** — [OpenTS-Developers/OpenTS](https://github.com/OpenTS-Developers/OpenTS) — *Engine reimplementation, PC / DOS.*
+- **Countdown to Doomsday (brctd-port)** — [abnotus/brctd-port](https://github.com/abnotus/brctd-port) — *Engine reimplementation, PC / DOS.*
+- **Creatures series (openc2e)** — [openc2e/openc2e](https://github.com/openc2e/openc2e) — *Engine reimplementation, PC / DOS.*
+- **Crimson Skies (CSVM)** — [Laeresh/CSVM](https://github.com/Laeresh/CSVM) — *Engine reimplementation, PC / DOS. Early build; requires original game data.*
+- **Cross Hermit: Welcome to the Farthest (OpenCrossHermit)** — [freeze-man-1/OpenCrossHermit](https://github.com/freeze-man-1/OpenCrossHermit) — *Engine reimplementation, PC / DOS. SDL2, with desktop and browser targets.*
+- **Dark Souls Remastered (DarkSoulsPS2)** — [nekomancer01/DarkSoulsPS2](https://github.com/nekomancer01/DarkSoulsPS2) — *Engine reimplementation of the PC game targeting PlayStation 2. Early prototype, not yet playable.*
+- **Diablo II: Lord of Destruction (D2RUST)** — [Nugwa628/d2gamma](https://github.com/Nugwa628/d2gamma) — *Engine reimplementation, PC / DOS.*
+- **Doom (Helion)** — [Helion-Engine/Helion](https://github.com/Helion-Engine/Helion) — *Engine reimplementation, PC / DOS. Supports original WAD data.*
+- **Dune (dune-cd-web)** — [Redzer88/dune-cd-web](https://github.com/Redzer88/dune-cd-web) — *JavaScript implementation of the 1992 CD edition's engine. Requires original game files.*
+- **Dungeon Siege (SiegeFX)** — [codingncaffeine/SiegeFX](https://github.com/codingncaffeine/SiegeFX) — *Engine reimplementation, PC / DOS. Alpha; requires original game data.*
+- **The Elder Scrolls Adventures: Redguard (Cyrus)** — [michidk/cyrus](https://github.com/michidk/cyrus) — *Engine reimplementation, PC / DOS. Includes a browser build.*
+- **The Elder Scrolls: Arena (tes-arena-rs)** — [7ucina/tes-arena-rs](https://github.com/7ucina/tes-arena-rs) — *Engine reimplementation, PC / DOS.*
+- **Fallout (Fo1in2)** — [rotators/Fo1in2](https://github.com/rotators/Fo1in2) — *Engine reimplementation, PC / DOS.*
+- **Fallout: New Vegas (nv-rs)** — [slaterain/nv-rs](https://github.com/slaterain/nv-rs) — *Engine reimplementation, PC / DOS. Preview; requires original game data.*
+- **Gabriel Knight 3 (G-Engine)** — [kromenak/gengine](https://github.com/kromenak/gengine) — *Engine reimplementation, PC / DOS.*
+- **Gran Turismo 3 A-Spec (GT3 Revisited)** — [matt-pulsipher/GT3-revisited](https://github.com/matt-pulsipher/GT3-revisited) — *Engine reimplementation, PlayStation 2.*
+- **Heroes of Might and Magic IV (free-heroes4)** — [tallowmere/free-heroes4](https://github.com/tallowmere/free-heroes4) — *Engine reimplementation, PC / DOS.*
+- **Hot Shots Tennis (OpenTennis)** — [FIZL0/opentennis](https://github.com/FIZL0/opentennis) — *Engine reimplementation, PlayStation 2. Rust/Bevy; native and browser builds.*
+- **The House of the Dead (ReWrithe)** — [TawhidI-602/The-House-of-the-Dead-ReWrithe](https://github.com/TawhidI-602/The-House-of-the-Dead-ReWrithe) — *Engine reimplementation, Arcade.*
+- **Incubation: Time Is Running Out (IncubationRemake)** — [n0madic/IncubationRemake](https://github.com/n0madic/IncubationRemake) — *Engine reimplementation, PC / DOS.*
+- **Jade Cocoon: Story of the Tamamayu (Bevy)** — [ufodriverr/jade-cocoon-bevy-public-v1](https://github.com/ufodriverr/jade-cocoon-bevy-public-v1) — *Engine reimplementation, PlayStation.*
+- **Kenshi (MeitouClient)** — [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient) — *Engine reimplementation, PC / DOS. Requires original game data.*
+- **Koikake (SoftPAL engine, softpal-rs)** — [xmoezzz/softpal-rs](https://github.com/xmoezzz/softpal-rs) — *Engine reimplementation, PC / DOS. Cross-platform Rust implementation of SoftPAL.*
+- **LEGO Universe (DarkflameServer)** — [DarkflameUniverse/DarkflameServer](https://github.com/DarkflameUniverse/DarkflameServer) — *Engine reimplementation, PC / DOS.*
+- **Lemmings (lem_port)** — [sectroyer/lem_port](https://github.com/sectroyer/lem_port) — *Engine reimplementation, PC / DOS.*
+- **Lemmings (ohmylemmings)** — [edwardkim/ohmylemmings](https://github.com/edwardkim/ohmylemmings) — *Engine reimplementation, PC / DOS.*
+- **M.U.G.E.N (Ikemen GO)** — [ikemen-engine/Ikemen-GO](https://github.com/ikemen-engine/Ikemen-GO) — *Engine reimplementation, PC / DOS. Supports M.U.G.E.N resources.*
+- **Marble Blast Ultra (OpenMBU)** — [MBU-Team/OpenMBU](https://github.com/MBU-Team/OpenMBU) — *Engine reimplementation, Xbox 360.*
+- **MechCommander 2 (mc2-rust)** — [justinbukoski/mc2-rust](https://github.com/justinbukoski/mc2-rust) — *Engine reimplementation, PC / DOS.*
+- **Minecraft Classic (ClassiCube)** — [ClassiCube/ClassiCube](https://github.com/ClassiCube/ClassiCube) — *Engine reimplementation, PC / DOS.*
+- **Motocross Madness 2 (OpenMCM2)** — [crspytopgn/openmcm2](https://github.com/crspytopgn/openmcm2) — *Engine reimplementation, PC / DOS.*
+- **Need for Speed: Porsche Unleashed (Open Unleashed)** — [Second-Boot/Open-Unleashed](https://github.com/Second-Boot/Open-Unleashed) — *Engine reimplementation, PC / DOS.*
+- **Nitro Racers (re-nitroracers)** — [VorticonCmdr/re-nitroracers](https://github.com/VorticonCmdr/re-nitroracers) — *Engine reimplementation, PC / DOS. Rust and WebAssembly.*
+- **Oxyd (re-oxyd)** — [VorticonCmdr/re-oxyd](https://github.com/VorticonCmdr/re-oxyd) — *JavaScript reimplementation of DOS Oxyd 3.9. Requires the original game data.*
+- **Phantasy Star (PSModern)** — [carbiecarbie/psmodern](https://github.com/carbiecarbie/psmodern) — *C++ reimplementation of the Sega Master System release.*
+- **Pharaoh (Akhenaten)** — [dalerank/Akhenaten](https://github.com/dalerank/Akhenaten) — *Engine reimplementation, PC / DOS.*
+- **Plants vs. Zombies (PvZ Portable)** — [wszqkzqk/PvZ-Portable](https://github.com/wszqkzqk/PvZ-Portable) — *Engine reimplementation, PC / DOS.*
+- **Project I.G.I.: I'm Going In (OpenIGI)** — [OpenIGI/OpenIGI](https://github.com/OpenIGI/OpenIGI) — *Engine reimplementation, PC / DOS.*
+- **Purble Place** — [Areshkew/purble-place-decomp](https://github.com/Areshkew/purble-place-decomp) — *Engine reimplementation, PC / DOS.*
+- **Quake II (qwasm2-rs)** — [athola/qwasm2-rs](https://github.com/athola/qwasm2-rs) — *Engine reimplementation, PC / DOS. Rust and WebAssembly; alpha.*
+- **Railroad Tycoon II** — [pedryvo/rrt2-decomp](https://github.com/pedryvo/rrt2-decomp) — *Engine reimplementation, PC / DOS.*
+- **RedCat's Razende Rekenrace (redcat-rrr-re)** — [berobloom/redcat-rrr-re](https://github.com/berobloom/redcat-rrr-re) — *Engine reimplementation, PC / DOS. Linux and browser targets.*
+- **RollerCoaster Tycoon 2** ✦ — [OpenRCT2/OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) — *Open-source reimplementation.*
+- **Caesar III** ✦ — [bvschaik/julius](https://github.com/bvschaik/julius) — *Open-source reimplementation.*
+- **Pharaoh and Cleopatra** ✦ — [Keriew/augustus](https://github.com/Keriew/augustus) — *Open-source reimplementation.*
+- **Blood** ✦ — [NBlood/NBlood](https://github.com/NBlood/NBlood) — *Reverse-engineered Build-engine port.*
+- **RPG Maker 3 (pc-rpgmaker3-resp)** — [Ariasmaze29819/pc-rpgmaker3-resp](https://github.com/Ariasmaze29819/pc-rpgmaker3-resp) — *Engine reimplementation, PlayStation 2.*
+- **Screamer (openscreamer)** — [ItsDanik/openscreamer](https://github.com/ItsDanik/openscreamer) — *Engine reimplementation, PC / DOS.*
+- **Screen Antics: Johnny Castaway (open-scrantic)** — [glauberlima/open-scrantic](https://github.com/glauberlima/open-scrantic) — *Engine reimplementation, PC / DOS.*
+- **Shenmue I & II (New Yokosuka)** — [brynnb/new-yokosuka](https://github.com/brynnb/new-yokosuka) — *Browser multiplayer recreation of the Dreamcast games' worlds. Story progression is in development.*
+- **SimCity 4 (DeSCAi4)** — [CadenKalez/DeSCAi4](https://github.com/CadenKalez/DeSCAi4) — *Engine reimplementation, PC / DOS.*
+- **SkiFree (skifree-wasm)** — [Cbeck527/skifree-wasm](https://github.com/Cbeck527/skifree-wasm) — *Reverse-engineered C reimplementation of the Windows game with native and WebAssembly builds.*
+- **Sonic the Hedgehog 1, 2 and 3 & Knuckles (OpenGGF)** — [OpenGGF/OpenGGF](https://github.com/OpenGGF/OpenGGF) — *Java engine for the Sega Genesis games. Includes a Sonic CD development preview. Requires original game files.*
+- **SSI Gold Box games (SilverMachine)** — [DrEvil-TitaniumHelix/silver-machine](https://github.com/DrEvil-TitaniumHelix/silver-machine) — *Engine reimplementation, PC / DOS.*
+- **Star Wars Jedi Knight: Dark Forces II (OpenJKDF2)** — [shinyquagsire23/OpenJKDF2](https://github.com/shinyquagsire23/OpenJKDF2) — *Engine reimplementation, PC / DOS.*
+- **Star Wars: Battlefront I & II (openbf)** — [sprucey149/openbf](https://github.com/sprucey149/openbf) — *Engine reimplementation, PC / DOS.*
+- **Star Wars: Dark Forces** ✦ — [TheForceEngine/TheForceEngine](https://github.com/TheForceEngine/TheForceEngine) — *Open-source Jedi engine reimplementation.*
+- **1oom** — [1oom-fork/1oom](https://github.com/1oom-fork/1oom) — *Engine reimplementation.*
+- **Abyss Engine** — [AbyssEngine/AbyssEngine](https://github.com/AbyssEngine/AbyssEngine) — *Engine reimplementation. Inactive or archived.*
+- **Aces of the Pacific Enhanced** — [kylofon/acesofthepacific-enhanced](https://github.com/kylofon/acesofthepacific-enhanced) — *Engine reimplementation, PC / DOS.*
+- **Aleph One** — [Aleph-One-Marathon/alephone](https://github.com/Aleph-One-Marathon/alephone) — *Engine reimplementation, Mac.*
+- **AM2R: Another Metroid 2 Remake (AM2R (Android))** — [am2r-android/AM2R-Autopatcher-Android](https://github.com/am2r-android/AM2R-Autopatcher-Android) — *Engine reimplementation, PC / DOS.*
+- **Anachronox** — [hogsy/chronon](https://github.com/hogsy/chronon) — *Engine reimplementation, PC / DOS.*
+- **Another World (aw64)** — [jnmartin84/aw64](https://github.com/jnmartin84/aw64) — *Engine reimplementation, Nintendo 64. Inactive or archived.*
+- **Another World (rawpsx)** — [fgsfdsfgs/rawpsx](https://github.com/fgsfdsfgs/rawpsx) — *Engine reimplementation, PlayStation. Inactive or archived.*
+- **Antares** — [arescentral/antares](https://github.com/arescentral/antares) — *Engine reimplementation.*
+- **Awesome Open Source Games** — [michelpereira/awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games) — *Engine reimplementation.*
+- **Bagman (bagman (arcade -> 68k transcode))** — [jotd666/bagman](https://github.com/jotd666/bagman) — *Engine reimplementation, Arcade.*
+- **Bak-Again** — [stellargames/bakagain](https://github.com/stellargames/bakagain) — *Engine reimplementation, PC / DOS.*
+- **Barony** — [TurningWheel/Barony](https://github.com/TurningWheel/Barony) — *Engine reimplementation.*
+- **Battle City (Browser reimplementation)** — [vgrichina/battlecity](https://github.com/vgrichina/battlecity) — *Browser port, NES / Famicom.*
+- **Battlefield 2 (OpenBattlefield2)** — [Moxnatiy/OpenBattlefield2](https://github.com/Moxnatiy/OpenBattlefield2) — *Engine reimplementation, PC / DOS.*
+- **BetterSpades** — [xtreme8000/BetterSpades](https://github.com/xtreme8000/BetterSpades) — *Engine reimplementation, PC / DOS.*
+- **Bloodborne PSX (BBPSX-Decompilation)** — [SonyEntertainmentNetwork/BBPSX-Decompilation](https://github.com/SonyEntertainmentNetwork/BBPSX-Decompilation) — *Engine reimplementation, PC / DOS. Inactive or archived.*
+- **BStone** — [bibendovsky/bstone](https://github.com/bibendovsky/bstone) — *Engine reimplementation, PC / DOS.*
+- **BtBuilder** — [dulsi/btbuilder](https://github.com/dulsi/btbuilder) — *Engine reimplementation.*
+- **C-Dogs SDL** — [cxong/cdogs-sdl](https://github.com/cxong/cdogs-sdl) — *Engine reimplementation.*
+- **Caesar II (caesar2-reconstruction)** — [second-impressions/caesar2-reconstruction](https://github.com/second-impressions/caesar2-reconstruction) — *Engine reimplementation, PC / DOS.*
+- **Call of Duty: Black Ops (WebGPU))** — [SwagSoftware/KisakBlack](https://github.com/SwagSoftware/KisakBlack) — *Engine reimplementation, Xbox 360.*
+- **Call of Duty: Modern Warfare 2 (IW4L)** — [vladtrc/iw4L](https://github.com/vladtrc/iw4L) — *Engine reimplementation, PC / DOS.*
+- **Carnage3D** — [codenamecpp/carnage3d](https://github.com/codenamecpp/carnage3d) — *Engine reimplementation.*
+- **Cave Story (doukutsu-rs)** — [doukutsu-rs/doukutsu-rs](https://github.com/doukutsu-rs/doukutsu-rs) — *Engine reimplementation, PC / DOS.*
+- **Celeste 64: Fragments of the Mountain** — [EXOK/Celeste64](https://github.com/EXOK/Celeste64) — *Engine reimplementation, PC / DOS.*
+- **Chasm-Reverse** — [Panzerschrek/Chasm-Reverse](https://github.com/Panzerschrek/Chasm-Reverse) — *Engine reimplementation.*
+- **Chrono Trigger (chrono-trigger-reimplemented)** — [zdiemer/chrono-trigger-reimplemented](https://github.com/zdiemer/chrono-trigger-reimplemented) — *Engine reimplementation, SNES / Super Famicom.*
+- **CivOne** — [Solen1985/CivOne](https://github.com/Solen1985/CivOne) — *Engine reimplementation. Inactive or archived.*
+- **Club Penguin (Waddle Forever)** — [nhaar/Waddle-Forever](https://github.com/nhaar/Waddle-Forever) — *Engine reimplementation, PC / DOS.*
+- **Command & Conquer: Red Alert (Chronoshift)** — [TheAssemblyArmada/Chronoshift](https://github.com/TheAssemblyArmada/Chronoshift) — *Engine reimplementation, PC / DOS. Inactive or archived.*
+- **Command & Conquer: Red Alert 2** — [cookgreen/ChronoStorm](https://github.com/cookgreen/ChronoStorm) — *Engine reimplementation, PC / DOS.*
+- **Counter-Strike (cs16-client)** — [FWGS/cs16-client](https://github.com/FWGS/cs16-client) — *Engine reimplementation, PC / DOS.*
+- **Daggerfall Unity** — [Interkarma/daggerfall-unity](https://github.com/Interkarma/daggerfall-unity) — *Engine reimplementation, PC / DOS.*
+- **DGEngine** — [dgcor/DGEngine](https://github.com/dgcor/DGEngine) — *Engine reimplementation.*
+- **Diablo (DevilutionX)** — [diasurgical/DevilutionX](https://github.com/diasurgical/DevilutionX) — *Engine reimplementation, PC / DOS.*
+- **Diablo (diabloweb)** — [d07RiV/diabloweb](https://github.com/d07RiV/diabloweb) — *Browser port, PC / DOS.*
+- **Diablo II (D2MOO)** — [ThePhrozenKeep/D2MOO](https://github.com/ThePhrozenKeep/D2MOO) — *Engine reimplementation, PC / DOS.*
+- **donut** — [plowteam/donut](https://github.com/plowteam/donut) — *Engine reimplementation. Inactive or archived.*
+- **Doom (doom-wasm)** — [cloudflare/doom-wasm](https://github.com/cloudflare/doom-wasm) — *Browser port, PC / DOS. Inactive or archived.*
+- **Doom (doom.wasm)** — [jacobenget/doom.wasm](https://github.com/jacobenget/doom.wasm) — *Browser port, PC / DOS.*
+- **Doom RPG (Mobile RPG Pack)** — [andreyvelsk/com.mobilerpgpack.phone](https://github.com/andreyvelsk/com.mobilerpgpack.phone) — *Engine reimplementation, Mobile.*
+- **DOOM64-EX-Plus-Enhanced** — [Styd051/DOOM64-EX-Plus-Enhanced](https://github.com/Styd051/DOOM64-EX-Plus-Enhanced) — *Engine reimplementation, Nintendo 64.*
+- **dRally** — [urxp/dRally](https://github.com/urxp/dRally) — *Engine reimplementation, PC / DOS. Inactive or archived.*
+- **DreeRally** — [enriquesomolinos/DreeRally](https://github.com/enriquesomolinos/DreeRally) — *Engine reimplementation. Inactive or archived.*
+- **Dune-II---The-Maker** — [stefanhendriks/Dune-II---The-Maker](https://github.com/stefanhendriks/Dune-II---The-Maker) — *Engine reimplementation.*
+- **Dungeon Keeper Remake** — [Themperror/Dungeon-Keeper-Remake](https://github.com/Themperror/Dungeon-Keeper-Remake) — *Engine reimplementation.*
+- **Earthsiege 2 (Herculan)** — [kevinfoley/Herculan](https://github.com/kevinfoley/Herculan) — *Engine reimplementation, PC / DOS.*
+- **The Elder Scrolls III: Morrowind (OpenMW)** — [OpenMW/openmw](https://github.com/OpenMW/openmw) — *Engine reimplementation, PC / DOS.*
+- **Emperor: Rise of the Middle Kingdom (OpenEmperor)** — [oliverjessner/OpenEmperor](https://github.com/oliverjessner/OpenEmperor) — *Engine reimplementation, PC / DOS.*
+- **EmperorReborn** — [azmawee/EmperorReborn](https://github.com/azmawee/EmperorReborn) — *Engine reimplementation, PC / DOS.*
+- **Evolution-RTS** — [EvolutionRTS/Evolution-RTS](https://github.com/EvolutionRTS/Evolution-RTS) — *Engine reimplementation. Inactive or archived.*
+- **Exult** — [exult/exult](https://github.com/exult/exult) — *Engine reimplementation, PC / DOS.*
+- **ezQuake** — [QW-Group/ezquake-source](https://github.com/QW-Group/ezquake-source) — *Engine reimplementation.*
+- **F-15 II Enhanced** — [neuviemeporte/f15se2-ex](https://github.com/neuviemeporte/f15se2-ex) — *Engine reimplementation, PC / DOS.*
+- **Falltergeist** — [falltergeist/falltergeist](https://github.com/falltergeist/falltergeist) — *Engine reimplementation. Inactive or archived.*
+- **Fatal Frame II: Crimson Butterfly (Mikompilation (FF2 engine))** — [Mikompilation/Mikompilation](https://github.com/Mikompilation/Mikompilation) — *Engine reimplementation, PlayStation 2. Inactive or archived.*
+- **fheroes2** — [ihhub/fheroes2](https://github.com/ihhub/fheroes2) — *Engine reimplementation.*
+- **Flipendo** — [kroplabeskidu/flipendo](https://github.com/kroplabeskidu/flipendo) — *Engine reimplementation, PC / DOS.*
+- **ForsakenX** — [ForsakenX/forsaken](https://github.com/ForsakenX/forsaken) — *Engine reimplementation, PC / DOS. Inactive or archived.*
+- **Freeablo** — [wheybags/freeablo](https://github.com/wheybags/freeablo) — *Engine reimplementation. Inactive or archived.*
+- **freeciv** — [freeciv/freeciv](https://github.com/freeciv/freeciv) — *Engine reimplementation.*
+- **Freedoom** — [freedoom/freedoom](https://github.com/freedoom/freedoom) — *Engine reimplementation.*
+- **FreeFT** — [nadult/FreeFT](https://github.com/nadult/FreeFT) — *Engine reimplementation.*
+- **freeserf.net** — [Pyrdacor/freeserf.net](https://github.com/Pyrdacor/freeserf.net) — *Engine reimplementation.*
+- **FreeSO** — [riperiperi/FreeSO](https://github.com/riperiperi/FreeSO) — *Engine reimplementation, Mobile.*
+- **GemRB** — [gemrb/gemrb](https://github.com/gemrb/gemrb) — *Engine reimplementation.*
+- **Glider PRO (Aerofoil)** — [elasota/Aerofoil](https://github.com/elasota/Aerofoil) — *Engine reimplementation, PC / DOS.*
+- **GLKeeper** — [codenamecpp/GLKeeper](https://github.com/codenamecpp/GLKeeper) — *Engine reimplementation.*
+- **GLSMAC** — [afwbkbc/glsmac](https://github.com/afwbkbc/glsmac) — *Engine reimplementation.*
+- **Gran Turismo 4 (OpenGT4)** — [MrGoodGuy2144/OpenGT4](https://github.com/MrGoodGuy2144/OpenGT4) — *Engine reimplementation, PlayStation 2.*
+- **The Great Escape in C** — [dpt/The-Great-Escape-in-C](https://github.com/dpt/The-Great-Escape-in-C) — *Engine reimplementation, PC / DOS.*
+- **Half-Life (hl (Xash3D FWGS Emscripten port))** — [Pixelsuft/hl](https://github.com/Pixelsuft/hl) — *Browser port, PC / DOS. Inactive or archived.*
+- **Half-Life (Xash3D-Emscripten)** — [btarg/Xash3D-Emscripten](https://github.com/btarg/Xash3D-Emscripten) — *Browser port, PC / DOS. Inactive or archived.*
+- **heretic2** — [0lvin/heretic2](https://github.com/0lvin/heretic2) — *Engine reimplementation.*
+- **Heretic2R** — [m-x-d/Heretic2R](https://github.com/m-x-d/Heretic2R) — *Engine reimplementation, PC / DOS.*
+- **Heroes of Might and Magic III (VCMI)** — [vcmi/vcmi](https://github.com/vcmi/vcmi) — *Engine reimplementation, PC / DOS.*
+- **ironwail** — [andrei-drexler/ironwail](https://github.com/andrei-drexler/ironwail) — *Engine reimplementation, PC / DOS.*
+- **Jackie Chan Stuntmaster (ReChan)** — [SilverwireGames/ReChan](https://github.com/SilverwireGames/ReChan) — *Engine reimplementation, PlayStation.*
+- **Jagged Alliance Stracciatella** — [ja2-stracciatella/ja2-stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) — *Engine reimplementation, PC / DOS.*
+- **Jazz Jackrabbit 2** — [deathkiller/jazz2-native](https://github.com/deathkiller/jazz2-native) — *Engine reimplementation, PC / DOS.*
+- **Jazz² Resurrection** — [deathkiller/jazz2](https://github.com/deathkiller/jazz2) — *Engine reimplementation, Mobile.*
+- **KaM Remake** — [Kromster80/kam_remake](https://github.com/Kromster80/kam_remake) — *Engine reimplementation. Inactive or archived.*
+- **KeeperFX** — [dkfans/keeperfx](https://github.com/dkfans/keeperfx) — *Engine reimplementation, PC / DOS.*
+- **KeeperRL** — [miki151/keeperrl](https://github.com/miki151/keeperrl) — *Engine reimplementation.*
+- **Knytt Stories (YKnytt)** — [youkaicountry/yknytt](https://github.com/youkaicountry/yknytt) — *Engine reimplementation, PC / DOS.*
+- **lba2remake** — [LBALab/lba2remake](https://github.com/LBALab/lba2remake) — *Browser port, PC / DOS.*
+- **Legend of Legaia** — [AndrewAltimit/legend-of-legaia-re](https://github.com/AndrewAltimit/legend-of-legaia-re) — *Engine reimplementation, PlayStation.*
+- **Legend of Sword and Fairy (SDLPal)** — [sdlpal/sdlpal](https://github.com/sdlpal/sdlpal) — *Engine reimplementation, PC / DOS.*
+- **The Legend of Zelda: Oracle of Ages (ooa-godot)** — [SHOEGAZEssb/ooa-godot](https://github.com/SHOEGAZEssb/ooa-godot) — *Engine reimplementation, Game Boy Color.*
+- **Legendary Wings** — [retroreplay82/Legendary-Wings-NES-to-PC](https://github.com/retroreplay82/Legendary-Wings-NES-to-PC) — *Engine reimplementation, NES / Famicom.*
+- **LEGO Island (isle.pizza (Emscripten build of isle-portable))** — [isledecomp/isle.pizza](https://github.com/isledecomp/isle.pizza) — *Browser port, PC / DOS.*
+- **Librelancer** — [Librelancer/Librelancer](https://github.com/Librelancer/Librelancer) — *Engine reimplementation. Inactive or archived.*
+- **lilium-voyager** — [clover-moe/lilium-voyager](https://github.com/clover-moe/lilium-voyager) — *Engine reimplementation.*
+- **Lionheart Remake** — [b3dgs/lionheart-remake](https://github.com/b3dgs/lionheart-remake) — *Engine reimplementation, Mobile.*
+- **Little Big Adventure 2 (Twinsen's Odyssey)** — [LBALab/lba2-classic-community](https://github.com/LBALab/lba2-classic-community) — *Engine reimplementation.*
+- **machines** — [WiredForWar/machines](https://github.com/WiredForWar/machines) — *Engine reimplementation, PC / DOS.*
+- **Magic Carpet (remc1)** — [turican0/remc1](https://github.com/turican0/remc1) — *Engine reimplementation, PC / DOS. Inactive or archived.*
+- **maxr** — [maxr-dot-org/maxr](https://github.com/maxr-dot-org/maxr) — *Engine reimplementation.*
+- **mc2** — [alariq/mc2](https://github.com/alariq/mc2) — *Engine reimplementation, PC / DOS.*
+- **MDK (mdk-sdl)** — [nautilusbits/mdk-sdl](https://github.com/nautilusbits/mdk-sdl) — *Engine reimplementation, PC / DOS.*
+- **MDK Sdl** — [nemo22/mdk-sdl](https://github.com/nemo22/mdk-sdl) — *Engine reimplementation, PC / DOS.*
+- **MegaGlest** — [MegaGlest/megaglest-source](https://github.com/MegaGlest/megaglest-source) — *Engine reimplementation, PC / DOS.*
+- **Metroid Prime** — [AxioDL/metaforce](https://github.com/AxioDL/metaforce) — *Engine reimplementation, GameCube.*
+- **Midnight Club II (OpenMC2)** — [OpenMC2/OpenMC2](https://github.com/OpenMC2/OpenMC2) — *Engine reimplementation, PlayStation 2. Inactive or archived.*
+- **Midtown Madness (Open1560)** — [0x1F9F1/Open1560](https://github.com/0x1F9F1/Open1560) — *Engine reimplementation, PC / DOS.*
+- **mint-arena** — [clover-moe/mint-arena](https://github.com/clover-moe/mint-arena) — *Engine reimplementation.*
+- **Moon Child (Moon Child FE)** — [MorsGames/MoonChildFE](https://github.com/MorsGames/MoonChildFE) — *Engine reimplementation, PC / DOS.*
+- **Mr.Boom** — [Javanaise/mrboom-libretro](https://github.com/Javanaise/mrboom-libretro) — *Engine reimplementation.*
+- **Ms. Pac-Man (mspacman500 (arcade -> 68k transcode))** — [jotd666/mspacman500](https://github.com/jotd666/mspacman500) — *Engine reimplementation, Arcade.*
+- **Need for Speed: Most Wanted (nfs-mw, Rust)** — [47PADO47/nfs-mw](https://github.com/47PADO47/nfs-mw) — *Engine reimplementation, PC / DOS.*
+- **NXEngine-evo** — [nxengine/nxengine-evo](https://github.com/nxengine/nxengine-evo) — *Engine reimplementation.*
+- **O21** — [ForNeVeR/O21](https://github.com/ForNeVeR/O21) — *Engine reimplementation.*
+- **OmegA-engine** — [Bishop-333/OmegA-engine](https://github.com/Bishop-333/OmegA-engine) — *Engine reimplementation, PC / DOS.*
+- **Omnispeak** — [sulix/omnispeak](https://github.com/sulix/omnispeak) — *Engine reimplementation.*
+- **Open Fodder** — [OpenFodder/openfodder](https://github.com/OpenFodder/openfodder) — *Engine reimplementation, Amiga.*
+- **Open Kick-Off** — [ssenegas/kickoff](https://github.com/ssenegas/kickoff) — *Engine reimplementation. Inactive or archived.*
+- **Open Panzer** — [nicupavel/openpanzer](https://github.com/nicupavel/openpanzer) — *Engine reimplementation. Inactive or archived.*
+- **openage** — [SFTtech/openage](https://github.com/SFTtech/openage) — *Engine reimplementation.*
+- **OpenApocalypse** — [OpenApoc/OpenApoc](https://github.com/OpenApoc/OpenApoc) — *Engine reimplementation, PC / DOS.*
+- **openblack** — [openblack/openblack](https://github.com/openblack/openblack) — *Engine reimplementation.*
+- **OpenChasm** — [alexey-lysiuk/OpenChasm](https://github.com/alexey-lysiuk/OpenChasm) — *Engine reimplementation. Inactive or archived.*
+- **OpenCiv3** — [C7-Game/OpenCiv3](https://github.com/C7-Game/OpenCiv3) — *Engine reimplementation, PC / DOS.*
+- **OpenCrystalCaves** — [OpenCrystalCaves/OpenCrystalCaves](https://github.com/OpenCrystalCaves/OpenCrystalCaves) — *Engine reimplementation, PC / DOS.*
+- **OpenDUNE** — [OpenDUNE/OpenDUNE](https://github.com/OpenDUNE/OpenDUNE) — *Engine reimplementation.*
+- **OpenE2140** — [OpenE2140/OpenE2140](https://github.com/OpenE2140/OpenE2140) — *Engine reimplementation.*
+- **OpenEnroth** — [OpenEnroth/OpenEnroth](https://github.com/OpenEnroth/OpenEnroth) — *Engine reimplementation, PC / DOS.*
+- **OpenGothic** — [Try/OpenGothic](https://github.com/Try/OpenGothic) — *Engine reimplementation.*
+- **OpenJazz** — [AlisterT/openjazz](https://github.com/AlisterT/openjazz) — *Engine reimplementation, PC / DOS.*
+- **OpenKeeper** — [tonihele/OpenKeeper](https://github.com/tonihele/OpenKeeper) — *Engine reimplementation.*
+- **OpenKrush** — [IceReaper/OpenKrush](https://github.com/IceReaper/OpenKrush) — *Engine reimplementation.*
+- **OpenLoco** — [OpenLoco/OpenLoco](https://github.com/OpenLoco/OpenLoco) — *Engine reimplementation, PC / DOS.*
+- **OpenMB** — [cookgreen/OpenMB](https://github.com/cookgreen/OpenMB) — *Engine reimplementation.*
+- **OpenMoHAA** — [openmoh/openmohaa](https://github.com/openmoh/openmohaa) — *Engine reimplementation.*
+- **OpenNox** — [noxworld-dev/opennox](https://github.com/noxworld-dev/opennox) — *Engine reimplementation. Inactive or archived.*
+- **openomf** — [omf2097/openomf](https://github.com/omf2097/openomf) — *Engine reimplementation, PC / DOS.*
+- **OpenRA** — [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) — *Engine reimplementation, PC / DOS.*
+- **OpenReliant** — [OpenReliant/openreliant](https://github.com/OpenReliant/openreliant) — *Engine reimplementation.*
+- **OpenSA** — [Dzierzan/OpenSA](https://github.com/Dzierzan/OpenSA) — *Engine reimplementation. Inactive or archived.*
+- **OpenSAGE** — [OpenSAGE/OpenSAGE](https://github.com/OpenSAGE/OpenSAGE) — *Engine reimplementation.*
+- **OpenSC2K** — [OpenSC2K/OpenSC2K](https://github.com/OpenSC2K/OpenSC2K) — *Engine reimplementation, PC / DOS.*
+- **OpenSpades** — [yvt/openspades](https://github.com/yvt/openspades) — *Engine reimplementation. Inactive or archived.*
+- **OpenTESArena** — [afritz1/OpenTESArena](https://github.com/afritz1/OpenTESArena) — *Engine reimplementation.*
+- **OpenTPW** — [OpenTPW/OpenTPW](https://github.com/OpenTPW/OpenTPW) — *Engine reimplementation.*
+- **OpenTTD (OpenTTD-patches)** — [JGRennison/OpenTTD-patches](https://github.com/JGRennison/OpenTTD-patches) — *Engine reimplementation, PC / DOS.*
+- **OpenTyrian** — [opentyrian/opentyrian](https://github.com/opentyrian/opentyrian) — *Engine reimplementation, PC / DOS.*
+- **OpenVIII** — [MaKiPL/OpenVIII-monogame](https://github.com/MaKiPL/OpenVIII-monogame) — *Engine reimplementation, Mobile. Inactive or archived.*
+- **OpenXcom** — [OpenXcom/OpenXcom](https://github.com/OpenXcom/OpenXcom) — *Engine reimplementation.*
+- **OPHD** — [OutpostUniverse/OPHD](https://github.com/OutpostUniverse/OPHD) — *Engine reimplementation.*
+- **Out Run** — [djyt/cannonball](https://github.com/djyt/cannonball) — *Engine reimplementation, Arcade. Inactive or archived.*
+- **OutRun** — [ZgzInfinity/OutRun](https://github.com/ZgzInfinity/OutRun) — *Engine reimplementation, PC / DOS.*
+- **OutRun (CannonBall DX)** — [Endprodukt/cannonball-dx](https://github.com/Endprodukt/cannonball-dx) — *Engine reimplementation, Arcade.*
+- **P.T. (P.T. for PC)** — [LoreanXavier/pt-pc](https://github.com/LoreanXavier/pt-pc) — *Engine reimplementation, PlayStation 4.*
+- **parabellum** — [andreapavoni/parabellum](https://github.com/andreapavoni/parabellum) — *Engine reimplementation.*
+- **permafrost-engine** — [eduard-permyakov/permafrost-engine](https://github.com/eduard-permyakov/permafrost-engine) — *Engine reimplementation.*
+- **Pinball Fantasies (Encore)** — [pedrocatalao/pinball-fantasies-encore](https://github.com/pedrocatalao/pinball-fantasies-encore) — *Engine reimplementation, PC / DOS.*
+- **Pokémon Emerald (pokeemerald-wasm)** — [tripplyons/pokeemerald-wasm](https://github.com/tripplyons/pokeemerald-wasm) — *Browser port, Game Boy Advance.*
+- **Pokémon Red (pokemon-red-sdl2)** — [zacharyvincze/pokemon-red-sdl2](https://github.com/zacharyvincze/pokemon-red-sdl2) — *Engine reimplementation, Game Boy. Inactive or archived.*
+- **Pokémon Red/Blue/Gold/Silver (pokerecomp)** — [Decryptu/pokerecomp](https://github.com/Decryptu/pokerecomp) — *Engine reimplementation, Game Boy Color.*
+- **Prince-Monogame** — [salvadorc17/Prince-Monogame](https://github.com/salvadorc17/Prince-Monogame) — *Engine reimplementation.*
+- **Q2RTXPerimental** — [PolyhedronStudio/Q2RTXPerimental](https://github.com/PolyhedronStudio/Q2RTXPerimental) — *Engine reimplementation.*
+- **q2tools-220** — [qbism/q2tools-220](https://github.com/qbism/q2tools-220) — *Engine reimplementation.*
+- **qfusion** — [Warsow/qfusion](https://github.com/Warsow/qfusion) — *Engine reimplementation.*
+- **quakeforge** — [quakeforge/quakeforge](https://github.com/quakeforge/quakeforge) — *Engine reimplementation.*
+- **Raiders of the Lost Ark (Raiders2600 (fully co…)** — [halkuncode/Raiders2600](https://github.com/halkuncode/Raiders2600) — *Engine reimplementation, Atari 2600.*
+- **Railroad Tycoon** — [bluddy/rails](https://github.com/bluddy/rails) — *Engine reimplementation, PC / DOS.*
+- **Ratchet & Clank** — [re-rac/rerac-launcher](https://github.com/re-rac/rerac-launcher) — *Engine reimplementation, PlayStation 2.*
+- **RBDOOM-3-BFG** — [RobertBeckebans/RBDOOM-3-BFG](https://github.com/RobertBeckebans/RBDOOM-3-BFG) — *Engine reimplementation, PC / DOS.*
+- **Realms of Arkania: Blade of Destiny ( Bright-Eyes)** — [Henne/BrightEyes](https://github.com/Henne/BrightEyes) — *Engine reimplementation, PC / DOS.*
+- **rebellion2** — [davidadas/rebellion2](https://github.com/davidadas/rebellion2) — *Engine reimplementation, PC / DOS.*
+- **Reburn 3** — [reburndev/reburn3](https://github.com/reburndev/reburn3) — *Engine reimplementation. Inactive or archived.*
+- **REGoth** — [REGoth-project/REGoth-bs](https://github.com/REGoth-project/REGoth-bs) — *Engine reimplementation. Inactive or archived.*
+- **remc2** — [turican0/remc2](https://github.com/turican0/remc2) — *Engine reimplementation, PC / DOS.*
+- **Return To The Roots** — [Return-To-The-Roots/s25client](https://github.com/Return-To-The-Roots/s25client) — *Engine reimplementation.*
+- **Rigel Engine** — [lethal-guitar/RigelEngine](https://github.com/lethal-guitar/RigelEngine) — *Engine reimplementation, PC / DOS.*
+- **Riiablo** — [collinsmith/riiablo](https://github.com/collinsmith/riiablo) — *Engine reimplementation, Mobile.*
+- **Romanov's Vengeance** — [MustaphaTR/Romanovs-Vengeance](https://github.com/MustaphaTR/Romanovs-Vengeance) — *Engine reimplementation.*
+- **Rotp-Fusion** — [BrokenRegistry/Rotp-Fusion](https://github.com/BrokenRegistry/Rotp-Fusion) — *Engine reimplementation.*
+- **Ryzom Core** — [ryzom/ryzomcore](https://github.com/ryzom/ryzomcore) — *Engine reimplementation.*
+- **San Andreas Unity** — [in0finite/SanAndreasUnity](https://github.com/in0finite/SanAndreasUnity) — *Engine reimplementation. Inactive or archived.*
+- **ScummVM** — [scummvm/scummvm](https://github.com/scummvm/scummvm) — *Engine reimplementation.*
+- **Serious Sam: The First Encounter / Serious Sam: The Second Encounter** — [tx00100xt/SeriousSamClassic](https://github.com/tx00100xt/SeriousSamClassic) — *Engine reimplementation, PC / DOS.*
+- **SeriousSamAlphaRemake** — [tx00100xt/SeriousSamAlphaRemake](https://github.com/tx00100xt/SeriousSamAlphaRemake) — *Engine reimplementation.*
+- **SeriousSamClassic-VK** — [tx00100xt/SeriousSamClassic-VK](https://github.com/tx00100xt/SeriousSamClassic-VK) — *Engine reimplementation, PC / DOS.*
+- **sfall** — [sfall-team/sfall](https://github.com/sfall-team/sfall) — *Engine reimplementation.*
+- **Shattered Paradise** — [ABrandau/Shattered-Paradise-SDK](https://github.com/ABrandau/Shattered-Paradise-SDK) — *Engine reimplementation.*
+- **Shockolate** — [Interrupt/systemshock](https://github.com/Interrupt/systemshock) — *Engine reimplementation, PC / DOS.*
+- **Sid Meier's SimGolf (OpenSGolf)** — [crspytopgn/opensgolf](https://github.com/crspytopgn/opensgolf) — *Engine reimplementation, PC / DOS.*
+- **simutrans** — [simutrans/simutrans](https://github.com/simutrans/simutrans) — *Engine reimplementation.*
+- **Skate 3 (Skate 3 Rust Engine)** — [SK8-ENGINE/skate-3-rust-engine](https://github.com/SK8-ENGINE/skate-3-rust-engine) — *Engine reimplementation, Xbox 360.*
+- **Sonic 3 & Knuckles** — [Eukaryot/sonic3air](https://github.com/Eukaryot/sonic3air) — *Engine reimplementation, Sega Genesis / Mega Drive.*
+- **Sonic and the Secret Rings (Project Reignition)** — [kumapauz/project-reignition](https://github.com/kumapauz/project-reignition) — *Engine reimplementation, Wii.*
+- **Sonic R (sonic-r (jnmartin84))** — [jnmartin84/sonic-r](https://github.com/jnmartin84/sonic-r) — *Engine reimplementation, Sega Saturn.*
+- **Sopwith (SDL Sopwith)** — [fragglet/sdl-sopwith](https://github.com/fragglet/sdl-sopwith) — *Engine reimplementation, PC / DOS.*
+- **Sourcehold** — [sourcehold/Sourcehold](https://github.com/sourcehold/Sourcehold) — *Engine reimplementation. Inactive or archived.*
+- **Space Invaders** — [loadzero/si78c](https://github.com/loadzero/si78c) — *Engine reimplementation, Arcade. Inactive or archived.*
+- **Space Station 14** — [space-wizards/space-station-14](https://github.com/space-wizards/space-station-14) — *Engine reimplementation.*
+- **spearmint** — [clover-moe/spearmint](https://github.com/clover-moe/spearmint) — *Engine reimplementation.*
+- **Star Wars Episode I: The Phantom Menace (OpenPhantom)** — [OpenPhantom/OpenPhantom](https://github.com/OpenPhantom/OpenPhantom) — *Engine reimplementation, PC / DOS.*
+- **Star Wars: Empire at War (Browser Edition)** — [Glenn332/Empire-At-War-Browser-Edition](https://github.com/Glenn332/Empire-At-War-Browser-Edition) — *Engine reimplementation, PC / DOS.*
+- **Star Wars: Knights of the Old Republic (reone)** — [seedhartha/reone](https://github.com/seedhartha/reone) — *Engine reimplementation, Xbox.*
+- **Street Fighter III: 3rd Strike [3SX]** — [crowded-street/3sx](https://github.com/crowded-street/3sx) — *Engine reimplementation, PlayStation 2.*
+- **Street Fighter III: 3rd Strike [3SXW]** — [guimaraf/3sxw](https://github.com/guimaraf/3sxw) — *Engine reimplementation, PlayStation 2.*
+- **Stronghold Crusader (OpenSHC)** — [sourcehold/OpenSHC](https://github.com/sourcehold/OpenSHC) — *Engine reimplementation, PC / DOS.*
+- **Super Mario 64 [Infinite Mario 64 Ever]** — [Brawmario/infinite-mario-64-ever](https://github.com/Brawmario/infinite-mario-64-ever) — *Engine reimplementation, Nintendo 64.*
+- **Super Mario Bros. [Remastered]** — [JHDev2006/Super-Mario-Bros.-Remastered-Public](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public) — *Engine reimplementation, NES / Famicom.*
+- **Super Mario World (Super Mario World Remastered)** — [JHDev2006/Super-Mario-World-Remastered-Public](https://github.com/JHDev2006/Super-Mario-World-Remastered-Public) — *Engine reimplementation, SNES / Super Famicom. Inactive or archived.*
+- **Super Monkey Ball (monkey-ball-rs)** — [rmesek/monkey-ball-rs](https://github.com/rmesek/monkey-ball-rs) — *Rust reimplementation, GameCube. Desktop and browser targets.*
+- **Super Smash Bros. Brawl (BrawlModules)** — [Sammi-Husky/BrawlModules](https://github.com/Sammi-Husky/BrawlModules) — *Engine reimplementation, Wii.*
+- **SurrealEngine** — [dpjudas/SurrealEngine](https://github.com/dpjudas/SurrealEngine) — *Engine reimplementation.*
+- **Sword of the Samurai (OpenSamurai)** — [ToolAssisted-run/OpenSamurai](https://github.com/ToolAssisted-run/OpenSamurai) — *Engine reimplementation, PC / DOS.*
+- **Syndicate Wars** — [swfans/syndwarsfx](https://github.com/swfans/syndwarsfx) — *Engine reimplementation.*
+- **Tails Adventure (Tails Adventure Remake)** — [mechakotik/tails-adventure](https://github.com/mechakotik/tails-adventure) — *Engine reimplementation, Game Gear.*
+- **The Terminator: SkyNET / Future Shock (skynet-godot)** — [nautilusbits/skynet-godot](https://github.com/nautilusbits/skynet-godot) — *Engine reimplementation, PC / DOS.*
+- **Test Drive III** — [kylofon/test-drive-3-sdl3](https://github.com/kylofon/test-drive-3-sdl3) — *Engine reimplementation, PC / DOS.*
+- **Test Drive III Enhanced** — [kylofon/testdrive3-enhanced](https://github.com/kylofon/testdrive3-enhanced) — *Engine reimplementation, PC / DOS.*
+- **Tetris (agbtetris)** — [Normmatt/agbtetris](https://github.com/Normmatt/agbtetris) — *Engine reimplementation, Game Boy. Inactive or archived.*
+- **Theme Hospital (CorsixTH)** — [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) — *Engine reimplementation, PC / DOS.*
+- **thinker** — [induktio/thinker](https://github.com/induktio/thinker) — *Engine reimplementation, PC / DOS.*
+- **Thirdeye** — [psi29a/thirdeye](https://github.com/psi29a/thirdeye) — *Engine reimplementation.*
+- **Total Annihilation (Nanolathe)** — [nanolathe-gg/nanolathe](https://github.com/nanolathe-gg/nanolathe) — *Engine reimplementation, PC / DOS.*
+- **Total Annihilation: Kingdoms** — [OpenKingdoms/OpenKingdoms](https://github.com/OpenKingdoms/OpenKingdoms) — *Engine reimplementation, PC / DOS.*
+- **Transport Tycoon Deluxe (OpenTTD)** — [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) — *Engine reimplementation, PC / DOS.*
+- **triplea** — [triplea-game/triplea](https://github.com/triplea-game/triplea) — *Engine reimplementation.*
+- **twin-e** — [LBALab/twin-e](https://github.com/LBALab/twin-e) — *Engine reimplementation.*
+- **Tyrian 2000 (OpenTyrian2000)** — [andyvand/opentyrian2000](https://github.com/andyvand/opentyrian2000) — *Engine reimplementation, PC / DOS.*
+- **UAlbion** — [csinkers/ualbion](https://github.com/csinkers/ualbion) — *Engine reimplementation.*
+- **Ultima V (ultima5)** — [synthwave-pixel/ultima5](https://github.com/synthwave-pixel/ultima5) — *Engine reimplementation, PC / DOS.*
+- **Underworld Revisited** — [PQMarine/UnderworldRevisited](https://github.com/PQMarine/UnderworldRevisited) — *Engine reimplementation, PC / DOS.*
+- **UnderworldGodot** — [hankmorgan/UnderworldGodot](https://github.com/hankmorgan/UnderworldGodot) — *Engine reimplementation.*
+- **Unity Underground** — [Kweepa/OpenUnderground](https://github.com/Kweepa/OpenUnderground) — *Engine reimplementation.*
+- **Unvanquished** — [Unvanquished/Unvanquished](https://github.com/Unvanquished/Unvanquished) — *Engine reimplementation.*
+- **Urban Chaos (OpenChaos)** — [UltimaBeaR/OpenChaos](https://github.com/UltimaBeaR/OpenChaos) — *Engine reimplementation, PC / DOS.*
+- **Urban Terror (ut.pieter.com (ioUrbanTerror -> WebAssembly))** — [FrozenSand/ioq3-for-UrbanTerror-4](https://github.com/FrozenSand/ioq3-for-UrbanTerror-4) — *Browser port, PC / DOS. Inactive or archived.*
+- **Vange-rs** — [kvark/vange-rs](https://github.com/kvark/vange-rs) — *Engine reimplementation.*
+- **vera20k** — [YuriPlanet/vera20k](https://github.com/YuriPlanet/vera20k) — *Engine reimplementation.*
+- **VorpalFix** — [Wemino/VorpalFix](https://github.com/Wemino/VorpalFix) — *Engine reimplementation.*
+- **war1** — [acoto87/war1](https://github.com/acoto87/war1) — *Engine reimplementation.*
+- **Warcraft: Orcs & Humans (War1gus)** — [Wargus/war1gus](https://github.com/Wargus/war1gus) — *Engine reimplementation, PC / DOS.*
+- **Wargus** — [Wargus/wargus](https://github.com/Wargus/wargus) — *Engine reimplementation, PC / DOS.*
+- **Weltendämmerung (weltendaemmerung (spec-driven RE + web port))** — [s-macke/weltendaemmerung](https://github.com/s-macke/weltendaemmerung) — *Browser port, Commodore 64.*
+- **The Wing of Madoola** — [nfroggy/openmadoola](https://github.com/nfroggy/openmadoola) — *Engine reimplementation, NES / Famicom.*
+- **Wolfenstein: Enemy Territory (ETGold)** — [krazyjakee/etgold](https://github.com/krazyjakee/etgold) — *Rust and Bevy client and dedicated server with multiplayer compatibility.*
+- **Woody Woodpecker: Escape from Buzz Buzzard Park** — [jjmhalew/WoodyRE](https://github.com/jjmhalew/WoodyRE) — *Engine reimplementation, PC / DOS.*
+- **World of Warcraft 1.12 (benilla)** — [samwhosung/benilla](https://github.com/samwhosung/benilla) — *Engine reimplementation, PC / DOS.*
+- **Worms 2 (OpenCan)** — [krazyjakee/OpenCan](https://github.com/krazyjakee/OpenCan) — *Rust engine reimplementation. Requires the original game data.*
+- **xash3d-fwgs** — [FWGS/xash3d-fwgs](https://github.com/FWGS/xash3d-fwgs) — *Engine reimplementation, PC / DOS.*
+- **Xenogears (Weltall)** — [Roman215/Weltall](https://github.com/Roman215/Weltall) — *Engine reimplementation, PlayStation.*
+- **xoreos** — [xoreos/xoreos](https://github.com/xoreos/xoreos) — *Engine reimplementation.*
+- **Z (OpenZ)** — [playopenz/OpenZ](https://github.com/playopenz/OpenZ) — *Engine reimplementation, PC / DOS.*
+- **Zelda Classic** — [ArmageddonGames/ZeldaClassic](https://github.com/ArmageddonGames/ZeldaClassic) — *Engine reimplementation.*
+- **Zelda II: The Adventure of Link (z2rs)** — [troyedwardsjr/z2rs](https://github.com/troyedwardsjr/z2rs) — *Engine reimplementation, NES / Famicom.*
+- **Zero-K** — [ZeroK-RTS/Zero-K](https://github.com/ZeroK-RTS/Zero-K) — *Engine reimplementation.*
+- **Zeus: Master of Olympus (eZeus)** — [MaurycyLiebner/eZeus](https://github.com/MaurycyLiebner/eZeus) — *Engine reimplementation, PC / DOS.*
+- **Zoo Tycoon 1 engine (zt1-engine)** — [AlexC1991/zt1-engine](https://github.com/AlexC1991/zt1-engine) — *Engine reimplementation, PC / DOS.*
+- **Zoo Tycoon 2 (OpenZT2)** — [overyonder/openzt2](https://github.com/overyonder/openzt2) — *Engine reimplementation, PC / DOS. Early beta; gameplay still in development.*
+
+---
+
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)

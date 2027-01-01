@@ -1,0 +1,130 @@
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
+
+# Mobile
+
+> 📦 **120 projects**
+
+- **After Burner Climax (PS Vita)** — [Rinnegatamante/afterburner-vita](https://github.com/Rinnegatamante/afterburner-vita) — *Port.*
+- **Age of Speed 2** — [Llamaware/age-of-speed2](https://github.com/Llamaware/age-of-speed2)
+- **Angry Birds** — [jooapa/Angry_Birds_Decompilation](https://github.com/jooapa/Angry_Birds_Decompilation)
+- **Angry Birds (1.4.2, ARM64)** — [WhiteMsf/angry-birds-arm64](https://github.com/WhiteMsf/angry-birds-arm64)
+- **Angry Birds (Slingshot Animals Recomp)** — [Berny23/slingshot-animals-recomp](https://github.com/Berny23/slingshot-animals-recomp) — *Static recompilation of the original Android games.*
+- **Ashen (N-Gage)** — [nenikitov/ashen-decomp](https://github.com/nenikitov/ashen-decomp)
+- **Asphalt 5 HD (Asphalt5-Native)** — [mrbaazzman/Asphalt5-Native](https://github.com/mrbaazzman/Asphalt5-Native) — *Static recompilation.*
+- **Asphalt 6: Adrenaline HD (Asphalt6-Native)** — [mrbaazzman/Asphalt6-Native](https://github.com/mrbaazzman/Asphalt6-Native) — *Static recompilation of Android version 3.7.0 for Windows.*
+- **AstroSmash (J2ME)** — [EXL/AstroSmash](https://github.com/EXL/AstroSmash) — *Port. Inactive or archived.*
+- **Backstab HD (BackStabRecomp (AndroidRecomp))** — [jessicanataliagta/BackStabRecomp](https://github.com/jessicanataliagta/BackStabRecomp) — *Static recompilation.*
+- **Bejeweled Live+ (Windows Phone 7)** — [bognarit80/BejeweledLivePlusDecomp-MonoGame](https://github.com/bognarit80/BejeweledLivePlusDecomp-MonoGame) — *Port.*
+- **Bookworm (Enhanced)** — [aidrum/bookworm-enhanced](https://github.com/aidrum/bookworm-enhanced) — *Port.*
+- **Bounce (nokia-bounce-decomp)** — [rndtrash/nokia-bounce-decomp](https://github.com/rndtrash/nokia-bounce-decomp) — *Inactive or archived.*
+- **Bounce Evolution (Redbound)** — [alox-dev/redbound](https://github.com/alox-dev/redbound) — *Port.*
+- **Bounce Tales** — [HelloOO7/BounceTales](https://github.com/HelloOO7/BounceTales) — *Inactive or archived.*
+- **Bounce Tales (HTML5)** — [PrasannaOne/BounceTales](https://github.com/PrasannaOne/BounceTales) — *Port.*
+- **Brave Frontier** — [decompfrontier/client](https://github.com/decompfrontier/client)
+- **Call of Mini: Dino Hunter** — [Decomp-And-Recomp/Call-Of-Mini-Dino-Hunter](https://github.com/Decomp-And-Recomp/Call-Of-Mini-Dino-Hunter)
+- **Call of Mini: Squad** — [Decomp-And-Recomp/Call-Of-Mini-Squad](https://github.com/Decomp-And-Recomp/Call-Of-Mini-Squad)
+- **Call of Mini: Zombies** — [Decomp-And-Recomp/Call-of-Mini-Zombies](https://github.com/Decomp-And-Recomp/Call-of-Mini-Zombies)
+- **Castlevania: Grimoire of Souls** — [BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp](https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp) — *Static recompilation.*
+- **Castlevania: Grimoire of Souls** — [GoodLuckTrying/Castlevania-Grimoire-of-Souls-Recomp](https://github.com/GoodLuckTrying/Castlevania-Grimoire-of-Souls-Recomp) — *Static recompilation.*
+- **Castlevania: Symphony of the Night (PS Vita)** — [Rinnegatamante/sotn-vita](https://github.com/Rinnegatamante/sotn-vita) — *Port.*
+- **Chiki's Chase** — [gays-studio/ChikisChaseAPK](https://github.com/gays-studio/ChikisChaseAPK)
+- **Chronicles of the Early Tang (J2ME)** — [xianliflc.github.io](https://xianliflc.github.io/java_port_games/chutang/index.en.html) — *Unofficial AI-assisted Godot port. Game builds and documentation only, no port source code.*
+- **Cut The Rope** — [Bingies24/CtRCrossPlatform](https://github.com/Bingies24/CtRCrossPlatform)
+- **Cut the Rope (Cut the Rope: DX)** — [yell0wsuit/cuttherope-dx](https://github.com/yell0wsuit/cuttherope-dx)
+- **Cut The Rope (cuttherope-dx)** — [Bingies24/cuttherope-dx](https://github.com/Bingies24/cuttherope-dx)
+- **DARIUSBURST SP (PS Vita)** — [Rinnegatamante/dariusburst-vita](https://github.com/Rinnegatamante/dariusburst-vita) — *Port.*
+- **Death Road to Canada (PS Vita)** — [Rinnegatamante/Death-Road-to-Canada-Lite](https://github.com/Rinnegatamante/Death-Road-to-Canada-Lite) — *Port. Inactive or archived.*
+- **Defenders & Dragons** — [Lindarychwalski/Defenders-Dragons](https://github.com/Lindarychwalski/Defenders-Dragons)
+- **Destroy All Humans! (mobile)** ✦ — [Zippingrocks/DAH-Mobile-Decomp](https://github.com/Zippingrocks/DAH-Mobile-Decomp) — *2005 mobile game.*
+- **Diamond Rush** — [palaceswitcher/Diamond-Rush-Decomp](https://github.com/palaceswitcher/Diamond-Rush-Decomp)
+- **Diamond Rush (DiamondRushSource)** — [kubikaugustyn/DiamondRushSource](https://github.com/kubikaugustyn/DiamondRushSource)
+- **Digimon Linkz** — [astiob/digimon-linkz-client](https://github.com/astiob/digimon-linkz-client) — *Inactive or archived.*
+- **Doki Doki Literature Club Plus (mobile)** — [HiroStuff/DDLC-Plus-Mobile](https://github.com/HiroStuff/DDLC-Plus-Mobile)
+- **Doom II RPG (DoomIIRPG-RE)** — [Erick194/DoomIIRPG-RE](https://github.com/Erick194/DoomIIRPG-RE)
+- **Doom RPG (DoomRPG-RE)** — [Erick194/DoomRPG-RE](https://github.com/Erick194/DoomRPG-RE)
+- **Dragon Ball Legends** — [GodkuHacking/Dragon-Ball-Legends](https://github.com/GodkuHacking/Dragon-Ball-Legends)
+- **F1 Race (MediaTek)** — [EXL/F1-Race](https://github.com/EXL/F1-Race) — *Port. Inactive or archived.*
+- **Fahrenheit: Indigo Prophecy (PS Vita)** — [Rinnegatamante/fahrenheit-vita](https://github.com/Rinnegatamante/fahrenheit-vita) — *Port.*
+- **Final Fantasy Dimensions (FFDimensions-Recomp)** — [ogdanimal/FFDimensions-Recomp](https://github.com/ogdanimal/FFDimensions-Recomp) — *Native port of the Android release for Windows, Linux, macOS and Android.*
+- **Final Fantasy Dimensions (PS Vita)** — [Rinnegatamante/ffd-vita](https://github.com/Rinnegatamante/ffd-vita) — *Port. Inactive or archived.*
+- **Final Fantasy IV (PS Vita)** — [Rinnegatamante/ff4_vita](https://github.com/Rinnegatamante/ff4_vita) — *Port. Inactive or archived.*
+- **Final Fantasy IV: The After Years (PS Vita)** — [Rinnegatamante/ff4a_vita](https://github.com/Rinnegatamante/ff4a_vita) — *Port. Inactive or archived.*
+- **Flappy Bird** — [fr3dsp/FlappyBird-Decomp](https://github.com/fr3dsp/FlappyBird-Decomp)
+- **Flappy Bird (reFlappy)** — [THEN00P/reFlappy](https://github.com/THEN00P/reFlappy) — *Static recompilation.*
+- **Gangstar Rio: City of Saints** — [OpenGangstar/gangstar-rio-decomp](https://github.com/OpenGangstar/gangstar-rio-decomp) — *Decompilation of the mobile game.*
+- **Geometry Dash** — [aloaf812/GD](https://github.com/aloaf812/GD)
+- **Geometry Dash (gdp)** — [camila314/gdp](https://github.com/camila314/gdp)
+- **Grand Theft Auto: San Andreas (PS Vita)** — [TheOfficialFloW/gtasa_vita](https://github.com/TheOfficialFloW/gtasa_vita) — *Port. Inactive or archived.*
+- **Granny** — [scd5dev/GrannyDecompilation](https://github.com/scd5dev/GrannyDecompilation)
+- **Green Farm 3** — [SmithGoll/Greenier-Farm-3-Decomp](https://github.com/SmithGoll/Greenier-Farm-3-Decomp)
+- **Green Farm 3 (Samsung Jet)** — [IceburgLettuce17/Greenier-Farm-3-NEW](https://github.com/IceburgLettuce17/Greenier-Farm-3-NEW)
+- **Heroes Lore: Wind of Soltia (J2ME decomp port)** — [Dima353/heroes_lore_decomp](https://github.com/Dima353/heroes_lore_decomp) — *Port.*
+- **Hollow Knight (HK: Dual Souls)** — [igawa6/dualsouls](https://github.com/igawa6/dualsouls) — *Port.*
+- **Hollow Knight: Silksong (Silksong Android)** — [jakobkhansen/SilksongAndroid](https://github.com/jakobkhansen/SilksongAndroid) — *Port.*
+- **Hopmon** — [Teofil98/OpenHopmon](https://github.com/Teofil98/OpenHopmon)
+- **Ice Rage (Linux ARM)** — [EapRules/icerage-native-arm](https://github.com/EapRules/icerage-native-arm) — *Port.*
+- **Idle Office Tycoon** — [Avenze/ios_reverse_engineering](https://github.com/Avenze/ios_reverse_engineering)
+- **The Impossible Game** — [fr3dsp/TheImpossibleGame-Decomp](https://github.com/fr3dsp/TheImpossibleGame-Decomp)
+- **KA3D engine (Rovio, Fusion)** — [RebirdEngineering/Fusion](https://github.com/RebirdEngineering/Fusion)
+- **Katamari Amore (Katamari Re-Amore)** — [heyjonanderson/KatamariReAmore](https://github.com/heyjonanderson/KatamariReAmore) — *Browser port and light remaster.*
+- **Magic Sushi (MediaTek)** — [EXL/Magic-Sushi](https://github.com/EXL/Magic-Sushi) — *Port. Inactive or archived.*
+- **Max Payne (Nintendo Switch)** — [fgsfdsfgs/max_nx](https://github.com/fgsfdsfgs/max_nx) — *Port.*
+- **Max Payne (PS Vita)** — [fgsfdsfgs/max_vita](https://github.com/fgsfdsfgs/max_vita) — *Port. Inactive or archived.*
+- **Metal Gear Solid 2 HD (Android)** — [luisxl15/METAL-GEAR-SOLID-2-Sons-of-Liberty-for-Android](https://github.com/luisxl15/METAL-GEAR-SOLID-2-Sons-of-Liberty-for-Android) — *Static recompilation.*
+- **Metal Gear Solid Touch (Patriots PC)** — [TheAti1/metal-gear-solid-touch-patriots](https://github.com/TheAti1/metal-gear-solid-touch-patriots) — *AOT port of the iOS version for Windows.*
+- **Minecraft Pocket Edition Lite** — [Koichive/mcpelite-decomp](https://github.com/Koichive/mcpelite-decomp) — *Inactive or archived.*
+- **Minecraft: Pocket Edition** — [BrentDaMage/mcpe-engine](https://github.com/BrentDaMage/mcpe-engine)
+- **Minecraft: Pocket Edition 0.1.3 (NBCraft)** — [nbcraft-org/nbcraft](https://github.com/nbcraft-org/nbcraft)
+- **Minigore 2: Zombies (Linux ARM)** — [EapRules/minigore2-native-arm](https://github.com/EapRules/minigore2-native-arm) — *Port.*
+- **Mixels Rush** — [Nugetinc/MixelsRushDecompilation](https://github.com/Nugetinc/MixelsRushDecompilation)
+- **Modern Combat 2: Black Pegasus ( BackStabRecomp)** — [jessicanataliagta/AndroidRecomp](https://github.com/jessicanataliagta/AndroidRecomp) — *Static recompilation.*
+- **Netherworld Chronicle: The Witch's Tale (J2ME)** — [xianliflc.github.io](https://xianliflc.github.io/java_port_games/mojie/index.en.html) — *Unofficial AI-assisted Godot port. Game builds and documentation only, no port source code.*
+- **On The Run 2** — [caramelcupcakes842/On-The-Run-2-Decomp](https://github.com/caramelcupcakes842/On-The-Run-2-Decomp)
+- **On The Run Vegas** — [caramelcupcakes842/On-The-Run-Vegas-Decomp](https://github.com/caramelcupcakes842/On-The-Run-Vegas-Decomp)
+- **On The Run: The Getaway** — [caramelcupcakes842/On-The-Run-The-Getaway](https://github.com/caramelcupcakes842/On-The-Run-The-Getaway)
+- **Pac'N-Jump (PacNJumpNative)** — [heyjonanderson/PacNJumpNative](https://github.com/heyjonanderson/PacNJumpNative) — *Port.*
+- **Peggle (Enhanced)** — [aidrum/peggle-enhanced](https://github.com/aidrum/peggle-enhanced) — *Port.*
+- **Plants vs. Zombies (TV edition, PvZ-TV-Touch)** — [WuDi-ZhanShen/PvZ-TV-Touch](https://github.com/WuDi-ZhanShen/PvZ-TV-Touch)
+- **Plants vs. Zombies 2 (pvzge_web)** — [Gzh0821/pvzge_web](https://github.com/Gzh0821/pvzge_web) — *Port.*
+- **Professor Layton and Pandora's Box HD (PS Vita)** — [Rinnegatamante/layton2-vita](https://github.com/Rinnegatamante/layton2-vita) — *Port. Inactive or archived.*
+- **Professor Layton and the Curious Village HD (PS Vita)** — [Rinnegatamante/layton-vita](https://github.com/Rinnegatamante/layton-vita) — *Port. Inactive or archived.*
+- **Professor Layton and the Lost Future HD (PS Vita)** — [Rinnegatamante/layton3-vita](https://github.com/Rinnegatamante/layton3-vita) — *Port. Inactive or archived.*
+- **Ratchet & Clank: Going Mobile (J2ME)** — [Clank700/going-mobile-decomp](https://github.com/Clank700/going-mobile-decomp)
+- **Resident Evil: Degeneration (PSP Edition)** — [GIRITO08/RED-PSP-Port](https://github.com/GIRITO08/RED-PSP-Port) — *Beta PSP port of the original mobile release using ARM-to-MIPS static recompilation.*
+- **Rockman EXE Phantom of Network (PoN PC)** — [StraDaMa/PoN_PC](https://github.com/StraDaMa/PoN_PC) — *Port.*
+- **Rockman EXE: Phantom of Network / Legend of Network** — [masuexe/rmexe-mobile-recomp](https://github.com/masuexe/rmexe-mobile-recomp) — *Static recompilation.*
+- **RollerCoaster Tycoon Classic (PS Vita)** — [Rinnegatamante/rct-vita](https://github.com/Rinnegatamante/rct-vita) — *Port.*
+- **Samurai Vs Zombies** — [Decomp-And-Recomp/Samurai-Vs-Zombies](https://github.com/Decomp-And-Recomp/Samurai-Vs-Zombies)
+- **Samurai vs Zombies 2** — [Decomp-And-Recomp/Samurai-Vs-Zombies-2](https://github.com/Decomp-And-Recomp/Samurai-Vs-Zombies-2)
+- **Skylanders Cloud Patrol** — [spyrosadventure/cloud-patrol-decomp](https://github.com/spyrosadventure/cloud-patrol-decomp)
+- **Sonic 4: Episode I (Windows Phone)** — [tge-was-taken/Sonic4Ep1-WindowsPhone-Decompilation](https://github.com/tge-was-taken/Sonic4Ep1-WindowsPhone-Decompilation) — *Inactive or archived.*
+- **Sonic CD (Windows Phone)** — [tge-was-taken/SonicCD-WindowsPhone-Decompilation](https://github.com/tge-was-taken/SonicCD-WindowsPhone-Decompilation) — *Inactive or archived.*
+- **Sonic Runners** — [itsmattkc/RunnersDecomp](https://github.com/itsmattkc/RunnersDecomp)
+- **Sonic the Hedgehog (2013) (RSDKv4-Script-Decompilation)** — [RSDKModding/RSDKv4-Script-Decompilation](https://github.com/RSDKModding/RSDKv4-Script-Decompilation)
+- **Sonic the Hedgehog (J2ME)** — [Iso-Kilo/Sonic-1-J2ME-Decompilation](https://github.com/Iso-Kilo/Sonic-1-J2ME-Decompilation)
+- **Sonic the Hedgehog / Sonic the Hedgehog 2** — [RSDKModding/RSDKv4-Decompilation](https://github.com/RSDKModding/RSDKv4-Decompilation)
+- **Sonic the Hedgehog 4 (Ep 1)** — [fr3dsp/Sonic4Ep1-Decomp](https://github.com/fr3dsp/Sonic4Ep1-Decomp)
+- **Soulcalibur (PS Vita)** — [Rinnegatamante/soulcalibur_vita](https://github.com/Rinnegatamante/soulcalibur_vita) — *Port.*
+- **SpongeBob Moves In!** — [Juanen100/SBMI-Decomp](https://github.com/Juanen100/SBMI-Decomp)
+- **Star Warfare** — [Decomp-And-Recomp/Star-Warfare](https://github.com/Decomp-And-Recomp/Star-Warfare)
+- **Subway Surfers** — [PatoFlamejanteTV/OpenSubway](https://github.com/PatoFlamejanteTV/OpenSubway)
+- **Super Cat Tales: PAWS** — [heathercat123/PAWS-Decomp](https://codeberg.org/heathercat123/PAWS-Decomp)
+- **Super Monkey Ball 2: Sakura Edition (PS Vita)** — [Rinnegatamante/smb2se-vita](https://github.com/Rinnegatamante/smb2se-vita) — *Port.*
+- **Swordigo (PS Vita)** — [Rinnegatamante/swordigo-vita](https://github.com/Rinnegatamante/swordigo-vita) — *Port.*
+- **Teeny Titans (TheTeenyRecomp)** — [eliads144hz/TheTeenyRecomp](https://github.com/eliads144hz/TheTeenyRecomp) — *Fan project to build a PC version from the original mobile game files.*
+- **Teeter (HTC)** — [honoz/Teeter](https://github.com/honoz/Teeter)
+- **Temple Run** — [SnesFX/Temple-De-Run](https://github.com/SnesFX/Temple-De-Run)
+- **Thimbleweed Park (PS Vita)** — [Rinnegatamante/thimbleweed-vita](https://github.com/Rinnegatamante/thimbleweed-vita) — *Port.*
+- **Tomb Raider I and II Classic (PS Vita)** — [Rinnegatamante/raider-vita](https://github.com/Rinnegatamante/raider-vita) — *Port. Inactive or archived.*
+- **Ultimate MK3 iOS** — [MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Recomp](https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Recomp)
+- **Ultimate MK3 iOS** — [MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled](https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled) — *Static recompilation.*
+- **Unreal Tournament (PS Vita)** — [Rinnegatamante/UT99-Vita](https://github.com/Rinnegatamante/UT99-Vita) — *Port.*
+- **Valiant Hearts: The Great War (PS Vita)** — [Rinnegatamante/valiant-vita](https://github.com/Rinnegatamante/valiant-vita) — *Port.*
+- **Wolfenstein RPG (WolfensteinRPG-RE)** — [Erick194/WolfensteinRPG-RE](https://github.com/Erick194/WolfensteinRPG-RE)
+- **World of Goo (PS Vita)** — [Rinnegatamante/goo_vita](https://github.com/Rinnegatamante/goo_vita) — *Port. Inactive or archived.*
+- **World of Goo (World of Goo Recomp)** — [NoxiousGit/WorldOfGoo-Recomp](https://github.com/NoxiousGit/WorldOfGoo-Recomp) — *Android ARM64 static recompilation using a compatible iOS game archive.*
+- **Zombie Farm** — [jeb495/Zombie-Farm-Decompiled](https://github.com/jeb495/Zombie-Farm-Decompiled) — *Inactive or archived.*
+
+---
+
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)

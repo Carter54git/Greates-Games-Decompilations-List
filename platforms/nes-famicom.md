@@ -1,0 +1,127 @@
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
+
+# NES / Famicom
+
+> 📦 **117 projects**
+
+- **Adventure Island II** — [Junior-Jones/Adventure-Island-II-NES-Static-Recomp](https://github.com/Junior-Jones/Adventure-Island-II-NES-Static-Recomp)
+- **Atlantis no Nazo** — [Xkeeper0/atlantis-no-nazo](https://github.com/Xkeeper0/atlantis-no-nazo) — *Disassembly.*
+- **Balloon Fight** — [LuigiBlood/balloonfight_dis](https://github.com/LuigiBlood/balloonfight_dis)
+- **Balloon Fight (Balloon-fight-VS-for-NES)** — [tvoybro/Balloon-fight-VS-for-NES](https://github.com/tvoybro/Balloon-fight-VS-for-NES) — *Port. Inactive or archived.*
+- **Battle City** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Battle%20City)
+- **BioHazard (Waixing)** — [nikita600/BioHazard_NES](https://github.com/nikita600/BioHazard_NES) — *Inactive or archived.*
+- **Bomberman** — [emu-russia/bomberman-nes](https://github.com/emu-russia/bomberman-nes)
+- **Bubble Bobble** — [Junior-Jones/Bubble-Bobble-NES-Static-Recomp](https://github.com/Junior-Jones/Bubble-Bobble-NES-Static-Recomp) — *Static recompilation.*
+- **The Bugs Bunny Crazy Castle** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Bugs%20Bunny%20Crazy%20Castle)
+- **Captain Tsubasa Vol. II: Super Striker** — [qnctr/CaptainTsubasaIINESRecomp](https://github.com/qnctr/CaptainTsubasaIINESRecomp) — *Static recompilation.*
+- **Captain Tsubasa Vol. II: Super Striker (Captain-Tsubasa-2-English-Translation)** — [cyneprepou4uk/Captain-Tsubasa-2-English-Translation](https://github.com/cyneprepou4uk/Captain-Tsubasa-2-English-Translation) — *Disassembly.*
+- **Castlevania** — [rumbleminze/castlevania-snes](https://github.com/rumbleminze/castlevania-snes) — *Port.*
+- **Castlevania** — [josephstevenspgh/Castlevania-Labelled-Disassembly](https://github.com/josephstevenspgh/Castlevania-Labelled-Disassembly) — *Disassembly. Inactive or archived.*
+- **Castlevania II: Simon's Quest (SNES port)** — [rumbleminze/castlevania-ii-snes](https://github.com/rumbleminze/castlevania-ii-snes) — *Port.*
+- **Contra** — [vermiceli/nes-contra-us](https://github.com/vermiceli/nes-contra-us/)
+- **Contra (Japan)** — [ZReC/contraj-disasm](https://github.com/ZReC/contraj-disasm) — *Disassembly. Inactive or archived.*
+- **Contra Force (ContraForce-PC-recomp)** — [scandro1d/ContraForce-PC-recomp](https://github.com/scandro1d/ContraForce-PC-recomp) — *Static recompilation.*
+- **Crystalis** — [crystalisdisassembly/crystalisdisassembly](https://github.com/crystalisdisassembly/crystalisdisassembly)
+- **Danny Sullivan's Indy Heat** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Danny%20Sullivan's%20Indy%20Heat)
+- **Donald Land** — [brunovalads/donald-land](https://github.com/brunovalads/donald-land)
+- **Donkey Kong** — [RussianManSMWC/Donkey-Kong-NES-Disassembly](https://github.com/RussianManSMWC/Donkey-Kong-NES-Disassembly)
+- **Donkey Kong (dksnes)** — [furrykef/dksnes](https://github.com/furrykef/dksnes) — *Port. Inactive or archived.*
+- **Double Dragon II: The Revenge** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Double%20Dragon%20II)
+- **Double Dragon II: The Revenge (Recomp)** — [gabbycat4/DD2Recomp](https://github.com/gabbycat4/DD2Recomp) — *Static recompilation.*
+- **Dr. Mario** — [Nostaljipi/dr-mario-disassembly](https://github.com/Nostaljipi/dr-mario-disassembly)
+- **Dr. Mario** — [brianhuffman/drmario](https://github.com/brianhuffman/drmario) — *Disassembly.*
+- **Dr. Mario (Recomp)** — [mstan/DrMarioNesRecomp](https://github.com/mstan/DrMarioNesRecomp)
+- **Dragon Warrior** — [nmikstas/dragon-warrior-disassembly](https://github.com/nmikstas/dragon-warrior-disassembly)
+- **Dragon Warrior IV** — [arichmondphoto/DragonWarrior4NESRecomp](https://github.com/arichmondphoto/DragonWarrior4NESRecomp) — *Static recompilation.*
+- **Dragon Warrior IV** — [TheAnsarya/dragon-warrior-4-info](https://github.com/TheAnsarya/dragon-warrior-4-info) — *Disassembly.*
+- **Duck Hunt** — [mstan/DuckHuntNESRecomp](https://github.com/mstan/DuckHuntNESRecomp) — *Static recompilation.*
+- **Earthbound Beginnings** — [GrasonHumphrey/Earthbound-Zero-Decomp](https://github.com/GrasonHumphrey/Earthbound-Zero-Decomp)
+- **EarthBound Beginnings (maternal-decomp)** — [abdoOmar01/maternal-decomp](https://github.com/abdoOmar01/maternal-decomp) — *Decompilation with a native widescreen Windows port.*
+- **Elite** — [markmoxon/elite-source-code-nes](https://github.com/markmoxon/elite-source-code-nes)
+- **ExciteBike** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Excitebike)
+- **Excitebike (Decompilation)** — [Tenome/Excitebike-Decompilation](https://github.com/Tenome/Excitebike-Decompilation)
+- **Excitebike (nvd123)** — [nvd123-YT/ExcitebikeNESRecompiled](https://github.com/nvd123-YT/ExcitebikeNESRecompiled) — *Static recompilation.*
+- **Faxanadu** — [mstan/FaxanaduRecomp](https://github.com/mstan/FaxanaduRecomp)
+- **Fester's Quest** — [CrisisModel/FestersQuest-Recomp](https://github.com/CrisisModel/FestersQuest-Recomp) — *Static recompilation and Unreal Engine port.*
+- **Final Fantasy** — [Entroper/FF1Disassembly](https://github.com/Entroper/FF1Disassembly)
+- **Final Fantasy (FF1-MMC5)** — [JiggeryPonkery/FF1-MMC5](https://github.com/JiggeryPonkery/FF1-MMC5) — *Disassembly. Inactive or archived.*
+- **Final Fantasy (FinalFantasyDisassembly)** — [BenWenger/FinalFantasyDisassembly](https://github.com/BenWenger/FinalFantasyDisassembly) — *Disassembly. Inactive or archived.*
+- **Final Fantasy II** — [everything8215/ff2](https://github.com/everything8215/ff2)
+- **Final Fantasy II** — [JiggeryPonkery/FF2-Disassembly](https://github.com/JiggeryPonkery/FF2-Disassembly) — *Disassembly. Inactive or archived.*
+- **Final Fantasy III** — [everything8215/ff3](https://github.com/everything8215/ff3)
+- **Fire Emblem: Shadow Dragon and the Blade of Light (fe1)** — [StanHash/fe1](https://github.com/StanHash/fe1) — *Disassembly. Inactive or archived.*
+- **Game Genie** — [qalle2/nes-gg-disassembly](https://github.com/qalle2/nes-gg-disassembly)
+- **Golgo 13: Top Secret Episode** — [Tenome/Golgo-13-Decomp](https://github.com/Tenome/Golgo-13-Decomp)
+- **Ice Climber** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Ice%20Climber)
+- **Kid Icarus (project-petunia, SNES port)** — [rumbleminze/project-petunia](https://github.com/rumbleminze/project-petunia) — *Port.*
+- **Kunio-kun no Nekketsu Soccer League** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Kunio-kun%20no%20Nekketsu%20Soccer%20League)
+- **The Legend Of Zelda** — [aldonunez/zelda1-disassembly](https://github.com/aldonunez/zelda1-disassembly)
+- **The Legend of Zelda (Recomp)** — [mstan/LegendOfZeldaNESRecomp](https://github.com/mstan/LegendOfZeldaNESRecomp)
+- **The Legend of Zelda (zeldasource)** — [camthesaxman/zeldasource](https://github.com/camthesaxman/zeldasource) — *Disassembly. Inactive or archived.*
+- **The Legend Of Zelda II: The Adventure Of Link** — [FiendsOfTheElements/z2disassembly](https://github.com/FiendsOfTheElements/z2disassembly)
+- **Life Force** — [rumbleminze/lifeforce-snes](https://github.com/rumbleminze/lifeforce-snes) — *Port.*
+- **Maniac Mansion** — [pditincho/mm-explained](https://github.com/pditincho/mm-explained)
+- **Mappy** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Mappy)
+- **Mario Bros.** — [RussianManSMWC/Mario-Bros.-Dis](https://github.com/RussianManSMWC/Mario-Bros.-Dis)
+- **Mega Man** — [lsmmega/mm1](https://github.com/lsmmega/mm1) — *Disassembly.*
+- **Mega Man (mm1dasm)** — [TheRealQuantam/mm1dasm](https://github.com/TheRealQuantam/mm1dasm) — *Disassembly.*
+- **Mega Man 2** — [lsmmega/mm2](https://github.com/lsmmega/mm2) — *Disassembly.*
+- **Mega Man 2 (abdoOmar01)** — [abdoOmar01/mega-man-2-decomp](https://github.com/abdoOmar01/mega-man-2-decomp) — *Decompilation targeting a native Windows port.*
+- **Mega Man 3** — [Raidenthequick/megaman3-disassembly](https://github.com/Raidenthequick/megaman3-disassembly)
+- **Mega Man 3** — [mstan/Megaman3NESRecomp](https://github.com/mstan/Megaman3NESRecomp) — *Static recompilation.*
+- **Mega Man 3 (megaman3-disassembly)** — [refreshing-lemonade/megaman3-disassembly](https://github.com/refreshing-lemonade/megaman3-disassembly)
+- **Mega Man 4** — [Raidenthequick/megaman4-disassembly](https://github.com/Raidenthequick/megaman4-disassembly)
+- **Mega Man 4** — [captainsouthbird/mm4](https://github.com/captainsouthbird/mm4) — *Disassembly. Inactive or archived.*
+- **Mega Man 4 (megaman4-disassembly)** — [refreshing-lemonade/megaman4-disassembly](https://github.com/refreshing-lemonade/megaman4-disassembly)
+- **Mega Man 5** — [Raidenthequick/megaman5-disassembly](https://github.com/Raidenthequick/megaman5-disassembly)
+- **Mega Man 5 (megaman5-disassembly)** — [refreshing-lemonade/megaman5-disassembly](https://github.com/refreshing-lemonade/megaman5-disassembly)
+- **Mega Man 6 (megaman6-disassembly)** — [refreshing-lemonade/megaman6-disassembly](https://github.com/refreshing-lemonade/megaman6-disassembly) — *Disassembly. Inactive or archived.*
+- **Metroid** — [metroiddatabase.com](https://metroiddatabase.com/source-code/)
+- **Metroid (m1disasm)** — [metroidret/m1disasm](https://github.com/metroidret/m1disasm) — *Disassembly.*
+- **Metroid (metroid-disassembly)** — [nmikstas/metroid-disassembly](https://github.com/nmikstas/metroid-disassembly) — *Disassembly.*
+- **Metroid (Recomp)** — [mstan/MetroidNESRecomp](https://github.com/mstan/MetroidNESRecomp)
+- **Mighty Bomb Jack** — [Xkeeper0/mighty-bomb-jack](https://github.com/Xkeeper0/mighty-bomb-jack) — *Disassembly.*
+- **Mike Tyson's Punch Out!!** — [nmikstas/mike-tysons-punch-out-disassembly](https://github.com/nmikstas/mike-tysons-punch-out-disassembly)
+- **Milon's Secret Castle** — [jasonmray/MilonsSecretCastle](https://github.com/jasonmray/MilonsSecretCastle) — *Disassembly.*
+- **Mother/Earthbound Zero/Earthbound Beginnings** — [Nathan-R-Og/mother](https://github.com/Nathan-R-Og/mother)
+- **Ms. Pac-Man (Tengen)** — [RussianManSMWC/Ms.-Pac-Man-NES-Tengen-Disassembly](https://github.com/RussianManSMWC/Ms.-Pac-Man-NES-Tengen-Disassembly) — *Disassembly.*
+- **Nuts & Milk** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Nuts%20%26%20Milk)
+- **Pac-Man** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Pac-Man)
+- **Pac-Man** — [Mr-Shizzy/PacManRecomp](https://github.com/Mr-Shizzy/PacManRecomp) — *Static recompilation.*
+- **Rush'n Attack (Rush'n Attack Recomp)** — [geekcom/RushnAttackRecomp](https://github.com/geekcom/RushnAttackRecomp) — *Native PC static recompilation of the US NES release.*
+- **Rygar (SNES port)** — [rumbleminze/rygar-snes](https://github.com/rumbleminze/rygar-snes) — *Port. Inactive or archived.*
+- **Solstice: The Quest for the Staff of Demnos** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Solstice)
+- **SonSon** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Son%20Son)
+- **Street Fighter III (9 Fighter, unlicensed)** — [cyneprepou4uk/Street-Fighter-3](https://github.com/cyneprepou4uk/Street-Fighter-3) — *Disassembly. Inactive or archived.*
+- **Super C** — [vermiceli/nes-super-c](https://github.com/vermiceli/nes-super-c/)
+- **Super Dodge Ball (super-super-dodgeball)** — [rumbleminze/super-super-dodgeball](https://github.com/rumbleminze/super-super-dodgeball) — *Port.*
+- **Super Mario Bros.** — [gist:1wErt3r](https://gist.github.com/1wErt3r/4048722)
+- **Super Mario Bros.** — [pwsqrd/lynx_smb](https://github.com/pwsqrd/lynx_smb) — *Port.*
+- **Super Mario Bros.** — [oliveryasuna/smb-recomp](https://github.com/oliveryasuna/smb-recomp) — *Static recompilation.*
+- **Super Mario Bros.** — [pgattic/smb1-disasm](https://github.com/pgattic/smb1-disasm) — *Disassembly. Inactive or archived.*
+- **Super Mario Bros. (Recomp)** — [mstan/SuperMarioBrosNESRecomp](https://github.com/mstan/SuperMarioBrosNESRecomp)
+- **Super Mario Bros. (smb)** — [nathsou/smb](https://github.com/nathsou/smb)
+- **Super Mario Bros. (smb-disassembly)** — [threecreepio/smb-disassembly](https://github.com/threecreepio/smb-disassembly) — *Disassembly. Inactive or archived.*
+- **Super Mario Bros. (smb1 disassembly)** — [Xkeeper0/smb1](https://github.com/Xkeeper0/smb1) — *Disassembly. Inactive or archived.*
+- **Super Mario Bros. (smb1-disasm)** — [laura240406/smb1-disasm](https://github.com/laura240406/smb1-disasm) — *Disassembly. Inactive or archived.*
+- **Super Mario Bros. (UEFI_SuperMario)** — [MikeWuPing/UEFI_SuperMario](https://github.com/MikeWuPing/UEFI_SuperMario) — *Port.*
+- **Super Mario Bros. / Super Mario Bros.: The Lost Levels** — [nukep/SMB-Vanilla](https://github.com/nukep/SMB-Vanilla)
+- **Super Mario Bros. 2 (smb2)** — [Xkeeper0/smb2](https://github.com/Xkeeper0/smb2) — *Inactive or archived.*
+- **Super Mario Bros. 2: The Lost Levels** — [threecreepio/smb2j-disassembly](https://github.com/threecreepio/smb2j-disassembly)
+- **Super Mario Bros. 3** — [captainsouthbird/smb3](https://github.com/captainsouthbird/smb3)
+- **Super Mario World (Hummer Team NES port)** — [palaceswitcher/SMW-NES-Disassembly](https://github.com/palaceswitcher/SMW-NES-Disassembly) — *Port.*
+- **Tecmo Super Bowl (Tecmo_Super_Bowl_NES_Disassembly)** — [bruddog/Tecmo_Super_Bowl_NES_Disassembly](https://github.com/bruddog/Tecmo_Super_Bowl_NES_Disassembly) — *Disassembly.*
+- **Tecmo World Cup Soccer** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Tecmo%20World%20Cup%20Soccer)
+- **Tennis (NES)** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Tennis)
+- **Tetris (NES)** ✦ — [CelestialAmber/TetrisNESDisasm](https://github.com/CelestialAmber/TetrisNESDisasm)
+- **Tetris (TengenTetrisDisasm)** — [zohassadar/TengenTetrisDisasm](https://github.com/zohassadar/TengenTetrisDisasm) — *Disassembly.*
+- **Transformers: Mystery Of Convoy** — [Fixatron/TFRom-Recreation](https://github.com/Fixatron/TFRom-Recreation)
+- **Ultima: Exodus** — [nmikstas/nes_ultima_3_disassembly](https://github.com/nmikstas/nes_ultima_3_disassembly) — *Disassembly. Inactive or archived.*
+- **Wario's Woods** — [nvd123-YT/WariosWoodsNESRecomp](https://github.com/nvd123-YT/WariosWoodsNESRecomp) — *Static recompilation.*
+- **Yie Ar Kung Fu** — [cyneprepou4uk/NES-Games-Disassembly](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Yie%20Ar%20Kung-Fu)
+- **Yoshi** — [mstan/YoshiNESRecomp](https://github.com/mstan/YoshiNESRecomp) — *Static recompilation.*
+- **Yoshi's Cookie** — [mstan/YoshisCookieRecomp](https://github.com/mstan/YoshisCookieRecomp) — *Static recompilation.*
+
+---
+
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)

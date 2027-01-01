@@ -1,0 +1,162 @@
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
+
+# Source ports
+
+> 📦 **150 projects**
+
+Ports and forks based on officially released game source code.
+
+- **Abuse** — [antrad/Abuse_1996](https://github.com/antrad/Abuse_1996) — *Source port, PC / DOS. Inactive or archived.*
+- **Abuse (Abuse Vita)** — [Rinnegatamante/abuse-vita](https://github.com/Rinnegatamante/abuse-vita) — *Source port, PC / DOS. Inactive or archived.*
+- **Anodyne ( AnodyneFNA)** — [PixieCatSupreme/AnodyneSharp](https://github.com/PixieCatSupreme/AnodyneSharp) — *Source port, PC / DOS.*
+- **Arx Fatalis (Arxwasm)** — [gabrielcuvillier/arxwasm](https://github.com/gabrielcuvillier/arxwasm) — *Source port, PC / DOS. Inactive or archived.*
+- **Arx Libertatis** — [arx/ArxLibertatis](https://github.com/arx/ArxLibertatis) — *Source port, PC / DOS. Inactive or archived.*
+- **Barony (Barony Android Port)** — [DifferentNet/barony-android-port](https://github.com/DifferentNet/barony-android-port) — *Source port, PC / DOS.*
+- **Barrett** — [lunarmeadow/barrett](https://github.com/lunarmeadow/barrett) — *Source port, PC / DOS.*
+- **Beats of Rage (OpenBOR)** — [DCurrent/openbor](https://github.com/DCurrent/openbor) — *Source port, PC / DOS.*
+- **Billy Frontier** — [jorio/BillyFrontier](https://github.com/jorio/BillyFrontier) — *Source port, Mac.*
+- **Bugdom** — [jorio/Bugdom](https://github.com/jorio/Bugdom) — *Source port, Mac.*
+- **Bugdom 2** — [jorio/Bugdom2](https://github.com/jorio/Bugdom2) — *Source port, Mac.*
+- **Call of Duty 4: Modern Warfare (kisakcod-port (web))** — [slqntdevss/kisakcod-port](https://github.com/slqntdevss/kisakcod-port) — *Source port, PC / DOS.*
+- **CatacombGL** — [ArnoAnsems/CatacombGL](https://github.com/ArnoAnsems/CatacombGL) — *Source port, PC / DOS.*
+- **Chocolate Doom** — [chocolate-doom/chocolate-doom](https://github.com/chocolate-doom/chocolate-doom) — *Source port, PC / DOS.*
+- **Chocolate Quake** — [Henrique194/chocolate-quake](https://github.com/Henrique194/chocolate-quake) — *Source port, PC / DOS.*
+- **Command & Conquer: Generals Zero Hour (NewShoes)** — [Agusx1211/NewShoes](https://github.com/Agusx1211/NewShoes) — *Source port, PC / DOS.*
+- **Command & Conquer: Red Alert (ra-port)** — [dk8827/ra-port](https://github.com/dk8827/ra-port) — *Source port, PC / DOS.*
+- **Cortex Command Community Project Source** — [cortex-command-community/Cortex-Command-Community-Project-Source](https://github.com/cortex-command-community/Cortex-Command-Community-Project-Source) — *Source port. Inactive or archived.*
+- **Crispy Doom** — [fabiangreffrath/crispy-doom](https://github.com/fabiangreffrath/crispy-doom) — *Source port, PC / DOS.*
+- **Cro-Mag Rally** — [jorio/CroMagRally](https://github.com/jorio/CroMagRally) — *Source port, Mac.*
+- **Crusader: No Remorse (Crusader: No Remorse - SDL port)** — [sebsebseb1982/crusader-no-remorse-decomp](https://github.com/sebsebseb1982/crusader-no-remorse-decomp) — *Source port, PC / DOS.*
+- **Crysis (C1-Launcher)** — [ccomrade/c1-launcher](https://github.com/ccomrade/c1-launcher) — *Source port, PC / DOS.*
+- **Cube 2: Sauerbraten (BananaBread)** — [kripken/BananaBread](https://github.com/kripken/BananaBread) — *Source port, PC / DOS. Inactive or archived.*
+- **D/Generation (DGenerationPort)** — [uosdwashi/DGenerationPort](https://github.com/uosdwashi/DGenerationPort) — *Source port, PC / DOS.*
+- **Daikatana (Daikatana Restoration Project)** — [atsb/daikatana-restoration-project](https://github.com/atsb/daikatana-restoration-project) — *Source port, PC / DOS.*
+- **Descent (D1X 3DS)** — [iNdioNicarao/dxx-3ds](https://github.com/iNdioNicarao/dxx-3ds) — *Source port, PC / DOS.*
+- **Descent (DXX 3DS)** — [RossMeikleham/DXX-3DS](https://github.com/RossMeikleham/DXX-3DS) — *Source port, PC / DOS. Inactive or archived.*
+- **Descent (DXX Retro)** — [CDarrow/DXX-Retro](https://github.com/CDarrow/DXX-Retro) — *Source port, PC / DOS. Inactive or archived.*
+- **Descent 3** — [InsanityBringer/PiccuEngine](https://github.com/InsanityBringer/PiccuEngine) — *Source port, PC / DOS.*
+- **Descent 3** — [DescentDevelopers/Descent3](https://github.com/DescentDevelopers/Descent3) — *Source port, PC / DOS.*
+- **dhewm3** — [dhewm/dhewm3](https://github.com/dhewm/dhewm3) — *Source port, PC / DOS.*
+- **Diablo (diablo_web))** — [JohnImril/diablo_web](https://github.com/JohnImril/diablo_web) — *Source port, PC / DOS.*
+- **Doom** — [dsda-org/dsda-doom](https://github.com/dsda-org/dsda-doom) — *Source port, PC / DOS.*
+- **Doom** — [fabiangreffrath/woof](https://github.com/fabiangreffrath/woof) — *Source port, PC / DOS.*
+- **Doom (64doom)** — [jnmartin84/64doom](https://github.com/jnmartin84/64doom) — *Source port, PC / DOS. Inactive or archived.*
+- **Doom (Calico (Jaguar Doom backport))** — [team-eternity/calico-doom](https://github.com/team-eternity/calico-doom) — *Source port, PC / DOS. Inactive or archived.*
+- **Doom (QuestZDoom)** — [Team-Beef-Studios/QuestZDoom](https://github.com/Team-Beef-Studios/QuestZDoom) — *Source port, PC / DOS.*
+- **Doom (Silent Space Marine)** — [GMH-Code/Dwasm](https://github.com/GMH-Code/Dwasm) — *Source port, PC / DOS.*
+- **Doom / Heretic / Hexen** — [Russian-Doom/russian-doom](https://github.com/Russian-Doom/russian-doom) — *Source port, PC / DOS.*
+- **Doom 3** — [Rinnegatamante/ldhewm3-rearmed](https://github.com/Rinnegatamante/ldhewm3-rearmed) — *Source port, PC / DOS.*
+- **Doom 3 (d3es-multithread)** — [emileb/d3es-multithread](https://github.com/emileb/d3es-multithread) — *Source port, PC / DOS.*
+- **Doom 3 (Doom3Quest)** — [Team-Beef-Studios/Doom3Quest](https://github.com/Team-Beef-Studios/Doom3Quest) — *Source port, PC / DOS.*
+- **DoomRetro** — [bradharding/doomretro](https://github.com/bradharding/doomretro) — *Source port, PC / DOS.*
+- **Doomsday Engine** — [skyjake/Doomsday-Engine](https://github.com/skyjake/Doomsday-Engine) — *Source port, PC / DOS. Inactive or archived.*
+- **Duke Nukem 3D (duke3d (icculus.org port))** — [icculus/duke3d](https://github.com/icculus/duke3d) — *Source port, PC / DOS. Inactive or archived.*
+- **Duke Nukem 3D (JFDuke3D)** — [jonof/jfduke3d](https://github.com/jonof/jfduke3d) — *Source port, PC / DOS.*
+- **Duke Nukem 3D: 20th Anniversary World Tour (EDuke32 (AWO wrapper))** — [Hendricks266/e32wt](https://github.com/Hendricks266/e32wt) — *Source port, PC / DOS. Inactive or archived.*
+- **DXX-Rebirth** — [dxx-rebirth/dxx-rebirth](https://github.com/dxx-rebirth/dxx-rebirth) — *Source port, PC / DOS.*
+- **dxx-redux** — [dxx-redux/dxx-redux](https://github.com/dxx-redux/dxx-redux) — *Source port, PC / DOS.*
+- **Eastern Front (1941) (eastern-front-1941 (TypeScript port))** — [patricksurry/eastern-front-1941](https://github.com/patricksurry/eastern-front-1941) — *Source port, Atari 8-bit.*
+- **EDGE-classic** — [edge-classic/EDGE-classic](https://github.com/edge-classic/EDGE-classic) — *Source port, PC / DOS.*
+- **The Eternity Engine** — [team-eternity/eternity](https://github.com/team-eternity/eternity) — *Source port, PC / DOS.*
+- **Fallout 2** — [alexbatalov/fallout2-ce](https://github.com/alexbatalov/fallout2-ce) — *Source port, PC / DOS.*
+- **Fallout 2 (F2 Touch)** — [imbaner/fallout2-ce-mobile](https://github.com/imbaner/fallout2-ce-mobile) — *Touch-oriented Fallout 2 Community Edition fork for Android and browsers.*
+- **FS2Open** — [scp-fs2open/fs2open.github.com](https://github.com/scp-fs2open/fs2open.github.com) — *Source port, PC / DOS.*
+- **GeneralsGameCode** — [TheSuperHackers/GeneralsGameCode](https://github.com/TheSuperHackers/GeneralsGameCode) — *Source port, PC / DOS.*
+- **Gish (freegish)** — [freegish/freegish](https://github.com/freegish/freegish) — *Source port, PC / DOS.*
+- **Gish (Gish (Android))** — [EXL/Gish](https://github.com/EXL/Gish) — *Source port, PC / DOS. Inactive or archived.*
+- **Gish (gish (blinry fork))** — [blinry/gish](https://github.com/blinry/gish) — *Source port, PC / DOS. Inactive or archived.*
+- **Grand Theft Auto III (re3)** — [leanndroguedes/re3-19feb21](https://github.com/leanndroguedes/re3-19feb21) — *Source port, PC / DOS. Inactive or archived.*
+- **GZDoom** — [ZDoom/gzdoom](https://github.com/ZDoom/gzdoom) — *Source port, PC / DOS.*
+- **Habitat (NeoHabitat)** — [frandallfarmer/neohabitat](https://github.com/frandallfarmer/neohabitat) — *Source port, Commodore 64.*
+- **Half-Life (Lambda1VR (Xash3D VR port))** — [Team-Beef-Studios/Lambda1VR](https://github.com/Team-Beef-Studios/Lambda1VR) — *Source port, PC / DOS.*
+- **Half-Life (webXash))** — [x8BitRain/webXash](https://github.com/x8BitRain/webXash) — *Source port, PC / DOS.*
+- **Heavy Metal: F.A.K.K. 2 (fakk2-rework)** — [Sporesirius/fakk2-rework](https://github.com/Sporesirius/fakk2-rework) — *Source port, PC / DOS. Inactive or archived.*
+- **Hexen II (uHexen2 (Hammer of Thyrion))** — [sezero/uhexen2](https://github.com/sezero/uhexen2) — *Source port, PC / DOS.*
+- **Homeworld (HomeworldSDL)** — [HomeworldSDL/HomeworldSDL](https://github.com/HomeworldSDL/HomeworldSDL) — *Source port, PC / DOS. Inactive or archived.*
+- **idTech4A++ (Harmattan Edition)** — [glKarin/com.n0n3m4.diii4a](https://github.com/glKarin/com.n0n3m4.diii4a) — *Source port, PC / DOS.*
+- **In Pursuit of Greed (xGreed)** — [jval1972/xGreed](https://github.com/jval1972/xGreed) — *Source port, PC / DOS. Inactive or archived.*
+- **ioquake3** — [ioquake/ioq3](https://github.com/ioquake/ioq3) — *Source port, PC / DOS.*
+- **iortcw** — [iortcw/iortcw](https://github.com/iortcw/iortcw) — *Source port, PC / DOS. Inactive or archived.*
+- **jfsw** — [jonof/jfsw](https://github.com/jonof/jfsw) — *Source port, PC / DOS.*
+- **jftekwar** — [jonof/jftekwar](https://github.com/jonof/jftekwar) — *Source port, PC / DOS.*
+- **jfwhaven** — [jonof/jfwhaven](https://github.com/jonof/jfwhaven) — *Source port, PC / DOS.*
+- **Knightmare (KnightmareAmiga (h0ffman))** — [djh0ffman/KnightmareAmiga](https://github.com/djh0ffman/KnightmareAmiga) — *Source port, Amiga. Inactive or archived.*
+- **Legend of Doom (legend-of-doom-3ds)** — [EstebanPdN/legend-of-doom-3ds](https://github.com/EstebanPdN/legend-of-doom-3ds) — *Source port.*
+- **Legend of Mana (Legend of Mana Native)** — [celophi/lom-native](https://github.com/celophi/lom-native) — *Experimental native port based on the PlayStation decompilation, for Linux, macOS and Windows.*
+- **MadnessPatch** — [Wemino/MadnessPatch](https://github.com/Wemino/MadnessPatch) — *Source port, PC / DOS.*
+- **Marathon (Marathon (Android))** — [daniele-rapagnani/alephone-android](https://github.com/daniele-rapagnani/alephone-android) — *Source port, Mac. Inactive or archived.*
+- **Marble Blast Gold** — [RandomityGuy/MBHaxe](https://github.com/RandomityGuy/MBHaxe) — *Source port, PC / DOS.*
+- **Meridian 59** — [Meridian59/Meridian59](https://github.com/Meridian59/Meridian59) — *Source port, PC / DOS.*
+- **Mighty Mike** — [jorio/MightyMike](https://github.com/jorio/MightyMike) — *Source port, Mac.*
+- **Minecraft: Java Edition (Minecraft PSP)** — [Pencea-Flavius/Minecraft-PE-PSP](https://github.com/Pencea-Flavius/Minecraft-PE-PSP) — *Source port, PC / DOS.*
+- **Nanosaur** — [jorio/Nanosaur](https://github.com/jorio/Nanosaur) — *Source port, Mac.*
+- **Nanosaur 2: Hatchling (Nanosaur 2 (jorio))** — [jorio/Nanosaur2](https://github.com/jorio/Nanosaur2) — *Source port, Mac.*
+- **NearChuckle** — [rohit-n/NearChuckle](https://github.com/rohit-n/NearChuckle) — *Source port, PC / DOS.*
+- **NetHack (NetHack (Android))** — [gurrhack/NetHack-Android](https://github.com/gurrhack/NetHack-Android) — *Source port, PC / DOS.*
+- **Odamex** — [odamex/odamex](https://github.com/odamex/odamex) — *Source port, PC / DOS.*
+- **OpenJK** — [JACoders/OpenJK](https://github.com/JACoders/OpenJK) — *Source port, PC / DOS.*
+- **openQ4** — [themuffinator/openQ4](https://github.com/themuffinator/openQ4) — *Source port, PC / DOS.*
+- **Otto Matic** — [jorio/OttoMatic](https://github.com/jorio/OttoMatic) — *Source port, Mac.*
+- **Passage** — [judooochp/Passage](https://github.com/judooochp/Passage) — *Source port, Web.*
+- **Plants vs. Zombies (pvz-ps2-wii)** — [OptiJuegos/pvz-ps2-wii](https://github.com/OptiJuegos/pvz-ps2-wii) — *Source port, PC / DOS.*
+- **Prehistorik 2 (missingno7 pre2_port (dos_re))** — [missingno7/pre2_port](https://github.com/missingno7/pre2_port) — *Source port, PC / DOS.*
+- **Prey (Prey2006)** — [FriskTheFallenHuman/Prey2006](https://github.com/FriskTheFallenHuman/Prey2006) — *Source port, PC / DOS.*
+- **Quake** — [DarkPlacesEngine/DarkPlaces](https://github.com/DarkPlacesEngine/DarkPlaces) — *Source port, PC / DOS.*
+- **Quake** — [fte-team/fteqw](https://github.com/fte-team/fteqw) — *Source port, PC / DOS.*
+- **Quake** — [sezero/quakespasm](https://github.com/sezero/quakespasm) — *Source port, PC / DOS.*
+- **Quake** — [Rinnegatamante/vitaQuake](https://github.com/Rinnegatamante/vitaQuake) — *Source port, PC / DOS.*
+- **Quake (QuakeQuest)** — [Team-Beef-Studios/QuakeQuest](https://github.com/Team-Beef-Studios/QuakeQuest) — *Source port, PC / DOS.*
+- **Quake (Qwasm)** — [GMH-Code/Qwasm](https://github.com/GMH-Code/Qwasm) — *Source port, PC / DOS.*
+- **Quake II** — [kondrak/vkQuake2](https://github.com/kondrak/vkQuake2) — *Source port, PC / DOS.*
+- **Quake II (Quake2Quest)** — [Team-Beef-Studios/Quake2Quest](https://github.com/Team-Beef-Studios/Quake2Quest) — *Source port, PC / DOS.*
+- **Quake II (Qwasm2)** — [GMH-Code/Qwasm2](https://github.com/GMH-Code/Qwasm2) — *Source port, PC / DOS.*
+- **Quake II (Three Wave Capture The Flag for Yamagi Quake II)** — [yquake2/ctf](https://github.com/yquake2/ctf) — *Source port, PC / DOS.*
+- **Quake II Mission Pack: The Reckoning (Ground Zero for Yamagi Quake II)** — [yquake2/rogue](https://github.com/yquake2/rogue) — *Source port, PC / DOS.*
+- **Quake II Mission Pack: The Reckoning (The Reckoning for Yamagi Quake II)** — [yquake2/xatrix](https://github.com/yquake2/xatrix) — *Source port, PC / DOS.*
+- **Quake II: Zaero (Zaero for Yamagi Quake II)** — [yquake2/zaero](https://github.com/yquake2/zaero) — *Source port, PC / DOS.*
+- **Quake III Arena (Batocera port package 'vkquake3')** — [suijingfeng/vkQuake3](https://github.com/suijingfeng/vkQuake3) — *Source port, PC / DOS.*
+- **Quake III Arena (Kenny Edition)** — [kennyalive/Quake-III-Arena-Kenny-Edition](https://github.com/kennyalive/Quake-III-Arena-Kenny-Edition) — *Source port, PC / DOS. Inactive or archived.*
+- **Quake III Arena (quakejs)** — [inolen/quakejs](https://github.com/inolen/quakejs) — *Source port, PC / DOS. Inactive or archived.*
+- **Quake3e** — [ec-/Quake3e](https://github.com/ec-/Quake3e) — *Source port, PC / DOS.*
+- **Race into Space** — [raceintospace/raceintospace](https://github.com/raceintospace/raceintospace) — *Source port, PC / DOS.*
+- **Raptor: Call of the Shadows (Raptor Enhanced)** — [Alexbeav/raptor-enhanced](https://github.com/Alexbeav/raptor-enhanced) — *Source port, PC / DOS.*
+- **Raze** — [ZDoom/Raze](https://github.com/ZDoom/Raze) — *Source port, PC / DOS.*
+- **Return to Castle Wolfenstein (rtcw.pieter.com (iortcw + Wwasm))** — [GMH-Code/Wwasm](https://github.com/GMH-Code/Wwasm) — *Source port, PC / DOS.*
+- **Return to Castle Wolfenstein (RTCWQuest)** — [Team-Beef-Studios/RTCWQuest](https://github.com/Team-Beef-Studios/RTCWQuest) — *Source port, PC / DOS.*
+- **Rise of the Triad (rottexpr)** — [LTCHIPS/rottexpr](https://github.com/LTCHIPS/rottexpr) — *Source port, PC / DOS. Inactive or archived.*
+- **Sensible World of Soccer 96/97 (swos-port)** — [zlatkok/swos-port](https://github.com/zlatkok/swos-port) — *Source port, Amiga.*
+- **Serious Sam (Serious Engine)** — [Croteam-official/Serious-Engine](https://github.com/Croteam-official/Serious-Engine) — *Source port, PC / DOS.*
+- **Signus: The Artefact Wars** — [signus-game/signus](https://github.com/signus-game/signus) — *Source port, PC / DOS. Inactive or archived.*
+- **SimCity (micropolis-java)** — [jason17055/micropolis-java](https://github.com/jason17055/micropolis-java) — *Source port, Mac. Inactive or archived.*
+- **SimCity (micropolisJS)** — [graememcc/micropolisJS](https://github.com/graememcc/micropolisJS) — *Source port, Mac.*
+- **Sonic CD (SonicCD-DC)** — [DCRSDK/SonicCD-DC](https://github.com/DCRSDK/SonicCD-DC) — *Source port, PC / DOS.*
+- **Speed-Academy** — [kugelrund/Speed-Academy](https://github.com/kugelrund/Speed-Academy) — *Source port, PC / DOS.*
+- **Speed-Outcast** — [kugelrund/Speed-Outcast](https://github.com/kugelrund/Speed-Outcast) — *Source port, PC / DOS.*
+- **Spelunky (ported build from released source))** — [yancharkin/SpelunkyClassicHD](https://github.com/yancharkin/SpelunkyClassicHD) — *Source port, PC / DOS.*
+- **Star Trek: Voyager - Elite Force (Star Trek: Voyager - Elite Force (Android))** — [imjustadudegamer/VoyagerSP-Android](https://github.com/imjustadudegamer/VoyagerSP-Android) — *Source port, PC / DOS.*
+- **Star Trek: Voyager - Elite Force (Star Trek: Voyager - Elite Force Holomatch)** — [imjustadudegamer/VoyagerHM-Android](https://github.com/imjustadudegamer/VoyagerHM-Android) — *Source port, PC / DOS.*
+- **Star Wars Jedi Knight II: Jedi Outcast (JK XR)** — [Team-Beef-Studios/JKXR](https://github.com/Team-Beef-Studios/JKXR) — *Source port, PC / DOS.*
+- **Starbound (OpenStarbound Mobile)** — [RohanBhattacharyya/oSBM](https://github.com/RohanBhattacharyya/oSBM) — *Source port, PC / DOS.*
+- **Starbound (OpenStarbound)** — [OpenStarbound/OpenStarbound](https://github.com/OpenStarbound/OpenStarbound) — *Source port, PC / DOS.*
+- **Super Mario Bros. X (TheXTech)** — [TheXTech/TheXTech](https://github.com/TheXTech/TheXTech) — *Source port, PC / DOS.*
+- **Taradino** — [fabiangreffrath/taradino](https://github.com/fabiangreffrath/taradino) — *Source port, PC / DOS.*
+- **The Terminator: SkyNET (skynet-godot)** — [nemo22/skynet-godot](https://github.com/nemo22/skynet-godot) — *Source port, PC / DOS.*
+- **Tribal Trouble** — [Tribal-Trouble/tribaltrouble](https://github.com/Tribal-Trouble/tribaltrouble) — *Source port, PC / DOS.*
+- **Tux Racer** — [labbej27/tuxracer](https://github.com/labbej27/tuxracer) — *Source port, PC / DOS.*
+- **Tyrian (opentyrian-nx)** — [theflippedbit/opentyrian-nx](https://github.com/theflippedbit/opentyrian-nx) — *Source port, PC / DOS. Inactive or archived.*
+- **Tyrquake** — [libretro/tyrquake](https://github.com/libretro/tyrquake) — *Source port, PC / DOS.*
+- **Unreal (unreal_nx)** — [fgsfdsfgs/unreal_nx](https://github.com/fgsfdsfgs/unreal_nx) — *Source port, PC / DOS. Inactive or archived.*
+- **Vangers** — [KranX/Vangers](https://github.com/KranX/Vangers) — *Source port, PC / DOS.*
+- **VanillaConquer** — [TheAssemblyArmada/Vanilla-Conquer](https://github.com/TheAssemblyArmada/Vanilla-Conquer) — *Source port, PC / DOS.*
+- **vkQuake** — [Novum/vkQuake](https://github.com/Novum/vkQuake) — *Source port, PC / DOS.*
+- **Warzone 2100** — [Warzone2100/warzone2100](https://github.com/Warzone2100/warzone2100) — *Source port, PC / DOS.*
+- **Wolfenstein 3D (ECWolf)** — [ECWolfEngine/ECWolf](https://github.com/ECWolfEngine/ECWolf) — *Source port, PC / DOS.*
+- **Wolfenstein 3D (Iron Wolf)** — [Ragnaroek/iron-wolf](https://github.com/Ragnaroek/iron-wolf) — *Source port, PC / DOS.*
+- **Wolfenstein 3D (ReflectionHLE (Reflection Keen))** — [ReflectionHLE/ReflectionHLE](https://github.com/ReflectionHLE/ReflectionHLE) — *Source port, PC / DOS.*
+- **Wolfenstein 3D (Wolf4SDL)** — [fabiangreffrath/intenseflow](https://github.com/fabiangreffrath/intenseflow) — *Source port, PC / DOS.*
+- **Yamagi Quake II** — [yquake2/yquake2](https://github.com/yquake2/yquake2) — *Source port, PC / DOS.*
+- **Zero Hour Reforged** — [olcayseygan/CnCGeneralsZH-Reforged](https://github.com/olcayseygan/CnCGeneralsZH-Reforged) — *Source port, PC / DOS.*
+
+---
+
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)

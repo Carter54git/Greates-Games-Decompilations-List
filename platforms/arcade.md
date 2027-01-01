@@ -1,0 +1,102 @@
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
+
+# Arcade
+
+> 📦 **92 projects**
+
+- **Arcade games in JavaScript (arcade-js)** — [qarl/arcade-js](https://github.com/qarl/arcade-js)
+- **Asteroids (asteroids-disassembly)** — [nmikstas/asteroids-disassembly](https://github.com/nmikstas/asteroids-disassembly) — *Disassembly. Inactive or archived.*
+- **Capcom CPS-2 games (cps2recomp)** — [tmcleroy/cps2recomp](https://github.com/tmcleroy/cps2recomp) — *Static recompilation.*
+- **Commando** — [mikeybabes/commando](https://github.com/mikeybabes/commando) — *Disassembly. Inactive or archived.*
+- **Cybattler** — [omegakatana92/Cybattler-Recomp](https://github.com/omegakatana92/Cybattler-Recomp) — *Static recompilation.*
+- **Darius Gaiden** — [omegakatana92/Darius-Gaiden-Recomp](https://github.com/omegakatana92/Darius-Gaiden-Recomp) — *Static recompilation.*
+- **Daytona Arcade Recomp** — [alphanu1/daytona-arcade-recomp](https://github.com/alphanu1/daytona-arcade-recomp)
+- **Daytona USA (model2recomp)** — [sp00nznet/model2recomp](https://github.com/sp00nznet/model2recomp) — *Static recompilation.*
+- **Daytona USA (web)** — [johannruiz/Daytona-USA-Web](https://github.com/johannruiz/Daytona-USA-Web) — *Port.*
+- **Dead or Alive ++ (Jiggle-or-Physics)** — [3dge7161/Jiggle-or-Physics](https://github.com/3dge7161/Jiggle-or-Physics) — *Static recompilation.*
+- **Defender (Defender-Source-Code)** — [AaronBottegal/Defender-Source-Code](https://github.com/AaronBottegal/Defender-Source-Code) — *Inactive or archived.*
+- **Defender (Falcon)** — [therealsark02/defender](https://github.com/therealsark02/defender) — *Port.*
+- **Die Hard Arcade** — [dnb4ever/diehard-arcade-decomp](https://github.com/dnb4ever/diehard-arcade-decomp)
+- **Dig Dug** — [TekRantGaming/digdug-native](https://github.com/TekRantGaming/digdug-native) — *Port.*
+- **Donkey Kong (dkdasm)** — [furrykef/dkdasm](https://github.com/furrykef/dkdasm) — *Disassembly. Inactive or archived.*
+- **Double Dragon (double-dragon-snes)** — [rumbleminze/double-dragon-snes](https://github.com/rumbleminze/double-dragon-snes) — *Port.*
+- **Dungeons & Dragons: Shadow over Mystara (N64)** — [Sunshinin11/DDSOM-N64](https://github.com/Sunshinin11/DDSOM-N64) — *Port.*
+- **Emergency Call Ambulance (emergency-call-ambulance-recomp)** — [thefixinhixon/emergency-call-ambulance-recomp](https://github.com/thefixinhixon/emergency-call-ambulance-recomp) — *Static recompilation of the Sega Model 3 arcade version.*
+- **F-Zero AX** — [TheInfiniteLegend/f-0-ax](https://github.com/TheInfiniteLegend/f-0-ax)
+- **Fighting Layer (ReLayer)** — [QuietClubGames/ReLayer](https://github.com/QuietClubGames/ReLayer) — *Port.*
+- **Galaga** — [neiderm/arcade](https://github.com/neiderm/arcade) — *Disassembly.*
+- **Ghost Squad (Ghost Squad Recompiled)** — [KG2G/ghostsquad-recomp](https://github.com/KG2G/ghostsquad-recomp) — *Native x86-64 static recompilation of the Sega Chihiro arcade game.*
+- **Green Beret (cadaver greenberet-disassembly)** — [cadaver/greenberet-disassembly](https://github.com/cadaver/greenberet-disassembly) — *Disassembly.*
+- **Green Beret (Paul Hughes ZXSpectrumGreenBeret)** — [Paulie68000/ZXSpectrumGreenBeret](https://github.com/Paulie68000/ZXSpectrumGreenBeret)
+- **Gunlock / RayForce** — [omegakatana92/Gunlock-Rayforce-Recomp-](https://github.com/omegakatana92/Gunlock-Rayforce-Recomp-) — *Static recompilation.*
+- **Hook (Hook Recompiled)** — [SageChaozu/hook-arcade-recomp](https://github.com/SageChaozu/hook-arcade-recomp) — *Static recompilation of the Irem arcade game for Windows.*
+- **The House of the Dead 2** — [PocketLucho/House-of-the-Dead-2---recomp](https://github.com/PocketLucho/House-of-the-Dead-2---recomp) — *Static recompilation.*
+- **Hydro Thunder / H2Overdrive (Riptide)** — [solarfren69420/Riptide](https://github.com/solarfren69420/Riptide)
+- **Initial D Arcade Stage Ver.3** — [distilledorion-sketch/Initial-D-Arcade-Stage-3-Native-SH-4-Recompilation-WIP-](https://github.com/distilledorion-sketch/Initial-D-Arcade-Stage-3-Native-SH-4-Recompilation-WIP-)
+- **Jackal (NES-Jackal_Disassembly_Fully_Commented)** — [RayofJay/NES-Jackal_Disassembly_Fully_Commented](https://github.com/RayofJay/NES-Jackal_Disassembly_Fully_Commented) — *Disassembly. Inactive or archived.*
+- **Jackal (UEFI_Jackal)** — [MikeWuPing/UEFI_Jackal](https://github.com/MikeWuPing/UEFI_Jackal)
+- **Joust (DS)** — [costlyclick/joustds](https://github.com/costlyclick/joustds) — *Port.*
+- **Killer Instinct (UltraCombo)** — [thefixinhixon/UltraCombo](https://github.com/thefixinhixon/UltraCombo) — *Port.*
+- **Konami BEMANI Firebeat / DJ Main (HIRAKU)** — [Roganis/HIRAKU](https://github.com/Roganis/HIRAKU) — *Static recompilation.*
+- **Legend of Hero Tonma (LOHT-Recomp)** — [Syncr0ndi/LOHT-Recomp](https://github.com/Syncr0ndi/LOHT-Recomp) — *Static recompilation.*
+- **The Lost World: Arcade** — [snicolast/LostWorldNative](https://github.com/snicolast/LostWorldNative) — *Port.*
+- **Major Havoc** — [historicalsource/major-havoc-dasm](https://github.com/historicalsource/major-havoc-dasm) — *Disassembly. Inactive or archived.*
+- **Mario Kart Arcade GP & GP 2 (OpenGP)** — [OpenGP-dev/OpenGP](https://github.com/OpenGP-dev/OpenGP) — *Static recompilation of both Triforce arcade games.*
+- **Mario Kart Arcade GP 2** ✦ — [naari3/mkgp2-decomp](https://github.com/naari3/mkgp2-decomp) — *Triforce arcade board.*
+- **Mario Kart Arcade GP DX (source reconstruction)** — [mitch030504/mariokartdx-decomp](https://github.com/mitch030504/mariokartdx-decomp) — *C++ source reconstruction of the arcade release v1.18.16.*
+- **Marvel vs. Capcom 2 (NAOMI)** — [gibletto/mvc2-naomi](https://github.com/gibletto/mvc2-naomi)
+- **Moon Patrol (Amiga port)** — [jotd666/mpatrol](https://github.com/jotd666/mpatrol) — *Port.*
+- **OutRunners** — [cheviman/outrunners-port](https://github.com/cheviman/outrunners-port) — *Port.*
+- **Pac-Man** — [Wilson-Flores/PacmanRecomp](https://github.com/Wilson-Flores/PacmanRecomp) — *Static recompilation.*
+- **Power Drift (LikeTheWind)** — [hojoworks/likethewind](https://github.com/hojoworks/likethewind) — *Port.*
+- **Primal Rage (RageRecomp)** — [thefixinhixon/RageRecomp](https://github.com/thefixinhixon/RageRecomp) — *Static recompilation.*
+- **Pump It Up NX2: Next Xenesis** — [bmbelo87/decomp-it-up-NX2](https://github.com/bmbelo87/decomp-it-up-NX2)
+- **Pump It Up NX: New Xenesis** — [bmbelo87/decomp-it-up-New-Xenesis](https://github.com/bmbelo87/decomp-it-up-New-Xenesis)
+- **Samurai Shodown 64 (ReSho 64)** — [QuietClubGames/ReSho64](https://github.com/QuietClubGames/ReSho64) — *Static recompilation of the Hyper Neo Geo 64 release.*
+- **Sega Rally 2** — [fractalstudio-sd/rally2-recomp-android](https://github.com/fractalstudio-sd/rally2-recomp-android) — *Static recompilation.*
+- **SEGA Rally Championship 96** — [xandoxan65/segarally95-recomp](https://github.com/xandoxan65/segarally95-recomp)
+- **SegaSonic the Hedgehog** — [cheviman/segasonic-decomp](https://github.com/cheviman/segasonic-decomp)
+- **SegaSonic the Hedgehog** — [cheviman/segasonic-port](https://github.com/cheviman/segasonic-port) — *Port.*
+- **Senjin Aleste (senjin-recomped)** — [kazuyette/senjin-recomped](https://github.com/kazuyette/senjin-recomped) — *Static recompilation of the arcade APM3 version.*
+- **Sinistar** — [synamaxmusic/sinistar](https://github.com/synamaxmusic/sinistar)
+- **Sonic The Fighters** — [cglmrfreeman/stfdisasm](https://github.com/cglmrfreeman/stfdisasm)
+- **Sonic The Fighters (stfdecomp)** — [biggestsonicfan/stfdecomp](https://github.com/biggestsonicfan/stfdecomp)
+- **Sonic The Fighters (stfdisasm)** — [biggestsonicfan/stfdisasm](https://github.com/biggestsonicfan/stfdisasm)
+- **Spikeout: Final Edition (spikeout-recomp)** — [tastyrepublic/spikeout-recomp](https://github.com/tastyrepublic/spikeout-recomp) — *Static recompilation.*
+- **Star Wars (arcade)** — [darkuni/starwars-arcade-recomp](https://github.com/darkuni/starwars-arcade-recomp) — *Static recompilation.*
+- **Star Wars (audio firmware)** — [nmikstas/star-wars-arcade-audio](https://github.com/nmikstas/star-wars-arcade-audio) — *Disassembly. Inactive or archived.*
+- **Star Wars Trilogy Arcade (Star Wars Trilogy Native)** — [snicolast/StarWarsTrilogyNative](https://github.com/snicolast/StarWarsTrilogyNative) — *Port.*
+- **Street Fighter Alpha 2 (Street Fighter Alpha 2 Recomp)** — [tmcleroy/sfa2-recomp](https://github.com/tmcleroy/sfa2-recomp) — *Static recompilation.*
+- **Street Fighter II** — [sp00nznet/sf2](https://github.com/sp00nznet/sf2) — *Static recompilation.*
+- **Street Fighter II** — [omegakatana92/Street-Fighter-2-Recomp](https://github.com/omegakatana92/Street-Fighter-2-Recomp) — *Static recompilation.*
+- **Street Fighter III: 2nd Impact** — [gibletto/sfIII2-cps3-decomp](https://github.com/gibletto/sfIII2-cps3-decomp)
+- **Street Fighter III: 2nd Impact (CPS3 port)** — [gibletto/sfIII2-cps3-port](https://github.com/gibletto/sfIII2-cps3-port) — *Port.*
+- **Street Fighter III: 3rd Strike** — [crowded-street/3s-decomp](https://github.com/crowded-street/3s-decomp)
+- **Street Fighter III: 3rd Strike** — [gibletto/sfIII3-cps3-decomp](https://github.com/gibletto/sfIII3-cps3-decomp)
+- **Street Fighter III: 3rd Strike (CPS3 port)** — [gibletto/sfiii3-cps3-port](https://github.com/gibletto/sfiii3-cps3-port) — *Port.*
+- **Street Fighter III: New Generation (CPS3 port)** — [gibletto/sfIII-cps3-port](https://github.com/gibletto/sfIII-cps3-port) — *Port.*
+- **Sunset Riders (sunset-port)** — [cheviman/sunset-port](https://github.com/cheviman/sunset-port) — *Native port based on a C decompilation of the arcade release.*
+- **Super Street Fighter II Turbo (Rust rewrite)** — [DabDavis/ssf2t-rust](https://github.com/DabDavis/ssf2t-rust) — *Incremental Rust reconstruction of the CPS2 game with an emulation fallback.*
+- **Teenage Mutant Ninja Turtles** — [cheviman/tmntarcade-decomp](https://github.com/cheviman/tmntarcade-decomp)
+- **Teenage Mutant Ninja Turtles (tmnt-port)** — [cheviman/tmnt-port](https://github.com/cheviman/tmnt-port) — *Port.*
+- **Tekken 6 (tekken6-recomp)** — [mahmoud-mess/tekken6-recomp](https://github.com/mahmoud-mess/tekken6-recomp) — *Static recompilation.*
+- **Tetris (Atari, Amiga port)** — [jotd666/tetris](https://github.com/jotd666/tetris) — *Port.*
+- **Thrill Drive 2 (konami-viper-recomp)** — [spita90/konami-viper-recomp](https://github.com/spita90/konami-viper-recomp) — *Static recompilation.*
+- **Time Crisis (Time Crisis VR)** — [DR-89/time-crisis-vr](https://github.com/DR-89/time-crisis-vr)
+- **Time Crisis II (namco22-decompile)** — [spacestate1/namco22-decompile](https://github.com/spacestate1/namco22-decompile)
+- **Time Crisis II (VR)** — [DR-89/time-crisis-2-vr](https://github.com/DR-89/time-crisis-2-vr) — *Port.*
+- **Time Pilot** — [darkuni/time-pilot-arcade-landscape-recomp](https://github.com/darkuni/time-pilot-arcade-landscape-recomp) — *Static recompilation.*
+- **Vampire Savior: The Lord of Vampire** — [tmcleroy/vampire-savior-recomp](https://github.com/tmcleroy/vampire-savior-recomp) — *Static recompilation.*
+- **Virtua Cop 2 (re-virtua-cop-2)** — [jevarg/re-virtua-cop-2](https://github.com/jevarg/re-virtua-cop-2)
+- **Virtua Fighter (Virtua Fighter Recomp)** — [mr-finster/vf1-recomp](https://github.com/mr-finster/vf1-recomp) — *Static recompilation.*
+- **Virtua Fighter 2** — [celsowm/vf2-decomp](https://github.com/celsowm/vf2-decomp)
+- **Virtua Fighter 2** — [mr-finster/vf2-recomp](https://github.com/mr-finster/vf2-recomp) — *Static recompilation.*
+- **Virtua Fighter 3** — [mr-finster/vf3-recomp](https://github.com/mr-finster/vf3-recomp) — *Static recompilation.*
+- **Virtua Fighter 4: Final Tuned** — [djanice1980/VF4-Final-Tuned-Rev-B-Decomp-Source](https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Decomp-Source)
+- **Virtua Striker 2 (vs2-recomp)** — [matiasak47/vs2-recomp](https://github.com/matiasak47/vs2-recomp) — *Static recompilation of the Sega Model 3 Step 1.5 release.*
+- **Wizard of Wor (dabadab wizardofwor)** — [dabadab/wizardofwor](https://github.com/dabadab/wizardofwor) — *Disassembly. Inactive or archived.*
+- **Xevious (xevious (arcade -> 68k transcode))** — [jotd666/xevious](https://github.com/jotd666/xevious) — *Port.*
+
+---
+
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)

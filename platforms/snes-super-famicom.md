@@ -1,0 +1,163 @@
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
+
+# SNES / Super Famicom
+
+> 📦 **153 projects**
+
+- **ActRaiser** — [DerrickGold/ar-recomp](https://github.com/DerrickGold/ar-recomp)
+- **Arcana** — [SarahShinespark/arcana-disassembly](https://github.com/SarahShinespark/arcana-disassembly) — *Disassembly.*
+- **Beavis and Butt-Head** — [rac08241988/BeavisAndButtHead-Recomp](https://github.com/rac08241988/BeavisAndButtHead-Recomp) — *Static recompilation.*
+- **Blackthorne** — [Bentley734/Blackthorne-SNES-Recomp](https://github.com/Bentley734/Blackthorne-SNES-Recomp) — *Static recompilation.*
+- **BS Zelda no Densetsu (BS-Zelda-no-Densetsu-Disassembly)** — [Yoshifanatic1/BS-Zelda-no-Densetsu-Disassembly](https://github.com/Yoshifanatic1/BS-Zelda-no-Densetsu-Disassembly) — *Disassembly. Inactive or archived.*
+- **Chrono Trigger** — [dscotton/ct_disassembly](https://github.com/dscotton/ct_disassembly) — *Disassembly.*
+- **Daffy Duck: The Marvin Missions** — [Gummygamer/daffy-recomp](https://github.com/Gummygamer/daffy-recomp) — *Disassembly.*
+- **Demons Crest** — [FredYeye/various-game-disassembly](https://github.com/FredYeye/various-game-disassembly/blob/main/SNES/demons_crest.asm)
+- **Donkey Kong Country** — [Yoshifanatic1/Donkey-Kong-Country-1-Disassembly](https://github.com/Yoshifanatic1/Donkey-Kong-Country-1-Disassembly)
+- **Donkey Kong Country (DKC1R Web)** — [pipebrain/DKC1RecompWeb](https://github.com/pipebrain/DKC1RecompWeb) — *WebAssembly and WebGPU port of DKC1Recomp.*
+- **Donkey Kong Country (Recomp)** — [elliotttate/DKC1Recomp](https://github.com/elliotttate/DKC1Recomp)
+- **Donkey Kong Country 2** — [p4plus2/DKC2-disassembly](https://github.com/p4plus2/DKC2-disassembly)
+- **Donkey Kong Country 2: Diddy's Kong Quest** — [elliotttate/DKC2Recomp](https://github.com/elliotttate/DKC2Recomp)
+- **Donkey Kong Country 2: Diddy's Kong Quest (Donkey-Kong-Country-2-Disassembly)** — [Yoshifanatic1/Donkey-Kong-Country-2-Disassembly](https://github.com/Yoshifanatic1/Donkey-Kong-Country-2-Disassembly) — *Disassembly. Inactive or archived.*
+- **Donkey Kong Country 3** — [Yoshifanatic1/Donkey-Kong-Country-3-Disassembly](https://github.com/Yoshifanatic1/Donkey-Kong-Country-3-Disassembly)
+- **Donkey Kong Country 3** — [BlueImp78/DKC3-Disassembly](https://github.com/BlueImp78/DKC3-Disassembly) — *Disassembly.*
+- **Donkey Kong Country 3 (DKC-3-Recomp)** — [aitorcachero/DKC-3-Recomp](https://github.com/aitorcachero/DKC-3-Recomp) — *Static recompilation.*
+- **Donkey Kong Country 3 (Recomp)** — [elliotttate/DKC3Recomp](https://github.com/elliotttate/DKC3Recomp)
+- **Doom** — [Cacodemontube/DoomSNESRecomp](https://github.com/Cacodemontube/DoomSNESRecomp) — *Static recompilation.*
+- **Dragon Ball Z: Super Saiya Densetsu** — [JackRushante/DBZ-Super-Saiya-Densetsu-Rust](https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust) — *Static recompilation.*
+- **EarthBound (earthbound (D port))** — [Herringway/earthbound](https://github.com/Herringway/earthbound) — *Port.*
+- **EarthBound (EarthBound-Disassembly)** — [Yoshifanatic1/EarthBound-Disassembly](https://github.com/Yoshifanatic1/EarthBound-Disassembly) — *Disassembly. Inactive or archived.*
+- **EarthBound (PC Port Co-op)** — [edzito69/Earthbound-PC-Port-COOP](https://github.com/edzito69/Earthbound-PC-Port-COOP) — *Port.*
+- **EarthBound (Phase Distorter)** — [TheRunaway5/Phase-Distorter](https://github.com/TheRunaway5/Phase-Distorter) — *Port.*
+- **EarthBound / Mother 2** — [Herringway/ebsrc](https://github.com/Herringway/ebsrc)
+- **Earthbound Companion** — [rages4calm/earthbound-companion](https://github.com/rages4calm/earthbound-companion) — *Static recompilation.*
+- **Earthworm Jim 2** — [Yoshifanatic1/Earthworm-Jim-2-Disassembly](https://github.com/Yoshifanatic1/Earthworm-Jim-2-Disassembly) — *Disassembly. Inactive or archived.*
+- **Excitebike: Bun Bun Mario Battle** — [Tenome/Excitebike--Bun-Bun-Mario-Battle](https://github.com/Tenome/Excitebike--Bun-Bun-Mario-Battle)
+- **F-Zero** — [mstan/FZeroSNESRecomp](https://github.com/mstan/FZeroSNESRecomp)
+- **F-Zero** — [RetroPortingToolKit/F-ZeroForever](https://github.com/RetroPortingToolKit/F-ZeroForever) — *Static recompilation.*
+- **F-Zero (Recomp)** — [craigshaw/FZeroRecomp](https://github.com/craigshaw/FZeroRecomp)
+- **Faceball 2000** — [Yoshifanatic1/Faceball-2000-Disassembly](https://github.com/Yoshifanatic1/Faceball-2000-Disassembly) — *Disassembly. Inactive or archived.*
+- **Final Fantasy II (SNES US / FF IV)** — [aitorcachero/FF-II-Recomp](https://github.com/aitorcachero/FF-II-Recomp) — *Static recompilation.*
+- **Final Fantasy III (SNES US / FF VI)** — [aitorcachero/FF-III-Recomp](https://github.com/aitorcachero/FF-III-Recomp) — *Static recompilation.*
+- **Final Fantasy IV** — [everything8215/ff4](https://github.com/everything8215/ff4)
+- **Final Fantasy IV (SNES)** — [aitorcachero/FF-IV-Recomp](https://github.com/aitorcachero/FF-IV-Recomp) — *Static recompilation.*
+- **Final Fantasy V** — [everything8215/ff5](https://github.com/everything8215/ff5) · [ff6hacking.com](https://www.ff6hacking.com/ff5wiki/images/0/00/Ff5j_asm_Squall.txt)
+- **Final Fantasy V (SNES)** — [aitorcachero/FF-V-Recomp](https://github.com/aitorcachero/FF-V-Recomp) — *Static recompilation.*
+- **Final Fantasy VI** — [everything8215/ff6](https://github.com/everything8215/ff6)
+- **Final Fantasy VI (SNES)** — [aitorcachero/FF-VI-Recomp](https://github.com/aitorcachero/FF-VI-Recomp) — *Static recompilation.*
+- **Final Fantasy: Mystic Quest** — [TheAnsarya/ffmq-info](https://github.com/TheAnsarya/ffmq-info) — *Disassembly.*
+- **Final Fantasy: Mystic Quest** — [aitorcachero/FF-Mystic-Quest-Recomp](https://github.com/aitorcachero/FF-Mystic-Quest-Recomp) — *Static recompilation.*
+- **Final Fight 2 (macOS)** — [EddyKine/final-fight-2-snes](https://github.com/EddyKine/final-fight-2-snes) — *Static recompilation.*
+- **Final Fight 3** — [omegakatana92/Final-Fight-3-Recomp](https://github.com/omegakatana92/Final-Fight-3-Recomp) — *Static recompilation.*
+- **Fire Emblem: Thracia 776 (FireEmblem5)** — [ZaneAvernathy/FireEmblem5](https://github.com/ZaneAvernathy/FireEmblem5) — *Disassembly. Inactive or archived.*
+- **Flashback: The Quest for Identity** — [mpolizel/FBSNESRecomp](https://github.com/mpolizel/FBSNESRecomp) — *Static recompilation.*
+- **Go Go Ackman** — [catmidori/gogoackman1recomp](https://github.com/catmidori/gogoackman1recomp) — *Static recompilation.*
+- **Goof Troop** — [Yoshifanatic1/Goof-Troop-Disassembly](https://github.com/Yoshifanatic1/Goof-Troop-Disassembly)
+- **Harvest Moon** — [RodoLy/HarvestMoonSnesDecomp](https://github.com/RodoLy/HarvestMoonSnesDecomp)
+- **Harvest Moon (HM-Decomp)** — [ElisaS-Codes/HM-Decomp](https://github.com/ElisaS-Codes/HM-Decomp) — *Disassembly. Inactive or archived.*
+- **Hong Kong 97** — [ItsT3K/Hong-Kong-97-Disassembly](https://github.com/ItsT3K/Hong-Kong-97-Disassembly) — *Disassembly. Inactive or archived.*
+- **Illusion of Gaia** — [mrOt4/babel-recomp](https://github.com/mrOt4/babel-recomp) — *Static recompilation.*
+- **Illusion of Gaia** — [aitorcachero/Illusion-Recomp](https://github.com/aitorcachero/Illusion-Recomp) — *Static recompilation.*
+- **Illusion of Time (IllusionOfTime-Recomp)** — [Benexdrake/IllusionOfTime-Recomp](https://github.com/Benexdrake/IllusionOfTime-Recomp) — *Static recompilation of the German Rev 1 release.*
+- **The Incredible Crash Dummies** — [rac08241988/IncredibleCrashDummies-Recomp](https://github.com/rac08241988/IncredibleCrashDummies-Recomp) — *Static recompilation.*
+- **International Superstar Soccer Deluxe (International-Superstar-Soccer-Deluxe-SNES-Disassembly)** — [Yoshifanatic1/International-Superstar-Soccer-Deluxe-SNES-Disassembly](https://github.com/Yoshifanatic1/International-Superstar-Soccer-Deluxe-SNES-Disassembly) — *Disassembly. Inactive or archived.*
+- **ISS Deluxe** — [sergiomanzur/issd-native](https://github.com/sergiomanzur/issd-native)
+- **Jungle Strike** — [Junior-Jones/Jungle-Strike-SNES-Static-Recomp](https://github.com/Junior-Jones/Jungle-Strike-SNES-Static-Recomp) — *Static recompilation.*
+- **Jurassic Park (Jurassic-Park-1-SNES-disassembly)** — [Yoshifanatic1/Jurassic-Park-1-SNES-disassembly](https://github.com/Yoshifanatic1/Jurassic-Park-1-SNES-disassembly) — *Disassembly. Inactive or archived.*
+- **Kirby Super Star** — [nvd123-YT/KirbySuperStarPC](https://github.com/nvd123-YT/KirbySuperStarPC) — *Static recompilation.*
+- **Kirby Super Star (KSS-disassembly)** — [Ankouno/KSS-disassembly](https://github.com/Ankouno/KSS-disassembly) — *Disassembly. Inactive or archived.*
+- **Kirby's Dream Land 3** — [Yoshifanatic1/Kirbys-Dream-Land-3-Disassembly](https://github.com/Yoshifanatic1/Kirbys-Dream-Land-3-Disassembly) — *Disassembly. Inactive or archived.*
+- **Kirby's Dream Land 3** — [marciliofilho/KirbysDreamLand3Recomp](https://github.com/marciliofilho/KirbysDreamLand3Recomp) — *Static recompilation.*
+- **Lagoon** — [rages4calm/LagoonSNESRecomp](https://github.com/rages4calm/LagoonSNESRecomp) — *Static recompilation.*
+- **The Legend Of Zelda: A Link To The Past** — [snesrev/zelda3](https://github.com/snesrev/zelda3)
+- **The Legend of Zelda: A Link to the Past** — [EstebanPdN/zelda-alttp-3ds](https://github.com/EstebanPdN/zelda-alttp-3ds) — *Port.*
+- **The Legend of Zelda: A Link to the Past** — [YeOldPress/alttp-dx](https://github.com/YeOldPress/alttp-dx) — *Port.*
+- **The Legend of Zelda: A Link to the Past** — [Waterdish/zelda3-android](https://github.com/Waterdish/zelda3-android) — *Port. Inactive or archived.*
+- **The Legend of Zelda: A Link to the Past (aitorcachero)** — [aitorcachero/Zelda-ALTTP-Recomp](https://github.com/aitorcachero/Zelda-ALTTP-Recomp) — *Static recompilation.*
+- **The Legend of Zelda: A Link to the Past (alttp-disassembly)** — [walkingeyerobot/alttp-disassembly](https://github.com/walkingeyerobot/alttp-disassembly) — *Disassembly. Inactive or archived.*
+- **The Legend of Zelda: A Link to the Past (moonpearl)** — [DoutorRaposo/moonpearl](https://github.com/DoutorRaposo/moonpearl) — *Port.*
+- **The Legend of Zelda: A Link to the Past (Recomp)** — [mstan/ZeldaAlttPSNESRecomp](https://github.com/mstan/ZeldaAlttPSNESRecomp)
+- **The Legend of Zelda: A Link to the Past (US, Asar)** — [JaredBrian/AsarUSALTTPDisassembly](https://github.com/JaredBrian/AsarUSALTTPDisassembly) — *Disassembly.*
+- **The Lion King** — [kinduff/TLKRecomp](https://github.com/kinduff/TLKRecomp) — *Static recompilation.*
+- **Looney Tunes B-Ball** — [SlippyGetBackHere/looney_tunes_b-ball_recomp](https://github.com/SlippyGetBackHere/looney_tunes_b-ball_recomp) — *Static recompilation.*
+- **Lufia & the Fortress of Doom** — [aitorcachero/Lufia-I-Recomp](https://github.com/aitorcachero/Lufia-I-Recomp) — *Static recompilation.*
+- **Lufia II: Rise of the Sinistrals** — [Cellenseres/Lufia2SNESRecomp](https://github.com/Cellenseres/Lufia2SNESRecomp) — *Static recompilation.*
+- **Lufia II: Rise of the Sinistrals** — [Cellenseres/Lufia2Decomp](https://github.com/Cellenseres/Lufia2Decomp)
+- **Lufia II: Rise of the Sinistrals** — [aitorcachero/Lufia-II-Recomp](https://github.com/aitorcachero/Lufia-II-Recomp) — *Static recompilation.*
+- **Lufia II: Rise of the Sinistrals (recomp)** — [Cellenseres/Lufia2SNESRecompf](https://github.com/Cellenseres/Lufia2SNESRecompf) — *Static recompilation.*
+- **Magical Pop'n** — [looking-glassinsects/MagicalPopnRecomp](https://github.com/looking-glassinsects/MagicalPopnRecomp) — *Static recompilation.*
+- **Mario Paint** — [Yoshifanatic1/Mario-Paint-Disassembly](https://github.com/Yoshifanatic1/Mario-Paint-Disassembly) — *Disassembly. Inactive or archived.*
+- **Mega Man 7 (Mega-Man-7-Disassembly)** — [Yoshifanatic1/Mega-Man-7-Disassembly](https://github.com/Yoshifanatic1/Mega-Man-7-Disassembly) — *Disassembly. Inactive or archived.*
+- **Mega Man 7 (Recomp)** — [rac08241988/MegaMan7-Recomp](https://github.com/rac08241988/MegaMan7-Recomp) — *Static recompilation.*
+- **Mega Man X** — [mstan/MegaManXSNESRecomp](https://github.com/mstan/MegaManXSNESRecomp)
+- **Mega Man X** — [MarkAlarm/MMX1-Disassembly](https://github.com/MarkAlarm/MMX1-Disassembly) — *Disassembly. Inactive or archived.*
+- **Mega Man X2** — [mstan/MegaManX2Recomp](https://github.com/mstan/MegaManX2Recomp)
+- **Mega Man X3** — [mstan/MegamanX3SNESRecomp](https://github.com/mstan/MegamanX3SNESRecomp) — *Static recompilation.*
+- **Ms. Pac-Man** — [Yoshifanatic1/Ms-Pac-Man-SNES-Disassembly](https://github.com/Yoshifanatic1/Ms-Pac-Man-SNES-Disassembly) — *Disassembly. Inactive or archived.*
+- **Mystery Dungeon: Shiren the Wanderer** — [CelestialAmber/shiren](https://github.com/CelestialAmber/shiren) — *Disassembly. Inactive or archived.*
+- **Ogre Battle: The March of the Black Queen** — [hoyajavis/ogre-battle-pc](https://github.com/hoyajavis/ogre-battle-pc) — *Static recompilation.*
+- **Plok** — [Yoshifanatic1/Plok-Disassembly](https://github.com/Yoshifanatic1/Plok-Disassembly) — *Disassembly. Inactive or archived.*
+- **Puggsy (unreleased)** — [zestydevy/puggsy-disassembly](https://github.com/zestydevy/puggsy-disassembly) — *Disassembly. Inactive or archived.*
+- **Shin Megami Tensei** — [Chickenzes/smt-decomp](https://codeberg.org/Chickenzes/smt-decomp)
+- **Shin Megami Tensei J1.0** — [spannerisms/smt1dasm](https://github.com/spannerisms/smt1dasm)
+- **SimCity** — [Yoshifanatic1/SimCity-SNES-Disassembly](https://github.com/Yoshifanatic1/SimCity-SNES-Disassembly) — *Disassembly. Inactive or archived.*
+- **SimCity** — [Junior-Jones/SimCity-SNES-Static-Recomp](https://github.com/Junior-Jones/SimCity-SNES-Static-Recomp) — *Static recompilation.*
+- **The Simpsons: Bart's Nightmare** — [mpolizel/TSBNSNESRecomp](https://github.com/mpolizel/TSBNSNESRecomp) — *Static recompilation.*
+- **SNES and NES games (dizProjects)** — [bogaa/dizProjects](https://github.com/bogaa/dizProjects) — *Disassembly.*
+- **Soul Blazer** — [hellow554/RustyBlazer](https://github.com/hellow554/RustyBlazer)
+- **Star Fox** — [kandowontu2/starfox-enhanced](https://github.com/kandowontu2/starfox-enhanced)
+- **Star Fox (arwing)** — [carl0srmz/arwing](https://github.com/carl0srmz/arwing) — *Static recompilation.*
+- **Star Fox (SPC sound driver)** — [phonymike/starfox_spc_driver](https://github.com/phonymike/starfox_spc_driver) — *Disassembly.*
+- **Star Fox (StarFoxDisassembly)** — [SpyderTL/StarFoxDisassembly](https://github.com/SpyderTL/StarFoxDisassembly)
+- **Star Fox (starwing-3ds)** — [EstebanPdN/starwing-3ds](https://github.com/EstebanPdN/starwing-3ds) — *Port.*
+- **Star Fox 2 (arwing2)** — [carl0srmz/arwing2](https://github.com/carl0srmz/arwing2) — *Static recompilation.*
+- **Starfox Recomp** — [mstan/StarFoxSNESRecomp](https://github.com/mstan/StarFoxSNESRecomp)
+- **Strike Gunner S.T.G** — [SlippyGetBackHere/Strike-Gunner-STG-Recomp](https://github.com/SlippyGetBackHere/Strike-Gunner-STG-Recomp) — *Static recompilation.*
+- **Stunt Race FX** — [jeff-strutb/stuntracefx](https://github.com/jeff-strutb/stuntracefx)
+- **Super Bomberman** — [LIJI32/superbomberman](https://github.com/LIJI32/superbomberman)
+- **Super Bomberman (Recomp)** — [elliotttate/BombermanRecomp](https://github.com/elliotttate/BombermanRecomp)
+- **Super Bomberman 5** — [MauricioSuporte/SuperBomberman5SNESRecomp](https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp) — *Static recompilation.*
+- **Super Ghouls 'n Ghosts** — [thatkidluke/SuperGhoulsNGhostsSNESRecomp](https://github.com/thatkidluke/SuperGhoulsNGhostsSNESRecomp) — *Static recompilation.*
+- **Super Ghouls ‘n Ghosts** — [fredyeye/super-ghouls-n-ghosts-disassembly](https://github.com/fredyeye/super-ghouls-n-ghosts-disassembly)
+- **Super Mario All-Stars** — [Maseya/SMAS-Disassembly](https://github.com/Maseya/SMAS-Disassembly) — *Disassembly.*
+- **Super Mario All-Stars** — [TanookiStudios/SuperMarioAllStarsRecomp](https://github.com/TanookiStudios/SuperMarioAllStarsRecomp) — *Static recompilation.*
+- **Super Mario All-Stars (Darhkfox)** — [Darhkfox/SuperMarioAllStars](https://github.com/Darhkfox/SuperMarioAllStars) — *Port.*
+- **Super Mario Kart** — [jvipond/super_mario_kart_recompilation](https://github.com/jvipond/super_mario_kart_recompilation)
+- **Super Mario Kart (Super-Mario-Kart-Disassembly)** — [Yoshifanatic1/Super-Mario-Kart-Disassembly](https://github.com/Yoshifanatic1/Super-Mario-Kart-Disassembly) — *Disassembly. Inactive or archived.*
+- **Super Mario RPG** — [Yoshifanatic1/Super-Mario-RPG-Disassembly](https://github.com/Yoshifanatic1/Super-Mario-RPG-Disassembly)
+- **Super Mario RPG: Legend of the Seven Stars** — [mstan/SuperMarioRPGRecomp](https://github.com/mstan/SuperMarioRPGRecomp) — *Static recompilation.*
+- **Super Mario World** — [IsoFrieze/SMWDisX](https://github.com/IsoFrieze/SMWDisX)
+- **Super Mario World (Recomp)** — [mstan/SuperMarioWorldRecomp](https://github.com/mstan/SuperMarioWorldRecomp)
+- **Super Mario World (SMAS_Launcher)** — [stephini/SMAS_Launcher](https://github.com/stephini/SMAS_Launcher) — *Port. Inactive or archived.*
+- **Super Mario World (smw)** — [snesrev/smw](https://github.com/snesrev/smw)
+- **Super Mario World (SMW-SMAS-SMASW-Disassembly)** — [Yoshifanatic1/SMW-SMAS-SMASW-Disassembly](https://github.com/Yoshifanatic1/SMW-SMAS-SMASW-Disassembly) — *Disassembly. Inactive or archived.*
+- **Super Mario World (smw-src)** — [galaxyhaxz/smw-src](https://github.com/galaxyhaxz/smw-src) — *Disassembly. Inactive or archived.*
+- **Super Mario World (SMWDisC (All.log++))** — [gnaghi/SMWDisC](https://github.com/gnaghi/SMWDisC) — *Disassembly. Inactive or archived.*
+- **Super Mario World 2** — [brunovalads/yoshisisland-disassembly](https://github.com/brunovalads/yoshisisland-disassembly)
+- **Super Mario World 2: Yoshi's Island** — [ahoustonpsych/YoshiDis](https://github.com/ahoustonpsych/YoshiDis) — *Disassembly. Inactive or archived.*
+- **Super Mario World 2: Yoshi's Island (SMW2Recomp)** — [mpolizel/SMW2Recomp](https://github.com/mpolizel/SMW2Recomp) — *Static recompilation.*
+- **Super Mario World 2: Yoshi's Island (Yoshi-s-Island-Disassembly)** — [Yoshifanatic1/Yoshi-s-Island-Disassembly](https://github.com/Yoshifanatic1/Yoshi-s-Island-Disassembly) — *Disassembly. Inactive or archived.*
+- **Super Metroid** — [strager/supermetroid](https://github.com/strager/supermetroid)
+- **Super Metroid (Launcher)** — [RadzPrower/Super-Metroid-Launcher](https://github.com/RadzPrower/Super-Metroid-Launcher) — *Port.*
+- **Super Metroid (MrJackSpade)** — [MrJackSpade/SuperMetroidDecomp](https://github.com/MrJackSpade/SuperMetroidDecomp)
+- **Super Metroid (N64 port)** — [Tron-cell/SMetroid-N64-port](https://github.com/Tron-cell/SMetroid-N64-port) — *Port.*
+- **Super Metroid (Recomp)** — [mstan/SuperMetroidRecomp](https://github.com/mstan/SuperMetroidRecomp)
+- **Super Metroid (sm)** — [snesrev/sm](https://github.com/snesrev/sm)
+- **Super Metroid (sm-3ds)** — [CharlesAverill/sm-3ds](https://github.com/CharlesAverill/sm-3ds) — *Port.*
+- **Super Metroid (sm_disassembly)** — [InsaneFirebat/sm_disassembly](https://github.com/InsaneFirebat/sm_disassembly)
+- **Super Punch-Out!!** — [Yoshifanatic1/Super-Punch-Out-Disassembly](https://github.com/Yoshifanatic1/Super-Punch-Out-Disassembly)
+- **Teenage Mutant Ninja Turtles IV: Turtles in Time** — [Yoshifanatic1/TMNT-IV---Turtles-In-Time-SNES-Disassembly](https://github.com/Yoshifanatic1/TMNT-IV---Turtles-In-Time-SNES-Disassembly) — *Disassembly.*
+- **Tiny Toon Adventures: Buster Busts Loose! (Buster Busts Loose! (PC port))** — [Darhkfox/BusterBustsLoose](https://github.com/Darhkfox/BusterBustsLoose) — *Port.*
+- **Tokimeki Memorial: Forever With You** — [CelestialAmber/tokimemo](https://github.com/CelestialAmber/tokimemo)
+- **Top Gear** — [Junior-Jones/Top-Gear-SNES-Static-Recomp](https://github.com/Junior-Jones/Top-Gear-SNES-Static-Recomp) — *Static recompilation.*
+- **Uniracers (Recomp)** — [rac08241988/Uniracers-Recomp](https://github.com/rac08241988/Uniracers-Recomp) — *Static recompilation.*
+- **Uniracers (Redcomp Dream)** — [fselich/redcomp-dream](https://github.com/fselich/redcomp-dream) — *Static recompilation.*
+- **Urban Strike** — [rac08241988/UrbanStrike-Recomp](https://github.com/rac08241988/UrbanStrike-Recomp) — *Static recompilation.*
+- **Wario's Woods** — [Yoshifanatic1/Wario-s-Woods-SNES-Disassembly](https://github.com/Yoshifanatic1/Wario-s-Woods-SNES-Disassembly) — *Disassembly. Inactive or archived.*
+- **Wayne's World** — [rac08241988/WaynesWorld-Recomp](https://github.com/rac08241988/WaynesWorld-Recomp) — *Static recompilation.*
+- **Ys III: Wanderers from Ys** — [aitorcachero/Ys-III-Recomp](https://github.com/aitorcachero/Ys-III-Recomp) — *Static recompilation.*
+- **Zelda no Densetsu: Kamigami no Triforce** — [spannerisms/jpdasm](https://github.com/spannerisms/jpdasm)
+- **Zombies Ate My Neighbors (Zombies Ate My Neighbors PC Port)** — [moshferatu/zombies-ate-my-neighbors-pc-port](https://github.com/moshferatu/zombies-ate-my-neighbors-pc-port) — *Port.*
+
+---
+
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)

@@ -1,0 +1,398 @@
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
+
+# Nintendo 64
+
+> 📦 **388 projects**
+
+- **1080° Snowboarding** — [bigyoshi51/1080-decomp](https://github.com/bigyoshi51/1080-decomp)
+- **1080° Snowboarding** — [djsaunde/1080-decomp](https://github.com/djsaunde/1080-decomp)
+- **40 Winks (Dreamcompiled)** — [DreaXer/40WinksRecomp](https://github.com/DreaXer/40WinksRecomp) — *Static recompilation.*
+- **AeroGauge** — [LLONSIT/AeroGauge](https://github.com/LLONSIT/AeroGauge)
+- **AeroGauge (Recomp)** — [alondero/aerogauge-recomp](https://github.com/alondero/aerogauge-recomp)
+- **Aidyn Chronicles: The First Mage** — [blackgamma7/Aidyn](https://github.com/blackgamma7/Aidyn)
+- **Aidyn Chronicles: The First Mage** — [spitzdano/AidynReChronicled](https://github.com/spitzdano/AidynReChronicled) — *Static recompilation.*
+- **Animal Forest** — [zeldaret/af](https://github.com/zeldaret/af)
+- **Animal Forest (animal_forest_psp)** — [bruder-grimm/animal_forest_psp](https://github.com/bruder-grimm/animal_forest_psp) — *Port.*
+- **Animal Forest (doubutsu-no-mori)** — [BluRosie/doubutsu-no-mori](https://github.com/BluRosie/doubutsu-no-mori) — *Inactive or archived.*
+- **Automobili Lamborghini** — [alondero/automobililamborghini-recomp](https://github.com/alondero/automobililamborghini-recomp)
+- **Banjo-Kazooie** — [banjo.decomp/banjo-kazooie](https://gitlab.com/banjo.decomp/banjo-kazooie)
+- **Banjo-Kazooie (banjo-kazooie)** — [n64decomp/banjo-kazooie](https://github.com/n64decomp/banjo-kazooie)
+- **Banjo-Kazooie (Banjo: Recompiled [Android Port])** — [AurelioB/BanjoRecomp-Android](https://github.com/AurelioB/BanjoRecomp-Android)
+- **Banjo-Kazooie (BanjoRecomp)** — [BanjoRecomp/BanjoRecomp](https://github.com/BanjoRecomp/BanjoRecomp)
+- **Banjo-Kazooie (BearBirdPad)** — [chrissotraidis/bearbirdpad](https://github.com/chrissotraidis/bearbirdpad) — *Port.*
+- **Banjo-Kazooie (Lighthouse)** — [HarbourMasters/Lighthouse](https://github.com/HarbourMasters/Lighthouse)
+- **Banjo-Tooie** — [mr-wiseguy/banjo-tooie](https://github.com/mr-wiseguy/banjo-tooie)
+- **Banjo-Tooie** — [some-scurvy-dog/banjo-tooie-scurvy-dog-port](https://github.com/some-scurvy-dog/banjo-tooie-scurvy-dog-port) — *Port.*
+- **Banjo-Tooie** — [wedarobi/banjo2](https://github.com/wedarobi/banjo2) — *Inactive or archived.*
+- **Banjo-Tooie (Android)** — [Frostie77/Tooie-Recompiled](https://github.com/Frostie77/Tooie-Recompiled) — *Static recompilation.*
+- **Banjo-Tooie (Banjo-Tooie: Recompiled)** — [Vidanox/BanjoTooieRecompiled](https://github.com/Vidanox/BanjoTooieRecompiled) — *Static recompilation.*
+- **BattleTanx** — [melalawi/battletanx-decomp](https://github.com/melalawi/battletanx-decomp)
+- **BattleTanx** — [TheGh0stShip/BattleTanx](https://github.com/TheGh0stShip/BattleTanx)
+- **BattleTanx: Global Assault** — [TheGh0stShip/BattleTanx-Global-Assault](https://github.com/TheGh0stShip/BattleTanx-Global-Assault)
+- **BattleTanx: Global Assault (BTGARecomp)** — [wootbeer/btgarecomp](https://github.com/wootbeer/btgarecomp) — *Static recompilation.*
+- **BattleTanx: Global Assault (Native PC Port)** — [TheGh0stShip/BattleTanx-Global-Assault-PC-Port](https://github.com/TheGh0stShip/BattleTanx-Global-Assault-PC-Port) — *Port.*
+- **Battlezone: Rise of the Black Dogs (BZRecomp)** — [wootbeer/bzrecomp](https://github.com/wootbeer/bzrecomp) — *Static recompilation.*
+- **Beetle Adventure Racing (bar-recomp)** — [synamaxmusic/bar-recomp](https://github.com/synamaxmusic/bar-recomp) — *Static recompilation.*
+- **Beetle Adventure Racing (BeetleRecomp)** — [bryankruman/BeetleRecomp](https://github.com/bryankruman/BeetleRecomp) — *Static recompilation.*
+- **Beetle Adventure Racing!** — [synamaxmusic/bar-decomp](https://github.com/synamaxmusic/bar-decomp)
+- **Beetle Adventure Racing! (Recomp)** — [danielgomesvieira2000/beetle-adventure-racing-recomp](https://github.com/danielgomesvieira2000/beetle-adventure-racing-recomp)
+- **Blast Corps** — [retroplastic/blastcorps](https://github.com/retroplastic/blastcorps)
+- **Blast Corps** — [Doridian/DozerEncore](https://github.com/Doridian/DozerEncore)
+- **Blast Corps** — [SlaveOfIDO/blastcorps-recomp](https://github.com/SlaveOfIDO/blastcorps-recomp) — *Static recompilation.*
+- **Blast Corps (Android, BlastDroid)** — [Frostie77/BlastDroid](https://github.com/Frostie77/BlastDroid) — *Port.*
+- **Blast Corps (blastcorps)** — [SlaveOfIDO/blastcorps](https://github.com/SlaveOfIDO/blastcorps)
+- **Blast Corps (Power Dozer)** — [djultra64/Power-Dozer](https://github.com/djultra64/Power-Dozer) — *Static recompilation.*
+- **Body Harvest** — [jaytheham/body-harvest-decompilation](https://github.com/jaytheham/body-harvest-decompilation)
+- **Body Harvest** — [DeltaniumIndustries/BodyHarvestDecomp](https://github.com/DeltaniumIndustries/BodyHarvestDecomp) — *Inactive or archived.*
+- **Body Harvest (Adam's Ant Farm)** — [LunarLaurus/adams-ant-farm-recomp](https://github.com/LunarLaurus/adams-ant-farm-recomp) — *Native Windows and Linux port using N64Recomp.*
+- **Body Harvest (Recomp)** — [danielgomesvieira2000/body-harvest-recomp](https://github.com/danielgomesvieira2000/body-harvest-recomp)
+- **Bomberman 64** — [bomberhackers/bm64](https://github.com/bomberhackers/bm64)
+- **Bomberman 64** — [MarioMaster96/bomberman-64](https://github.com/MarioMaster96/bomberman-64) — *Inactive or archived.*
+- **Bomberman 64 (Android)** — [BoroGodo120/bm64-recomp-android](https://github.com/BoroGodo120/bm64-recomp-android) — *Static recompilation.*
+- **Bomberman 64 (Recomp)** — [RevoSucks/BM64Recomp](https://github.com/RevoSucks/BM64Recomp)
+- **Bomberman 64: The Second Attack!** — [bomberhackers/tsa](https://github.com/bomberhackers/tsa)
+- **Bomberman 64: The Second Attack!** — [bdragoncore/pommy-recomp](https://github.com/bdragoncore/pommy-recomp) — *Static recompilation.*
+- **Bomberman 64: The Second Attack! (bm64tsa)** — [Bomberhackers/bm64tsa](https://github.com/Bomberhackers/bm64tsa)
+- **Bomberman Hero** — [bomberhackers/bmhero](https://github.com/bomberhackers/bmhero)
+- **Bomberman Hero (Recomp)** — [RevoSucks/BMHeroRecomp](https://github.com/RevoSucks/BMHeroRecomp)
+- **Buck Bumble ( project-bumble)** — [riseio/project-bumble](https://github.com/riseio/project-bumble) — *Static recompilation.*
+- **Castlevania** — [k64ret/cv64](https://github.com/k64ret/cv64)
+- **Castlevania (overlays)** — [moisesPC/cv64_overlays_decomp](https://github.com/moisesPC/cv64_overlays_decomp) — *Inactive or archived.*
+- **Castlevania 64** — [blazkowolf/cv64](https://github.com/blazkowolf/cv64)
+- **Castlevania 64 (CV64-Recomp)** — [spacefarergames/CV64-Recomp](https://github.com/spacefarergames/CV64-Recomp) — *Static recompilation.*
+- **Castlevania 64 (Recomp)** — [RevoSucks/CV64Recomp](https://github.com/RevoSucks/CV64Recomp)
+- **Castlevania: Legacy of Darkness** — [fliperama86/cvlod_recomp](https://github.com/fliperama86/cvlod_recomp)
+- **Chameleon Twist** — [chameleontwistret/chameleontwistv1.0-jp](https://github.com/chameleontwistret/chameleontwistv1.0-jp)
+- **Chameleon Twist (Recomp)** — [Rainchus/ChameleonTwist1-JP-Recomp](https://github.com/Rainchus/ChameleonTwist1-JP-Recomp)
+- **Chameleon Twist 2** — [chameleontwistret/chameleontwist2v1.0-jp](https://github.com/chameleontwistret/chameleontwist2v1.0-jp)
+- **ClayFighter 63⅓ (ClayFighter64)** — [djultra64/ClayFighter64](https://github.com/djultra64/ClayFighter64) — *Port.*
+- **Conker's Bad Fur Day** — [mkst/conker](https://github.com/mkst/conker)
+- **Conker's Bad Fur Day** — [gipson-dev/64CBFD](https://github.com/gipson-dev/64CBFD)
+- **Conker's Bad Fur Day (Conker3DSRecomp)** — [Raihwy3/Conker3DSRecomp](https://github.com/Raihwy3/Conker3DSRecomp) — *Static recompilation port for Nintendo 3DS. Work in progress.*
+- **Conker's Bad Fur Day (conker64-recompiled)** — [Conker64Recomp/conker64-recompiled](https://github.com/Conker64Recomp/conker64-recompiled)
+- **Conker's Bad Fur Day (DevOldSchool)** — [DevOldSchool/conkers-bfd-decomp](https://github.com/DevOldSchool/conkers-bfd-decomp)
+- **Conker's Bad Fur Day (PS5)** — [Samclay8/CBFD-Recompiled-PS5](https://github.com/Samclay8/CBFD-Recompiled-PS5) — *Static recompilation.*
+- **Conker's Bad Fur Day (Recomp)** — [sciaschi/CBFD-Recompiled](https://github.com/sciaschi/CBFD-Recompiled)
+- **Conker's Bad Fur Day (sholdee)** — [sholdee/conker-decomp](https://github.com/sholdee/conker-decomp) — *Matching CPU-code decompilation for the US and EU releases and the October 2000 debug prototype.*
+- **Conker's Bad Fur Day (Switch)** — [DomazinUS/CBFD-Switch](https://github.com/DomazinUS/CBFD-Switch) — *Static recompilation.*
+- **Conker's Bad Fur Day Reloaded** — [DahSidiAbdallah/ConkerBFDReloaded](https://github.com/DahSidiAbdallah/ConkerBFDReloaded)
+- **Dark Rift** — [unnunu/darkrift](https://github.com/unnunu/darkrift)
+- **Destruction Derby 64** — [murkantor/Destruction-Decomp-64](https://github.com/murkantor/Destruction-Decomp-64)
+- **Diddy Kong Racing** — [davidsm64/diddy-kong-racing](https://github.com/davidsm64/diddy-kong-racing)
+- **Diddy Kong Racing** — [sp00nznet/diddykongracing](https://github.com/sp00nznet/diddykongracing) — *Static recompilation.*
+- **Diddy Kong Racing (BarrelPad)** — [chrissotraidis/barrelpad](https://github.com/chrissotraidis/barrelpad) — *Port.*
+- **Diddy Kong Racing (goldenballoon)** — [akratch/goldenballoon](https://github.com/akratch/goldenballoon)
+- **Diddy Kong Racing (Recomp)** — [ThatGuyMcd/DKR-R](https://github.com/ThatGuyMcd/DKR-R)
+- **Dinosaur Planet** — [zestydevy/dinosaur-planet](https://github.com/zestydevy/dinosaur-planet)
+- **Dinosaur Planet (dino-recomp)** — [Francessco121/dino-recomp](https://github.com/Francessco121/dino-recomp) — *Static recompilation.*
+- **Dinosaur Planet (DinoPad)** — [chrissotraidis/dinopad](https://github.com/chrissotraidis/dinopad) — *Port.*
+- **Dinosaur Planet (Recomp)** — [DinosaurPlanetRecomp/dino-recomp](https://github.com/DinosaurPlanetRecomp/dino-recomp)
+- **Donald Duck: Goin' Quackers (n64hub)** — [n64hub/donald-duck-goin-quackers-recomp](https://github.com/n64hub/donald-duck-goin-quackers-recomp) — *Static recompilation.*
+- **Donkey Kong 64** — [dk64_decomp/dk64](https://gitlab.com/dk64_decomp/dk64)
+- **Donkey Kong 64 (Android)** — [deivid22srk/dk64-recomp-android](https://github.com/deivid22srk/dk64-recomp-android) — *Port.*
+- **Donkey Kong 64 (BananaPad)** — [chrissotraidis/bananapad](https://github.com/chrissotraidis/bananapad) — *Port.*
+- **Donkey Kong 64 (Nintendo Switch)** — [Trinalord777/DK64Recomp-NX](https://github.com/Trinalord777/DK64Recomp-NX) — *Port.*
+- **Donkey Kong 64 (Recomp)** — [Rainchus/Donkey-Kong-64-Recompiled](https://github.com/Rainchus/Donkey-Kong-64-Recompiled)
+- **Doom 64** — [Erick194/DOOM64-RE](https://github.com/Erick194/DOOM64-RE)
+- **Doom 64 (doom64-dc)** — [jnmartin84/doom64-dc](https://github.com/jnmartin84/doom64-dc) — *Port.*
+- **Doraemon 3: Nobita no Machi SOS!** — [citrongames/Dora64-3](https://github.com/citrongames/Dora64-3) — *Static recompilation.*
+- **Doraemon: Nobita to Mittsu no Seireiseki** — [prakxo/doraemon1](https://github.com/prakxo/doraemon1)
+- **Doraemon: Nobita to Mittsu no Seireiseki (doraemon1)** — [adipocira/doraemon1](https://github.com/adipocira/doraemon1)
+- **Doraemon: Nobita to Mittsu no Seireiseki (Recomp)** — [citrongames/Dora64](https://github.com/citrongames/Dora64)
+- **Dr. Mario 64** — [angheloalf/drmario64](https://github.com/angheloalf/drmario64)
+- **Dr. Mario 64** — [AngheloAlf/drmario64_recomp](https://github.com/AngheloAlf/drmario64_recomp) — *Static recompilation. Inactive or archived.*
+- **Dr. Mario 64 (Recomp)** — [theboy181/drmario64_recomp_plus](https://github.com/theboy181/drmario64_recomp_plus)
+- **Duke Nukem 64** — [nblood/duke64-re](https://github.com/nblood/duke64-re)
+- **Duke Nukem Zero Hour** — [sonicdcer/DNZHRecomp](https://github.com/sonicdcer/DNZHRecomp)
+- **Duke Nukem: Zero Hour** — [gillou68310/dukenukemzerohour](https://github.com/gillou68310/dukenukemzerohour)
+- **Duke Nukem: Zero Hour (DukeNukemZeroHourPort (Gillou68310))** — [Gillou68310/DukeNukemZeroHourPort](https://github.com/Gillou68310/DukeNukemZeroHourPort) — *Port.*
+- **Earthworm Jim 3D (Recompiled)** — [Mistermat2/ewj3d-recomp](https://github.com/Mistermat2/ewj3d-recomp) — *Static recompilation of the US Nintendo 64 release for Android.*
+- **Evo's Space Adventures** — [mkst/esa](https://github.com/mkst/esa)
+- **Excitebike 64** — [chasmlol/excitebike64](https://github.com/chasmlol/excitebike64)
+- **Extreme-G** — [sp00nznet/extremeg](https://github.com/sp00nznet/extremeg) — *Static recompilation.*
+- **Extreme-G (xg1)** — [Tatsh/xg1](https://github.com/Tatsh/xg1) — *Source reconstruction of the first Extreme-G.*
+- **F-Zero X** — [inspectredc/fzerox](https://github.com/inspectredc/fzerox)
+- **F-Zero X (f-zerox)** — [BttrDrgn/f-zerox](https://github.com/BttrDrgn/f-zerox)
+- **F-Zero X (f0x)** — [chrissotraidis/f0x](https://github.com/chrissotraidis/f0x) — *Port.*
+- **F-Zero X (G-Diffuser)** — [Zorkats/G-Diffuser](https://github.com/Zorkats/G-Diffuser)
+- **F-Zero X (gdx-3ds)** — [cruxxxxxx/gdx-3ds](https://github.com/cruxxxxxx/gdx-3ds)
+- **F-Zero X (n64hub)** — [n64hub/f-zero-x-recomp](https://github.com/n64hub/f-zero-x-recomp) — *Static recompilation.*
+- **F-Zero X Expansion Kit** — [inspectredc/fzerox-expansion-kit](https://github.com/inspectredc/fzerox-expansion-kit) — *64DD expansion for F-Zero X.*
+- **Flying Dragon (KristopherTadlock)** — [KristopherTadlock/flying-dragon-decomp](https://github.com/KristopherTadlock/flying-dragon-decomp) — *Matching decompilation of the US release.*
+- **Fushigi no Dungeon: Fūrai no Shiren 2 — Oni Shūrai! Shiren-jō!** — [mschienbein/shiren2-decomp](https://github.com/mschienbein/shiren2-decomp)
+- **Gauntlet Legends** — [drahsid/gauntlet-legends](https://github.com/drahsid/gauntlet-legends)
+- **Gex 64: Enter the Gecko** — [matbourgon/gex64decomp](https://github.com/matbourgon/gex64decomp)
+- **Glover** — [rainchus/glover](https://github.com/rainchus/glover)
+- **Glover (glover-decomp)** — [bigyoshi51/glover-decomp](https://github.com/bigyoshi51/glover-decomp)
+- **Glover (Recomp)** — [ThatGuyMcd/Glover-R](https://github.com/ThatGuyMcd/Glover-R)
+- **Goemon's Great Adventure** — [PandaPandel/Goemons-Great-Adventure-Decomp](https://github.com/PandaPandel/Goemons-Great-Adventure-Decomp)
+- **Goemon's Great Adventure (GGARecomp)** — [DreaXer/GGARecomp](https://github.com/DreaXer/GGARecomp) — *Static recompilation.*
+- **GoldenEye 007** — [kholdfuzion/goldeneye_src](https://gitlab.com/kholdfuzion/goldeneye_src)
+- **GoldenEye 007** — [chrissotraidis/goldenpad](https://github.com/chrissotraidis/goldenpad) — *Port.*
+- **GoldenEye 007 (007)** — [n64decomp/007](https://github.com/n64decomp/007)
+- **GoldenEye 007 (goldeneye-metal)** — [ysrdevs/goldeneye-metal](https://github.com/ysrdevs/goldeneye-metal) — *Static recompilation.*
+- **GoldenEye 007 (GoldenEye-Recomp-Server (online play for GoldenEye recomp))** — [SunJaycy/GoldenEye-Recomp-Server](https://github.com/SunJaycy/GoldenEye-Recomp-Server) — *Static recompilation.*
+- **GoldenEye 007 (GoldenRecomp)** — [kholdfuzion/GoldenRecomp](https://github.com/kholdfuzion/GoldenRecomp)
+- **GoldenEye 007 (mgb64)** — [akratch/mgb64](https://github.com/akratch/mgb64) — *Port. Inactive or archived.*
+- **GoldenEye 007 (Project Midas)** — [murkantor/Project-Midas](https://github.com/murkantor/Project-Midas)
+- **GoldenEye 007 (Recomp)** — [cblock85/GoldenEye64Recomp](https://github.com/cblock85/GoldenEye64Recomp)
+- **GoldenEye PC Port** — [jkdansereau/goldeneye-pc-port](https://github.com/jkdansereau/goldeneye-pc-port) — *Port.*
+- **Harvest Moon 64** — [harvestwhisperer/hm64-decomp](https://github.com/harvestwhisperer/hm64-decomp)
+- **Harvest Moon 64** — [ai-tdd-labs/harvest-moon-64-recompiled](https://github.com/ai-tdd-labs/harvest-moon-64-recompiled) — *Static recompilation.*
+- **Harvest Moon 64** — [Rainchus/HarvestMoon64-Recomp](https://github.com/Rainchus/HarvestMoon64-Recomp) — *Static recompilation.*
+- **Harvest Moon 64 (Recomp)** — [HarvestMoon64Recomp/HarvestMoon64Recomp](https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp)
+- **Hey You, Pikachu!** — [farisawan-2000/hey_you_pikachu](https://github.com/farisawan-2000/hey_you_pikachu) — *Inactive or archived.*
+- **Hot Wheels Turbo Racing** — [orymizak/hwtr-decomp](https://github.com/orymizak/hwtr-decomp)
+- **Hybrid Heaven** — [southcitycapture/hybridheaven-decomp](https://github.com/southcitycapture/hybridheaven-decomp)
+- **Hybrid Heaven** — [danielgomesvieira2000/hybrid-heaven-recomp](https://github.com/danielgomesvieira2000/hybrid-heaven-recomp) — *Static recompilation.*
+- **Hybrid Heaven** — [ogdanimal/HybridHeaven-Recomp](https://github.com/ogdanimal/HybridHeaven-Recomp) — *Static recompilation.*
+- **Hybrid Heaven (Recomp)** — [hunkstalker/hybrid-heaven-recomp](https://github.com/hunkstalker/hybrid-heaven-recomp) — *Static recompilation.*
+- **International Superstar Soccer 2000** — [djultra64/ISS2000](https://github.com/djultra64/ISS2000) — *Static recompilation.*
+- **Jet Force Gemini** — [ryan-myers/jet-force-gemini](https://github.com/ryan-myers/jet-force-gemini)
+- **Jet Force Gemini** — [VibinToast/JetForceGemini-Recomp](https://github.com/VibinToast/JetForceGemini-Recomp) — *Static recompilation.*
+- **Jet Force Gemini** — [TK22-26/JetForceGemini-Recomp](https://github.com/TK22-26/JetForceGemini-Recomp) — *Static recompilation.*
+- **Jet Force Gemini** — [riseio/Jet-Force-Capricorn](https://github.com/riseio/Jet-Force-Capricorn) — *Static recompilation.*
+- **Jet Force Gemini (VibinToast)** — [VibinToast/JetForceGemini-Recompiled](https://github.com/VibinToast/JetForceGemini-Recompiled) — *Static recompilation.*
+- **Killer Instinct Gold (kigold-recomp)** — [geno55/kigold-recomp](https://github.com/geno55/kigold-recomp) — *Static recompilation.*
+- **Kirby 64: The Crystal Shards** — [kirby64ret/kirby64](https://github.com/kirby64ret/kirby64)
+- **Kirby 64: The Crystal Shards (HALBERD)** — [JR3DFUL/HALBERD](https://github.com/JR3DFUL/HALBERD) — *Port.*
+- **Kirby and the Crystal Shards** — [Kirby64Ret/Kirby64Recomp](https://github.com/Kirby64Ret/Kirby64Recomp)
+- **Knife Edge - Nose Gunner** — [disi33/KE-NG_Reversing](https://github.com/disi33/KE-NG_Reversing)
+- **The Legend of Zelda: Majora's Mask** — [zeldaret/mm](https://github.com/zeldaret/mm)
+- **The Legend of Zelda: Majora's Mask (2 Ship 2 Harkinian, PS4)** — [alechurri/2ship2harkinian-ps4](https://github.com/alechurri/2ship2harkinian-ps4) — *Port.*
+- **The Legend of Zelda: Majora's Mask (MaskPad)** — [chrissotraidis/maskpad](https://github.com/chrissotraidis/maskpad) — *Port.*
+- **The Legend of Zelda: Majora's Mask (MMRecompRando)** — [RecompRando/MMRecompRando](https://github.com/RecompRando/MMRecompRando) — *Static recompilation.*
+- **The Legend of Zelda: Majora's Mask (n64decomp)** — [n64decomp/majora](https://github.com/n64decomp/majora) — *Inactive or archived.*
+- **The Legend of Zelda: Majora's Mask (Native Port)** — [Zelda64Recomp/Zelda64Recomp](https://github.com/Zelda64Recomp/Zelda64Recomp)
+- **The Legend of Zelda: Majora's Mask (Zelda64 Recompiled [Android])** — [linkzenic/Zelda64Recomp-Android](https://github.com/linkzenic/Zelda64Recomp-Android) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time** — [zeldaret/oot](https://github.com/zeldaret/oot)
+- **The Legend of Zelda: Ocarina of Time** — [blawar/ooot](https://github.com/blawar/ooot) — *Port. Inactive or archived.*
+- **The Legend of Zelda: Ocarina of Time** — [camthesaxman/zelda_oot](https://github.com/camthesaxman/zelda_oot) — *Disassembly. Inactive or archived.*
+- **The Legend of Zelda: Ocarina of Time (HackerOoT)** — [HackerN64/HackerOoT](https://github.com/HackerN64/HackerOoT)
+- **The Legend of Zelda: Ocarina of Time (HarkinianPad)** — [chrissotraidis/harkinianpad](https://github.com/chrissotraidis/harkinianpad) — *Port.*
+- **The Legend of Zelda: Ocarina of Time (jaigner-hub)** — [jaigner-hub/ocarina-of-time-recomp](https://github.com/jaigner-hub/ocarina-of-time-recomp) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (n64dd file)** — [Decompollaborate/n64dd](https://github.com/Decompollaborate/n64dd) — *Inactive or archived.*
+- **The Legend of Zelda: Ocarina of Time (NTSC 1.0)** — [shawlucas/oot_src_1.0](https://github.com/shawlucas/oot_src_1.0) — *Disassembly. Inactive or archived.*
+- **The Legend of Zelda: Ocarina of Time (oot-dc)** — [jnmartin84/oot-dc](https://github.com/jnmartin84/oot-dc)
+- **The Legend of Zelda: Ocarina of Time (oot-PSP)** — [z2442/oot-PSP](https://github.com/z2442/oot-PSP) — *Port.*
+- **The Legend of Zelda: Ocarina of Time (oot-recompiled)** — [JonB-Dev/oot-recompiled](https://github.com/JonB-Dev/oot-recompiled) — *Static recompilation.*
+- **The Legend of Zelda: Ocarina of Time (PS3, Ship of Gadeguion)** — [Gadega/ship-of-gadeguion](https://github.com/Gadega/ship-of-gadeguion) — *Port.*
+- **The Legend of Zelda: Ocarina of Time (Ship of Harkinian, Android and iOS)** — [linkzenic/Shipwright-Ports](https://github.com/linkzenic/Shipwright-Ports) — *Port.*
+- **The Legend of Zelda: Ocarina of Time (Switch 2, TOoT-R)** — [Unkn0wnAli4n/TOoT-R](https://github.com/Unkn0wnAli4n/TOoT-R) — *Port.*
+- **The Legend of Zelda: Ocarina of Time (vc64-decomp)** — [nim-ka/vc64-decomp](https://github.com/nim-ka/vc64-decomp) — *Disassembly. Inactive or archived.*
+- **The Legend of Zelda: Ocarina of Time 1.0** — [Roman971/oot-disassembly](https://github.com/Roman971/oot-disassembly) — *Disassembly. Inactive or archived.*
+- **The Legend of Zelda: Ocarina of Time Master Quest (debug)** — [n64decomp/oot](https://github.com/n64decomp/oot) — *Inactive or archived.*
+- **The Legend of Zelda: Ocarina of Time Master Quest (debug)** — [camthesaxman/zelda_ocarina_mq_debug](https://github.com/camthesaxman/zelda_ocarina_mq_debug) — *Disassembly. Inactive or archived.*
+- **Mabecs International Superstar Soccer 2000** — [Mabec-games/iss2000-recomp](https://github.com/Mabec-games/iss2000-recomp) — *Static recompilation.*
+- **Magical Tetris Challenge (MagicalBlocks)** — [rac08241988/MagicalBlocks](https://github.com/rac08241988/MagicalBlocks) — *Static recompilation.*
+- **Mario Artist: Paint Studio** — [LuigiBlood/paintstudio_decomp](https://github.com/LuigiBlood/paintstudio_decomp)
+- **Mario Artist: Paint Studio** — [zestydevy/paint-studio](https://github.com/zestydevy/paint-studio) — *Inactive or archived.*
+- **Mario Golf** — [monde-lointain/mariogolf64](https://github.com/monde-lointain/mariogolf64)
+- **Mario Golf (Recomp)** — [Rainchus/MarioGolf64](https://github.com/Rainchus/MarioGolf64)
+- **Mario Kart 64** — [n64decomp/mk64](https://github.com/n64decomp/mk64) · [HarbourMasters/SpaghettiKart](https://github.com/HarbourMasters/SpaghettiKart)
+- **Mario Kart 64** — [sonicdcer/MarioKart64Recomp](https://github.com/sonicdcer/MarioKart64Recomp) — *Static recompilation.*
+- **Mario Kart 64** — [RenaKunisaki/mariokart64](https://github.com/RenaKunisaki/mariokart64) — *Disassembly. Inactive or archived.*
+- **Mario Kart 64 (early disassembly)** — [RevoSucks/mk64_old](https://github.com/RevoSucks/mk64_old) — *Disassembly.*
+- **Mario Kart 64 (mario-kart-64-3ds)** — [EstebanPdN/mario-kart-64-3ds](https://github.com/EstebanPdN/mario-kart-64-3ds)
+- **Mario Kart 64 (Mario-Kart-64-X)** — [Team-Resurgent/Mario-Kart-64-X](https://github.com/Team-Resurgent/Mario-Kart-64-X) — *Port.*
+- **Mario Kart 64 (mk64-dc)** — [jnmartin84/mk64-dc](https://github.com/jnmartin84/mk64-dc)
+- **Mario Kart 64 (MK64Recomp)** — [arefdsg/MK64Recomp](https://github.com/arefdsg/MK64Recomp) — *Static recompilation.*
+- **Mario Kart 64 (PS3)** — [stingziz0u/mk64-ps3](https://github.com/stingziz0u/mk64-ps3) — *Port.*
+- **Mario Kart 64 (PSP)** — [beckerd/psp_mk64_portable](https://github.com/beckerd/psp_mk64_portable) — *Port.*
+- **Mario Kart 64 (SpaghettiKart [Android Port])** — [izzy2lost/SpaghettiKart](https://github.com/izzy2lost/SpaghettiKart) — *Port.*
+- **Mario Kart 64 (SpaghettiPad)** — [chrissotraidis/spaghettipad](https://github.com/chrissotraidis/spaghettipad) — *Port.*
+- **Mario Party (n64hub)** — [n64hub/mario-party-recomp](https://github.com/n64hub/mario-party-recomp) — *Static recompilation.*
+- **Mario Party 1** — [mariopartyrd/marioparty](https://github.com/mariopartyrd/marioparty)
+- **Mario Party 2** — [mariopartyrd/marioparty2](https://github.com/mariopartyrd/marioparty2)
+- **Mario Party 2** — [ajcohn716/mp2Recomp](https://github.com/ajcohn716/mp2Recomp) — *Static recompilation.*
+- **Mario Party 2 (n64hub)** — [n64hub/mario-party-2-recomp](https://github.com/n64hub/mario-party-2-recomp) — *Static recompilation.*
+- **Mario Party 3** — [mariopartyrd/marioparty3](https://github.com/mariopartyrd/marioparty3)
+- **Mario Party 3** — [PartyPlanner64/mp3](https://github.com/PartyPlanner64/mp3) — *Inactive or archived.*
+- **Mario Party 3 (decomp)** — [ChanceTimeGame/marioparty3](https://github.com/ChanceTimeGame/marioparty3)
+- **Mario Party 3 (n64hub)** — [n64hub/mario-party-3-recomp](https://github.com/n64hub/mario-party-3-recomp) — *Static recompilation.*
+- **Mario Party 3 (Recomp)** — [Rainchus/MarioParty3-Recomp](https://github.com/Rainchus/MarioParty3-Recomp)
+- **Mario Tennis** — [dellm-79/mariotennisn64](https://github.com/dellm-79/mariotennisn64)
+- **Mario Tennis** — [Ieatzcrayonz/MarioTennisRecomp](https://github.com/Ieatzcrayonz/MarioTennisRecomp) — *Static recompilation.*
+- **Mega Man 64** — [MegaMan64Recomp/MegaMan64Recompiled](https://github.com/MegaMan64Recomp/MegaMan64Recompiled)
+- **Mega Man 64** — [MegaMan64Recomp/MegaMan64Decomp](https://github.com/MegaMan64Recomp/MegaMan64Decomp)
+- **Mega Man 64 (mobile)** — [DevZer0D4Y/MegaMan64Recompiled-Mobile](https://github.com/DevZer0D4Y/MegaMan64Recompiled-Mobile) — *Port.*
+- **Mischief Makers** — [drahsid/mischief-makers](https://github.com/drahsid/mischief-makers)
+- **Mischief Makers (Recomp)** — [ThiagoLira/trouble-makers-pc-recomp](https://github.com/ThiagoLira/trouble-makers-pc-recomp)
+- **Mortal Kombat Trilogy** — [cultofblue/MKTrilogyN64Recomp](https://github.com/cultofblue/MKTrilogyN64Recomp) — *Static recompilation.*
+- **Mystical Ninja Starring Goemon** — [ogdanimal/Goemon64Recomp-Android](https://github.com/ogdanimal/Goemon64Recomp-Android) — *Static recompilation.*
+- **Mystical Ninja Starring Goemon (mnsg)** — [klorfmorf/mnsg](https://github.com/klorfmorf/mnsg)
+- **Mystical Ninja Starring Goemon (Recomp)** — [klorfmorf/Goemon64Recomp](https://github.com/klorfmorf/Goemon64Recomp)
+- **N64 Classic: Rush 2** — [bryantmh/rush2recompiled](https://github.com/bryantmh/rush2recompiled)
+- **N64 games for Miyoo Mini (miyoo64)** — [mr-finster/miyoo64](https://github.com/mr-finster/miyoo64) — *Port.*
+- **Nagano Winter Olympics '98** — [TheGh0stShip/Nagano-Winter-Olympics-98-N64](https://github.com/TheGh0stShip/Nagano-Winter-Olympics-98-N64)
+- **NBA Hangtime** — [8bitninja64/HangtimeRecomp](https://github.com/8bitninja64/HangtimeRecomp) — *Static recompilation.*
+- **Neon Genesis Evangelion** — [evaa-01/adam](https://github.com/evaa-01/adam) — *Static recompilation.*
+- **Neon Genesis Evangelion 64** — [farisawan-2000/evangelion](https://github.com/farisawan-2000/evangelion)
+- **The New Tetris** — [kiritodv/tnt](https://github.com/kiritodv/tnt)
+- **The New Tetris** — [chris-gilmore/tnt-splat](https://github.com/chris-gilmore/tnt-splat)
+- **Ogre Battle 64: Person of Lordly Caliber** — [lfarroco/ogre-battle-64-recomp](https://github.com/lfarroco/ogre-battle-64-recomp)
+- **Onegai Monsters** — [ryan-myers/onegaimonsters](https://github.com/ryan-myers/onegaimonsters)
+- **Paper Mario** — [pmret/papermario](https://github.com/pmret/papermario)
+- **Paper Mario** — [SecondaryLifer/StarHaven](https://github.com/SecondaryLifer/StarHaven)
+- **Paper Mario** — [SMCGames/Paper-Mario-ReCut](https://github.com/SMCGames/Paper-Mario-ReCut) — *Port.*
+- **Paper Mario ( pmvita)** — [versacepapermario/papermario-pc-upload](https://github.com/versacepapermario/papermario-pc-upload) — *Port.*
+- **Paper Mario (n64hub)** — [n64hub/paper-mario-recomp](https://github.com/n64hub/paper-mario-recomp) — *Static recompilation.*
+- **Paper Mario (PaperBoat, Android)** — [JayElDragon/Paper-Boat-Android-Port](https://github.com/JayElDragon/Paper-Boat-Android-Port) — *Port.*
+- **Paper Mario (papermario-dx (engine fork))** — [bates64/papermario-dx](https://github.com/bates64/papermario-dx)
+- **Paper Mario (PaperMarioDecompilation)** — [RetroReversing/PaperMarioDecompilation](https://github.com/RetroReversing/PaperMarioDecompilation) — *Inactive or archived.*
+- **Paper Mario (PaperPad)** — [chrissotraidis/paperpad](https://github.com/chrissotraidis/paperpad) — *Port.*
+- **Paper Mario (Recomp)** — [lucyawrey/Paper_Mario_64_Recomp](https://github.com/lucyawrey/Paper_Mario_64_Recomp)
+- **Paper Mario (ReCut)** — [SMCGames/Paper-Mario-ReCut-Deprecated](https://github.com/SMCGames/Paper-Mario-ReCut-Deprecated) — *Port.*
+- **Paper Mario 64 (PaperBoat)** — [HarbourMasters/PaperBoat](https://github.com/HarbourMasters/PaperBoat)
+- **Paperboy** ✦ — [marijnvdwerf/paperboy-n64](https://github.com/marijnvdwerf/paperboy-n64)
+- **Perfect Dark** — [ryandwyer/perfect-dark](https://gitlab.com/ryandwyer/perfect-dark)
+- **Perfect Dark** — [perfect-dark-pc-port/perfect_dark](https://github.com/perfect-dark-pc-port/perfect_dark) — *Port.*
+- **Perfect Dark (Android)** — [Mr4xd3mn/perfect-dark-android](https://github.com/Mr4xd3mn/perfect-dark-android) — *Port.*
+- **Perfect Dark (Dab's Mod)** — [DabDavis/perfect-dark-dabs-mod](https://github.com/DabDavis/perfect-dark-dabs-mod)
+- **Perfect Dark (n64hub)** — [n64hub/perfect-dark-recomp](https://github.com/n64hub/perfect-dark-recomp) — *Static recompilation.*
+- **Perfect Dark (PC port)** — [fgsfdsfgs/perfect_dark](https://github.com/fgsfdsfgs/perfect_dark) — *Port.*
+- **Perfect Dark (Perfect Dark Port [Android])** — [izzy2lost/perfect_dark](https://github.com/izzy2lost/perfect_dark) — *Port.*
+- **Perfect Dark (perfect_dark)** — [n64decomp/perfect_dark](https://github.com/n64decomp/perfect_dark)
+- **Pilotwings 64** ✦ — [NoahVl/Birdman64](https://github.com/NoahVl/Birdman64) — *Native PC port. Bring your own ROM.*
+- **Pilotwings 64** — [n64decomp/pw64](https://github.com/n64decomp/pw64)
+- **Pilotwings 64 (Pilotwings64Decomp)** — [gcsmith/Pilotwings64Decomp](https://github.com/gcsmith/Pilotwings64Decomp)
+- **Pilotwings 64 (Pilotwings64Recomp)** — [gcsmith/Pilotwings64Recomp](https://github.com/gcsmith/Pilotwings64Recomp)
+- **Pilotwings 64 (Recomp)** — [danielgomesvieira2000/pilotwings-64-recomp](https://github.com/danielgomesvieira2000/pilotwings-64-recomp)
+- **Pokemon Puzzle League** — [angheloalf/puzzleleague64](https://github.com/angheloalf/puzzleleague64)
+- **Pokemon Snap** — [ethteck/pokemonsnap](https://github.com/ethteck/pokemonsnap)
+- **Pokemon Snap (Recomp)** — [dreamsailing59-ops/Snapshot](https://github.com/dreamsailing59-ops/Snapshot)
+- **Pokemon Stadium 1** — [pret/pokestadium](https://github.com/pret/pokestadium)
+- **Pokemon Stadium 2** — [pret/pokestadiumgs](https://github.com/pret/pokestadiumgs)
+- **Pokémon Puzzle League** — [AngheloAlf/puzzleleague64_recomp](https://github.com/AngheloAlf/puzzleleague64_recomp) — *Static recompilation. Inactive or archived.*
+- **Pokémon Snap** — [chrissotraidis/snappad](https://github.com/chrissotraidis/snappad)
+- **Pokémon Snap (3DS)** — [xXDankeyKongXx/psnap-3ds](https://github.com/xXDankeyKongXx/psnap-3ds) — *Static recompilation.*
+- **Pokémon Snap (Recomp)** — [JackandBeans/Snap64Recomp](https://github.com/JackandBeans/Snap64Recomp)
+- **Pokémon Stadium** — [chrissotraidis/annepad](https://github.com/chrissotraidis/annepad)
+- **Pokémon Stadium (Kyujo)** — [clearmoon247/Kyujo](https://github.com/clearmoon247/Kyujo) — *Static recompilation.*
+- **Pokémon Stadium (pokemonstadium)** — [ethteck/pokemonstadium](https://github.com/ethteck/pokemonstadium)
+- **Pokémon Stadium (Recomp)** — [mstan/PokemonStadiumRecomp](https://github.com/mstan/PokemonStadiumRecomp)
+- **Quest 64** — [rainchus/quest64-decomp](https://github.com/rainchus/quest64-decomp)
+- **Quest 64** — [Mallos31/Quest](https://github.com/Mallos31/Quest) — *Inactive or archived.*
+- **Quest 64 (KristopherTadlock)** — [KristopherTadlock/quest64-decomp](https://github.com/KristopherTadlock/quest64-decomp) — *Matching decompilation in progress.*
+- **Quest 64 (Quest 64 Tale: Recompiled)** — [boricuapab/quest64tale-recompiled](https://github.com/boricuapab/quest64tale-recompiled) — *Static recompilation.*
+- **Quest 64 (Recomp)** — [Rainchus/Quest64-Recomp](https://github.com/Rainchus/Quest64-Recomp)
+- **Rampage: World Tour / Rampage 2** — [sp00nznet/Rampage](https://github.com/sp00nznet/Rampage) — *Static recompilation.*
+- **Rayman 2: The Great Escape (n64hub)** — [n64hub/rayman-2-recomp](https://github.com/n64hub/rayman-2-recomp) — *Static recompilation.*
+- **Resident Evil 2 (PandaPandel)** — [PandaPandel/Resident-Evil-2-N64-Decomp](https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp) — *Matching decompilation of the US Nintendo 64 release.*
+- **Ridge Racer 64** — [jvicu2001/rr64-decomp](https://github.com/jvicu2001/rr64-decomp)
+- **Road Rash 64** — [linkssy2/RoadRash64Recompiled](https://github.com/linkssy2/RoadRash64Recompiled)
+- **Rocket: Robot on Wheels** — [RocketRet/Rocket-Robot-On-Wheels](https://github.com/RocketRet/Rocket-Robot-On-Wheels)
+- **Rocket: Robot on Wheels (Recomp)** — [ThatGuyMcd/Rocket-R](https://github.com/ThatGuyMcd/Rocket-R)
+- **San Francisco Rush 2 (rush)** — [Carasas/rush](https://github.com/Carasas/rush) — *Static recompilation.*
+- **San Francisco Rush 2049** ✦ — [cabi24/SFRush2049-decomp](https://github.com/cabi24/SFRush2049-decomp)
+- **Rugrats: Scavenger Hunt** — [TheGh0stShip/Rugrats-Scavenger-Hunt](https://github.com/TheGh0stShip/Rugrats-Scavenger-Hunt) — *Complete matching decompilation ([progress](https://bytematch.dev/TheGh0stShip/Rugrats-Scavenger-Hunt)).*
+- **San Francisco Rush 2049** — [amazingalek/rush-2049-recomp](https://github.com/amazingalek/rush-2049-recomp) — *Static recompilation.*
+- **San Francisco Rush 2049** — [n64hub/rush-2049-recomp](https://github.com/n64hub/rush-2049-recomp) — *Static recompilation.*
+- **San Francisco Rush: Extreme Racing** — [sp00nznet/sfrush](https://github.com/sp00nznet/sfrush) — *Static recompilation.*
+- **Shadowgate 64** — [rainchus/shadowgate64](https://github.com/rainchus/shadowgate64)
+- **Sin and Punishment** — [wootbeer/snprecomp](https://github.com/wootbeer/snprecomp) — *Static recompilation.*
+- **Sin and Punishment (sin-punishment-recompiled)** — [maximilianoide/sin-punishment-recompiled](https://github.com/maximilianoide/sin-punishment-recompiled) — *Static recompilation.*
+- **Snowboard Kids** — [sonicdcer/sk](https://github.com/sonicdcer/sk)
+- **Snowboard Kids** — [tenry92/sbk-decomp](https://github.com/tenry92/sbk-decomp) — *Inactive or archived.*
+- **Snowboard Kids (Snowboard Kids: Recompiled)** — [cdlewis/snowboardkids-recomp](https://github.com/cdlewis/snowboardkids-recomp) — *Static recompilation.*
+- **Snowboard Kids (snowboardkids-decomp)** — [cdlewis/snowboardkids-decomp](https://github.com/cdlewis/snowboardkids-decomp)
+- **Snowboard Kids 2** — [cdlewis/snowboardkids2-decomp](https://github.com/cdlewis/snowboardkids2-decomp)
+- **Snowboard Kids 2 (Recomp)** — [cdlewis/snowboardkids2-recomp](https://github.com/cdlewis/snowboardkids2-recomp)
+- **South Park (South Park: Recompiled)** — [marikkaratist/SouthParkRecomp](https://github.com/marikkaratist/SouthParkRecomp) — *Static recompilation.*
+- **Space Station Silicon Valley** — [mkst/sssv](https://github.com/mkst/sssv)
+- **Space Station Silicon Valley (Recomp)** — [Cellenseres/SSSV_Recomp](https://github.com/Cellenseres/SSSV_Recomp)
+- **Star Fox 64** — [sonicdcer/sf64](https://github.com/sonicdcer/sf64)
+- **Star Fox 64 (Recomp)** — [sonicdcer/Starfox64Recomp](https://github.com/sonicdcer/Starfox64Recomp)
+- **Star Fox 64 (sf64-dc)** — [jnmartin84/sf64-dc](https://github.com/jnmartin84/sf64-dc)
+- **Star Fox 64 (Star-Fox-64-X)** — [Team-Resurgent/Star-Fox-64-X](https://github.com/Team-Resurgent/Star-Fox-64-X) — *Port.*
+- **Star Fox 64 (Starship [Android Port])** — [izzy2lost/Starship](https://github.com/izzy2lost/Starship) — *Port.*
+- **Star Fox 64 (Starship)** — [HarbourMasters/Starship](https://github.com/HarbourMasters/Starship)
+- **Star Fox 64 (StarshipPad)** — [chrissotraidis/starshippad](https://github.com/chrissotraidis/starshippad) — *Port.*
+- **Star Wars Episode I: Racer** — [sp00nznet/racer](https://github.com/sp00nznet/racer) — *Static recompilation.*
+- **Star Wars: Rogue Squadron** — [Tmcg2/rogue_squadron64](https://github.com/Tmcg2/rogue_squadron64)
+- **Star Wars: Rogue Squadron** — [MikeSemicolonD/RogueSquadron64Recomp](https://github.com/MikeSemicolonD/RogueSquadron64Recomp) — *Static recompilation.*
+- **Star Wars: Shadows of the Empire** — [eltalelibrarian/sote](https://github.com/eltalelibrarian/sote)
+- **Star Wars: Shadows of the Empire** — [nicholasob/sote-pal](https://github.com/nicholasob/sote-pal) — *Matching decompilation of the European release.*
+- **Star Wars: Shadows of the Empire (Recomp)** — [GTTeancum/SotE-Recomp](https://github.com/GTTeancum/SotE-Recomp)
+- **StarCraft 64** — [n0madic/StarCraft64-recomp](https://github.com/n0madic/StarCraft64-recomp) — *Static recompilation.*
+- **Super Mario 64** — [n64decomp/sm64](https://github.com/n64decomp/sm64)
+- **Super Mario 64** — [sm64pc/sm64ex](https://github.com/sm64pc/sm64ex) — *Port.*
+- **Super Mario 64** — [sm64-port/sm64-port](https://github.com/sm64-port/sm64-port) — *Port.*
+- **Super Mario 64 (Ghostship)** — [HarbourMasters/Ghostship](https://github.com/HarbourMasters/Ghostship) — *Port.*
+- **Super Mario 64 (HackerSM64)** — [HackerN64/HackerSM64](https://github.com/HackerN64/HackerSM64)
+- **Super Mario 64 (libsm64-godot)** — [Brawmario/libsm64-godot](https://github.com/Brawmario/libsm64-godot) — *Port.*
+- **Super Mario 64 (libsm64-rust)** — [nickmass/libsm64-rust](https://github.com/nickmass/libsm64-rust) — *Port.*
+- **Super Mario 64 (libsm64-sharp)** — [MeltyPlayer/libsm64-sharp](https://github.com/MeltyPlayer/libsm64-sharp) — *Port.*
+- **Super Mario 64 (libsm64-unity)** — [libsm64/libsm64-unity](https://github.com/libsm64/libsm64-unity) — *Port. Inactive or archived.*
+- **Super Mario 64 (n64hub)** — [n64hub/super-mario-64-recomp](https://github.com/n64hub/super-mario-64-recomp) — *Static recompilation.*
+- **Super Mario 64 (NumWorks)** — [Mason363/NumWorks-Super-Mario-64](https://github.com/Mason363/NumWorks-Super-Mario-64) — *Port.*
+- **Super Mario 64 (PS5)** — [griches/PS5_Ghostship](https://github.com/griches/PS5_Ghostship) — *Port.*
+- **Super Mario 64 (SM64 Plus)** — [MorsGames/sm64plus](https://github.com/MorsGames/sm64plus) — *Port.*
+- **Super Mario 64 (sm64-decomp)** — [justinwash/sm64-decomp](https://github.com/justinwash/sm64-decomp) — *Inactive or archived.*
+- **Super Mario 64 (sm64-gba)** — [Kodoque1/sm64-gba](https://github.com/Kodoque1/sm64-gba) — *Port.*
+- **Super Mario 64 (SM64-PC-Port-WebGL)** — [NotAn127/SM64-PC-Port-WebGL](https://github.com/NotAn127/SM64-PC-Port-WebGL) — *Port.*
+- **Super Mario 64 (sm64coopdx for Android)** — [ManIsCat2/sm64coopdx](https://github.com/ManIsCat2/sm64coopdx) — *Port.*
+- **Super Mario 64 (sm64coopdx)** — [coop-deluxe/sm64coopdx](https://github.com/coop-deluxe/sm64coopdx)
+- **Super Mario 64 (sm64ex-coop)** — [djoslin0/sm64ex-coop](https://github.com/djoslin0/sm64ex-coop) — *Port. Inactive or archived.*
+- **Super Mario 64 (sm64rt)** — [DarioSamo/sm64rt](https://github.com/DarioSamo/sm64rt) — *Port. Inactive or archived.*
+- **Super Mario 64 (SMUE5)** — [TheEnbyWitch/SMUE5](https://github.com/TheEnbyWitch/SMUE5) — *Port. Inactive or archived.*
+- **Super Mario 64 in Scratch (sm64-scratch)** — [naegoxdev/sm64-scratch](https://github.com/naegoxdev/sm64-scratch) — *Port.*
+- **Super Robot Wars 64** — [dyzz/srw64-recomp](https://github.com/dyzz/srw64-recomp)
+- **Super Smash Bros** — [zestydevy/smash64r](https://github.com/zestydevy/smash64r)
+- **Super Smash Bros.** — [vetritheretri/ssb-decomp-re](https://github.com/vetritheretri/ssb-decomp-re)
+- **Super Smash Bros.** — [rockenrooster/Smash64DS_Port](https://github.com/rockenrooster/Smash64DS_Port) — *Port.*
+- **Super Smash Bros.** — [beigeceleron/ssb64-dc](https://github.com/beigeceleron/ssb64-dc) — *Port.*
+- **Super Smash Bros.** — [sonicdcer/SuperSmashBrosRecomp](https://github.com/sonicdcer/SuperSmashBrosRecomp) — *Static recompilation.*
+- **Super Smash Bros. (BattleShip)** — [JRickey/BattleShip](https://github.com/JRickey/BattleShip)
+- **Super Smash Bros. (BrawlerPad)** — [chrissotraidis/brawlerpad](https://github.com/chrissotraidis/brawlerpad) — *Port.*
+- **Super Smash Bros. (n64hub)** — [n64hub/super-smash-bros-recomp](https://github.com/n64hub/super-smash-bros-recomp) — *Static recompilation.*
+- **Super Smash Bros. (PS3)** — [stingziz0u/smashps3](https://github.com/stingziz0u/smashps3) — *Port.*
+- **Super Smash Bros. (SSB-X)** — [Team-Resurgent/SSB-X](https://github.com/Team-Resurgent/SSB-X) — *Port.*
+- **Superman 64** — [farisawan-2000/superman](https://github.com/farisawan-2000/superman)
+- **Superman 64** — [gcsmith/Superman64Decomp](https://github.com/gcsmith/Superman64Decomp)
+- **Superman 64 (Recomp)** — [gcsmith/Superman64Recomp](https://github.com/gcsmith/Superman64Recomp)
+- **Tetrisphere** — [djultra64/Blocksphere](https://github.com/djultra64/Blocksphere)
+- **Tony Hawk's Pro Skater** — [andrewnakas/thps64](https://github.com/andrewnakas/thps64)
+- **Tony Hawk's Pro Skater (THPS1 64)** — [THPS64Recomp/THPS1-64Recomp](https://github.com/THPS64Recomp/THPS1-64Recomp) — *Static recompilation.*
+- **Top Gear Overdrive (Recompiled)** — [Wakiry/TopGearOverdriveRecomp](https://github.com/Wakiry/TopGearOverdriveRecomp) — *Static recompilation of the European release for PC using RT64.*
+- **Toy Story 2: Buzz Lightyear to the Rescue** — [Capridog/SpaceRanger](https://github.com/Capridog/SpaceRanger) — *Static recompilation.*
+- **Toy Story 2: Buzz Lightyear to the Rescue (SpaceRanger)** — [woodys-workshop/SpaceRanger](https://github.com/woodys-workshop/SpaceRanger) — *Static recompilation.*
+- **Tube** — [rep-stosw/tube64](https://github.com/rep-stosw/tube64)
+- **Turok 2: Seeds of Evil** — [mgrz18/turok2-decomp](https://github.com/mgrz18/turok2-decomp)
+- **Turok 2: Seeds of Evil (n64hub)** — [n64hub/turok-2-recomp](https://github.com/n64hub/turok-2-recomp) — *Static recompilation.*
+- **Turok 3: Shadow of Oblivion** — [Drahsid/turok3](https://github.com/Drahsid/turok3)
+- **Turok 3: Shadow of Oblivion (n64hub)** — [n64hub/turok-3-recomp](https://github.com/n64hub/turok-3-recomp) — *Static recompilation.*
+- **Turok: Dinosaur Hunter (n64hub)** — [n64hub/turok-recomp](https://github.com/n64hub/turok-recomp) — *Static recompilation.*
+- **Turok: Rage Wars** — [wootbeer/PaxDino](https://github.com/wootbeer/PaxDino) — *Static recompilation.*
+- **Turok: Rage Wars** — [thejunkman9000/Turok-Rage-Wars-Decomp](https://github.com/thejunkman9000/Turok-Rage-Wars-Decomp)
+- **Turok: Rage Wars** — [JohnSams165/Turok-Rage-Wars-Decomp](https://github.com/JohnSams165/Turok-Rage-Wars-Decomp)
+- **Turok: Rage Wars (rage-wars-recompiled)** — [ArtfulRascal8/rage-wars-recompiled](https://github.com/ArtfulRascal8/rage-wars-recompiled) — *Static recompilation.*
+- **Virtual Pool 64** — [llonsit/virtualpool64](https://github.com/llonsit/virtualpool64)
+- **Virtual Pro Wrestling 2** — [jessetbh/VPW2Recomp](https://github.com/jessetbh/VPW2Recomp)
+- **Virtual Pro Wrestling 2: Ōdō Keishō** — [aki-club/vpw2](https://github.com/aki-club/vpw2)
+- **Virtual Pro Wrestling 64** — [jessetbh/VPW64Recomp](https://github.com/jessetbh/VPW64Recomp)
+- **Wave Race 64** — [llonsit/wave-race-64](https://github.com/llonsit/wave-race-64)
+- **Wave Race 64** — [chronic8000/WaveRace64Recompiled](https://github.com/chronic8000/WaveRace64Recompiled) — *Static recompilation.*
+- **Wave Race 64 (jnmartin84)** — [jnmartin84/waverace64-decomp](https://github.com/jnmartin84/waverace64-decomp) — *Matching decompilation of US Rev A.*
+- **Wave Race 64 (RaceWave46)** — [DomazinUS/RaceWave46](https://github.com/DomazinUS/RaceWave46)
+- **Wave Race 64 (Recomp)** — [elliotttate/wave-race-64-recomp](https://github.com/elliotttate/wave-race-64-recomp)
+- **Wave Race 64 (wave-race-64-recomp)** — [danielgomesvieira2000/wave-race-64-recomp](https://github.com/danielgomesvieira2000/wave-race-64-recomp)
+- **Wayne Gretzky's 3D Hockey** — [geno55/wg3d-recomp](https://github.com/geno55/wg3d-recomp) — *Static recompilation.*
+- **WCW vs. nWo: World Tour** — [jessetbh/WCWvsNWOWorldTourRecomp](https://github.com/jessetbh/WCWvsNWOWorldTourRecomp)
+- **WCW/nWo Revenge** — [svinsmoke212/revenge](https://github.com/svinsmoke212/revenge)
+- **WCW/nWo Revenge (Recomp)** — [jessetbh/WCWnWoRevengeRecomp](https://github.com/jessetbh/WCWnWoRevengeRecomp)
+- **WCW/nWo Thunder** — [martinbean/thunder](https://github.com/martinbean/thunder)
+- **WinBack: Covert Operations** — [RetroPulse03/WinBackRecomp](https://github.com/RetroPulse03/WinBackRecomp) — *Static recompilation.*
+- **Wonder Project J2: Josette of the Corlo Forest** — [LLONSIT-glitch/wonder](https://github.com/LLONSIT-glitch/wonder)
+- **World Driver Championship** — [alondero/worlddriverchampionship-recomp](https://github.com/alondero/worlddriverchampionship-recomp) — *Static recompilation.*
+- **World Driver Championship (Leo Build)** — [MonalisaOverdrive97/wdc-leo-build](https://github.com/MonalisaOverdrive97/wdc-leo-build) — *Static recompilation.*
+- **The World Is Not Enough (I Could Have Given You the World)** — [riseio/TWIPE_00Sheven](https://github.com/riseio/TWIPE_00Sheven) — *Static recompilation.*
+- **WWF No Mercy** — [jessetbh/WWFNoMercyRecomp](https://github.com/jessetbh/WWFNoMercyRecomp)
+- **WWF No Mercy (Meta Quest 3)** — [VistaLargaGames/WWF-No-Mercy-Quest-3-Standalone-](https://github.com/VistaLargaGames/WWF-No-Mercy-Quest-3-Standalone-) — *Port.*
+- **WWF WrestleMania 2000** — [jessetbh/WWFWrestleMania2000Recomp](https://github.com/jessetbh/WWFWrestleMania2000Recomp)
+- **Yoshi's Story** — [decompals/yoshis-story](https://github.com/decompals/yoshis-story)
+- **Yoshi's Story (DinoTale)** — [wootbeer/dinotale](https://github.com/wootbeer/dinotale) — *Static recompilation.*
+
+---
+
+[← All platforms](../README.md#contents) · [A–Z game index](../INDEX.md)
