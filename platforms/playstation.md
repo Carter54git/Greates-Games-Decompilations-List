@@ -2,7 +2,7 @@
 
 # PlayStation
 
-> 📦 **360 projects**
+> 📦 **362 projects**
 
 - **Ace Combat 3** — [sal063/Ace-Combat-3-static-recompilation](https://github.com/sal063/Ace-Combat-3-static-recompilation)
 - **Ace Combat 3: Electrosphere** — [alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp](https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp)
@@ -152,6 +152,7 @@
 - **Hogs of War / Frontschweine** — [Nero2611/FrontschweineRecomp](https://github.com/Nero2611/FrontschweineRecomp) — *Static recompilation.*
 - **Hugo: The Evil Mirror (Evil Mirror Recompiled)** — [oric212/Evil-Mirror-Recompiled](https://github.com/oric212/Evil-Mirror-Recompiled) — *Early Windows recompilation of the US PlayStation release.*
 - **Hybrid** ✦ — [Joshua-1248/Hybrid-PS1-Decompilation](https://github.com/Joshua-1248/Hybrid-PS1-Decompilation)
+- **I.Q.: Intelligent Qube (forestbelton)** — [forestbelton/iq-decomp](https://github.com/forestbelton/iq-decomp) — *Matching decompilation of the PlayStation release.*
 - **In Cold Blood** — [alexbeavs-ps1-ports/in-cold-blood-recomp](https://github.com/alexbeavs-ps1-ports/in-cold-blood-recomp) — *Static recompilation.*
 - **International Superstar Soccer Deluxe (ISSD Recomp)** — [Mabec-games/ISSDRecomp](https://github.com/Mabec-games/ISSDRecomp) — *Native PC static recompilation of the European PlayStation release.*
 - **Jersey Devil** — [mstan/JerseyDevilRecomp](https://github.com/mstan/JerseyDevilRecomp) — *Static recompilation.*
@@ -273,6 +274,7 @@
 - **Silent Hill (silent-hill-decomp)** — [SlickAmogus/silent-hill-decomp](https://github.com/SlickAmogus/silent-hill-decomp)
 - **Silent Hill (silent-hill-pc-nightly)** — [SlickAmogus/silent-hill-pc-nightly](https://github.com/SlickAmogus/silent-hill-pc-nightly)
 - **Simpsons Wrestling Recompiled** — [TekRantGaming/simpsons-wrestling-recompiled](https://github.com/TekRantGaming/simpsons-wrestling-recompiled)
+- **Skullmonkeys (SkullmonkeysRecomp)** — [unbalanced69/SkullmonkeysRecomp](https://github.com/unbalanced69/SkullmonkeysRecomp) — *Native PC recompilation of the US release.*
 - **Soul Blade** — [fabioap-cpu/SoulBlade_Recomp](https://github.com/fabioap-cpu/SoulBlade_Recomp)
 - **Spider-Man** — [krystalgamer/spidey-decomp](https://github.com/krystalgamer/spidey-decomp)
 - **Spider-Man 2: Enter Electro** — [alexbeavs-ps1-ports/spider-man-2-enter-electro-recomp](https://github.com/alexbeavs-ps1-ports/spider-man-2-enter-electro-recomp) — *Static recompilation.*

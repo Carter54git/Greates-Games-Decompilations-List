@@ -2,7 +2,7 @@
 
 # PC / DOS
 
-> 📦 **634 projects**
+> 📦 **640 projects**
 
 - **1NSANE (1NSANE Recompiled)** — [AntAir267/1nsane-recompiled](https://github.com/AntAir267/1nsane-recompiled) — *Static recompilation of the Windows game for Linux and Windows. Alpha; requires the GOG release.*
 - **3D Maze** — [x86matthew/Playable3DMaze](https://github.com/x86matthew/Playable3DMaze)
@@ -37,6 +37,7 @@
 - **BattleTech: The Crescent Hawk's Inception** — [Elthial/Reko-Btech](https://github.com/Elthial/Reko-Btech) — *Inactive or archived.*
 - **Beasts and Bumpkins** — [JonMagon/BBTools](https://github.com/JonMagon/BBTools)
 - **Bedlam 2: Absolute Bedlam** — [8street/Bedlam2](https://github.com/8street/Bedlam2) — *Inactive or archived.*
+- **Beetle Crazy Cup** — [badyonah/beetle-crazy-cup-decomp](https://github.com/badyonah/beetle-crazy-cup-decomp) — *Matching C and C++ reconstruction of the Windows game.*
 - **Betrayal at Krondor** — [canassa/betrayal-at-krondor](https://github.com/canassa/betrayal-at-krondor)
 - **The Binding of Isaac (IsaacRecomp)** — [whylurking/IsaacRecomp](https://github.com/whylurking/IsaacRecomp) — *Static recompilation.*
 - **The Binding of Isaac: Rebirth (The Browsing of Isaac (tboi.online))** — [chiikabu/the-browsing-of-isaac](https://github.com/chiikabu/the-browsing-of-isaac) — *Static recompilation.*
@@ -52,6 +53,7 @@
 - **Blood (Blood-RE)** — [NBlood/Blood-RE](https://github.com/NBlood/Blood-RE)
 - **BloodBorne for Windows** — [Supermedo/bloodborne_pc](https://github.com/Supermedo/bloodborne_pc)
 - **Bloons TD 5** — [NKHook/BTD5-Decomp](https://github.com/NKHook/BTD5-Decomp)
+- **Blur (buberlo)** — [buberlo/blur-recomp](https://github.com/buberlo/blur-recomp) — *Static recompilation of the Windows release for macOS, iOS, iPadOS and Android.*
 - **BookStory** — [xraymemory/bookstory-en](https://github.com/xraymemory/bookstory-en) — *Inactive or archived.*
 - **Bookworm Adventures & Vol. 2 (Android)** — [eendor/bookworm-adventures-android-recomp](https://github.com/eendor/bookworm-adventures-android-recomp) — *Android ARM64 static recompilation with both volumes in one app.*
 - **Boss Rally** — [jeff-strutb/brally](https://github.com/jeff-strutb/brally)
@@ -242,6 +244,7 @@
 - **Holiday Island (holidaydecomp)** — [maci0/holidaydecomp](https://github.com/maci0/holidaydecomp) — *Object Pascal reconstruction of the Windows 3.1 game with a modern multiplayer port.*
 - **Homeland** — [bttrdrgn/homeland](https://github.com/bttrdrgn/homeland)
 - **Homeworld 2** — [HaydnTrigg/Homeworld2Classic](https://github.com/HaydnTrigg/Homeworld2Classic)
+- **Hot Dog Stand: The Works (TwonCreations)** — [TwonCreations/hotdog-stand-recomp](https://github.com/TwonCreations/hotdog-stand-recomp) — *Static recompilation for macOS, Linux and WebAssembly.*
 - **Hot Wheels Micro Racers** — [Torisutan/HWMR-decomp](https://github.com/Torisutan/HWMR-decomp) — *Work-in-progress decompilation of the Windows executable.*
 - **The House of the Dead (PC 1998, WebAssembly)** — [un4ckn0wl3z/house-of-the-dead-recomp-web](https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web) — *Static recompilation.*
 - **HOVER!** — [Link4Electronics/FlyingDodgem](https://github.com/Link4Electronics/FlyingDodgem)
@@ -258,6 +261,7 @@
 - **Insaniquarium** ✦ — [PopCap-Decompilations/Insaniquarium-Decompilation](https://github.com/PopCap-Decompilations/Insaniquarium-Decompilation)
 - **Insaniquarium Deluxe** — [Vindirect/WinFish](https://github.com/Vindirect/WinFish)
 - **Jazz Jackrabbit 2** — [Mustafa1177/jazzjackrabbit2-decompiled](https://github.com/Mustafa1177/jazzjackrabbit2-decompiled)
+- **Jimmy Neutron: Boy Genius (Shank-Mods)** — [Shank-Mods/jnbg-decomp](https://github.com/Shank-Mods/jnbg-decomp) — *Decompilation of the 2001 PC game.*
 - **Johnny Herbert's Grand Prix Championship 1998** — [danvratil/jhgpc98decomp](https://github.com/danvratil/jhgpc98decomp)
 - **The Journeyman Project Turbo!** — [disinvite/jman-decomp](https://github.com/disinvite/jman-decomp)
 - **Juiced (macOS)** — [olbEsprit/ReJuiced](https://github.com/olbEsprit/ReJuiced) — *Static recompilation.*
@@ -373,6 +377,7 @@
 - **PangYa** — [hsreina/YaPang](https://github.com/hsreina/YaPang)
 - **Peggle Deluxe** — [teampopwork/Thunderball](https://github.com/teampopwork/Thunderball)
 - **PetWings** — [MBaliver/petwings](https://github.com/MBaliver/petwings)
+- **Petz 4 (Catz 4 and Dogz 4)** — [nabfrew/petz-decomp](https://github.com/nabfrew/petz-decomp) — *Matching decompilation of both Windows games.*
 - **Phantasy Star Online Blue Burst (Android)** — [stiben7/PSOBB-Android-Recomp](https://github.com/stiben7/PSOBB-Android-Recomp) — *Static recompilation of the PC version for Android ARM64.*
 - **Pizza Frenzy** ✦ — [PopCap-Decompilations/PizzaFrenzy-Decompilation](https://github.com/PopCap-Decompilations/PizzaFrenzy-Decompilation)
 - **Pizza Tower** — [femloy/OpenTower](https://github.com/femloy/OpenTower)
@@ -504,6 +509,7 @@
 - **Spore** — [NoahBPeterson/spore-decomp](https://github.com/NoahBPeterson/spore-decomp)
 - **Spore (Android)** — [VinTeRuS/spore-re](https://github.com/VinTeRuS/spore-re) — *Static recompilation.*
 - **Star Trek Generations** — [kingzmanh/star-trek-generations-pc-native](https://github.com/kingzmanh/star-trek-generations-pc-native) — *Static recompilation.*
+- **Star Trek: Klingon Academy (ka-decomp)** — [okeBUDDY/ka-decomp](https://github.com/okeBUDDY/ka-decomp) — *Matching decompilation of the 2000 PC release.*
 - **Star Trek: Starfleet Command II (SFC2-decomp)** — [marinohardin/SFC2-decomp](https://github.com/marinohardin/SFC2-decomp) — *Matching decompilation project for Empires at War and Orion Pirates.*
 - **Star Trek: The Next Generation — A Final Unity** — [kingzmanh/star-trek-the-next-generation-a-final-unity-pc-native](https://github.com/kingzmanh/star-trek-the-next-generation-a-final-unity-pc-native) — *Static recompilation.*
 - **Star Wars DroidWorks** — [DaCodeChick/DroidWorks-decomp](https://github.com/DaCodeChick/DroidWorks-decomp)

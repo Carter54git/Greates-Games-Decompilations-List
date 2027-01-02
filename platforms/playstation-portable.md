@@ -2,7 +2,7 @@
 
 # PlayStation Portable
 
-> 📦 **49 projects**
+> 📦 **50 projects**
 
 - **The 3rd Birthday** — [BasedYuki/the-3rd-birthday-recomp](https://github.com/BasedYuki/the-3rd-birthday-recomp) — *Static recompilation.*
 - **ACE COMBAT X** — [sal063/Ace-Combat-X-Recompilation](https://github.com/sal063/Ace-Combat-X-Recompilation)
@@ -48,6 +48,7 @@
 - **Street Fighter Alpha 3 MAX** — [theweathervane/a3mx](https://github.com/theweathervane/a3mx)
 - **Tekken 6 (Azazel6, Android)** — [zxyandreay/azazel6](https://github.com/zxyandreay/azazel6) — *Static recompilation.*
 - **Tekken: Dark Resurrection** — [gasparegas/tkdr-recomp](https://github.com/gasparegas/tkdr-recomp) — *Static recompilation.*
+- **Tenchu Shinobi Taizen (Fuuzetsu)** — [Fuuzetsu/tenchu-taizen-decomp](https://github.com/Fuuzetsu/tenchu-taizen-decomp) — *Matching decompilation of the Japanese PSP release.*
 - **Wipeout Pure** — [erreib/pure-recomp](https://github.com/erreib/pure-recomp) — *Static recompilation.*
 - **Yakumo** — [TeamGDB/Yakumo](https://github.com/TeamGDB/Yakumo) — *Static recompilation.*
 - **Yu-Gi-Oh! 5D's Tag Force 5** — [angelof-exe/ygo-tf-5-decomp](https://github.com/angelof-exe/ygo-tf-5-decomp)

@@ -2,7 +2,7 @@
 
 # Nintendo Switch
 
-> 📦 **164 projects**
+> 📦 **165 projects**
 
 - **13 Sentinels: Aegis Rim (13SentinelsRecomp)** — [WenVil/13SentinelsRecomp](https://github.com/WenVil/13SentinelsRecomp) — *Static recompilation.*
 - **Animal Crossing: New Horizons (ACNHRecomp)** — [Nycolazs/ACNHRecomp](https://github.com/Nycolazs/ACNHRecomp) — *Static recompilation.*
@@ -129,6 +129,7 @@
 - **Super Kirby Clash** — [xtamqispeak/KirbyRecomp](https://github.com/xtamqispeak/KirbyRecomp) — *Static recompilation.*
 - **Super Mario 3D World + Bowser's Fury** — [shibbo/3DWDecomp](https://github.com/shibbo/3DWDecomp)
 - **Super Mario 3D World + Bowser's Fury (RedCarpet-S)** — [fruityloops1/RedCarpet-S](https://github.com/fruityloops1/RedCarpet-S) — *Inactive or archived.*
+- **Super Mario 3D World + Bowser's Fury (Thealzaimer)** — [Thealzaimer/bowsers-fury-recomp](https://github.com/Thealzaimer/bowsers-fury-recomp) — *Static recompilation for Windows.*
 - **Super Mario Bros. 35** — [sm35recomp/sm35recomp](https://github.com/sm35recomp/sm35recomp) — *Static recompilation.*
 - **Super Mario Bros. Wonder** — [BelmanteGu/SuperMarioWonderRecomp](https://github.com/BelmanteGu/SuperMarioWonderRecomp) — *Static recompilation.*
 - **Super Mario Bros. Wonder** — [BluetufieBugado/SuperMarioWonderRecomp](https://github.com/BluetufieBugado/SuperMarioWonderRecomp) — *Static recompilation.*

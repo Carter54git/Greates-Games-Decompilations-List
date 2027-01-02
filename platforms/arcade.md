@@ -2,7 +2,7 @@
 
 # Arcade
 
-> 📦 **92 projects**
+> 📦 **93 projects**
 
 - **Arcade games in JavaScript (arcade-js)** — [qarl/arcade-js](https://github.com/qarl/arcade-js)
 - **Asteroids (asteroids-disassembly)** — [nmikstas/asteroids-disassembly](https://github.com/nmikstas/asteroids-disassembly) — *Disassembly. Inactive or archived.*
@@ -29,6 +29,7 @@
 - **Green Beret (cadaver greenberet-disassembly)** — [cadaver/greenberet-disassembly](https://github.com/cadaver/greenberet-disassembly) — *Disassembly.*
 - **Green Beret (Paul Hughes ZXSpectrumGreenBeret)** — [Paulie68000/ZXSpectrumGreenBeret](https://github.com/Paulie68000/ZXSpectrumGreenBeret)
 - **Gunlock / RayForce** — [omegakatana92/Gunlock-Rayforce-Recomp-](https://github.com/omegakatana92/Gunlock-Rayforce-Recomp-) — *Static recompilation.*
+- **Hokuto no Ken (Fist of the North Star, gallaux)** — [gallaux/hokuto-no-ken-recomp](https://github.com/gallaux/hokuto-no-ken-recomp) — *Native C++ recompilation of the 2005 Atomiswave game.*
 - **Hook (Hook Recompiled)** — [SageChaozu/hook-arcade-recomp](https://github.com/SageChaozu/hook-arcade-recomp) — *Static recompilation of the Irem arcade game for Windows.*
 - **The House of the Dead 2** — [PocketLucho/House-of-the-Dead-2---recomp](https://github.com/PocketLucho/House-of-the-Dead-2---recomp) — *Static recompilation.*
 - **Hydro Thunder / H2Overdrive (Riptide)** — [solarfren69420/Riptide](https://github.com/solarfren69420/Riptide)

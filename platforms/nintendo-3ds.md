@@ -2,7 +2,7 @@
 
 # Nintendo 3DS
 
-> 📦 **42 projects**
+> 📦 **43 projects**
 
 - **3DS games for Linux handhelds (pocket-native)** — [whovian64/pocket-native](https://github.com/whovian64/pocket-native) — *Static recompilation.*
 - **Animal Crossing: New Leaf** — [AlgebraManiacABC/acnlwa-decomp](https://github.com/AlgebraManiacABC/acnlwa-decomp)
@@ -10,6 +10,7 @@
 - **Dragon Ball Z: Extreme Butōden (ExtremeFighters)** — [kensaiken/ExtremeFighters](https://github.com/kensaiken/ExtremeFighters) — *Static recompilation.*
 - **Dragon Quest Monsters: Joker 3** — [YggdrasziI/dqmj3-decomp](https://github.com/YggdrasziI/dqmj3-decomp)
 - **Fire Emblem Fates (Haiku)** — [tyle-beep/Haiku](https://github.com/tyle-beep/Haiku) — *Static recompilation.*
+- **Fire Emblem Fates (Raikaru)** — [Raikaru/fire-emblem-fates-decomp](https://github.com/Raikaru/fire-emblem-fates-decomp) — *Matching C decompilation.*
 - **Fire Emblem Fates: Special Edition** — [Suuumiii/FE-Fates-SE-recomp](https://github.com/Suuumiii/FE-Fates-SE-recomp) — *Static recompilation.*
 - **Fire Emblem: Awakening** — [Zelkin1/fe-awakening-recomp](https://github.com/Zelkin1/fe-awakening-recomp) — *Static recompilation.*
 - **Ikachan** — [hax0kartik/ikachan](https://github.com/hax0kartik/ikachan)

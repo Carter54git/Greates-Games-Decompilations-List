@@ -2,7 +2,7 @@
 
 # PlayStation 2
 
-> 📦 **313 projects**
+> 📦 **318 projects**
 
 - **.hack//IMOQ** ✦ — [dothacktranslate/dothack-decompilation](https://github.com/dothacktranslate/dothack-decompilation)
 - **.hack//Infection (Recompilation)** — [dothacktranslate/dothack-recompilation](https://github.com/dothacktranslate/dothack-recompilation) — *Static recompilation.*
@@ -73,6 +73,7 @@
 - **Dragon Ball Z: Budokai Tenkaichi 3 (Tenkaichi3Decomp)** — [z3xox/Tenkaichi3Decomp](https://github.com/z3xox/Tenkaichi3Decomp)
 - **Dragon Ball Z: Budokai Tenkaichi 4 (dbz-bt4-recomp)** — [recomp-code/dbz-bt4-recomp](https://github.com/recomp-code/dbz-bt4-recomp) — *Static recompilation.*
 - **Dragon Ball Z: Budokai Tenkaichi 4 (Tag Team Decomp)** — [NauTaro/DBZ-BT4-Tag-Team-Decomp](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp)
+- **Dragon Quest V (Bianca)** — [K1ngst0m/Bianca](https://github.com/K1ngst0m/Bianca) — *Native PC port of the PlayStation 2 remake.*
 - **Drakan: The Ancients' Gates** — [cScarletter/Drakan-The-Ancient-Gates-Decompilation-](https://github.com/cScarletter/Drakan-The-Ancient-Gates-Decompilation-)
 - **Drakan: The Ancients' Gates (Drakan2PC)** — [ChristopherVR/Drakan2PC](https://github.com/ChristopherVR/Drakan2PC) — *Static recompilation.*
 - **Dynasty Warriors 5: Empires (dwempires-recomp)** — [awest813/dwempires-recomp](https://github.com/awest813/dwempires-recomp) — *Static recompilation toolkit and runtime for the US release.*
@@ -93,6 +94,7 @@
 - **Formula One 06** — [KevinL50-sysadmin/F1-06-PC](https://github.com/KevinL50-sysadmin/F1-06-PC) — *Static recompilation.*
 - **FreQuency** ✦ — [Tatsh/resonance](https://github.com/Tatsh/resonance)
 - **Galaxy Angel II trilogy** — [ObeseCatLord/galaxy-angel-2-pc](https://github.com/ObeseCatLord/galaxy-angel-2-pc) — *Static recompilation.*
+- **Genji: Dawn of the Samurai (Ems87)** — [Ems87/GenjiDawnOfTheSamuraiPS2-Recompiled](https://github.com/Ems87/GenjiDawnOfTheSamuraiPS2-Recompiled) — *Native PC port of the PS2 game.*
 - **George of the Jungle and the Search for the Secret** — [2gifts/george-decomp](https://github.com/2gifts/george-decomp)
 - **Ghost Rider (ZarathosRecomp)** — [johnatan28/ZarathosRecomp](https://github.com/johnatan28/ZarathosRecomp) — *Experimental static recompilation.*
 - **God Hand** — [LucasPicoli/god-hand-decomp](https://github.com/LucasPicoli/god-hand-decomp)
@@ -210,6 +212,7 @@
 - **Resident Evil Outbreak** — [RaccoonRecomp/ResidentEvilOutbreakRecompiled](https://github.com/RaccoonRecomp/ResidentEvilOutbreakRecompiled) — *Static recompilation.*
 - **Resident Evil Outbreak (Ninjacornix)** — [Ninjacornix/reo](https://github.com/Ninjacornix/reo) — *Static recompilation.*
 - **Resident Evil Outbreak File #2 (REOF2)** — [caprado/REOF2](https://github.com/caprado/REOF2)
+- **Resident Evil Outbreak Files 1 & 2 (OutbreakFiles Recomp)** — [Deneros/OutbreakFiles-recomp](https://github.com/Deneros/OutbreakFiles-recomp) — *Native PC ports using PS2Recomp.*
 - **Resident Evil: Dead Aim** — [cakehonolulu/Bullseye](https://github.com/cakehonolulu/Bullseye)
 - **Rez (rez-decomp)** — [new-coke/rez-decomp](https://github.com/new-coke/rez-decomp) — *Matching decompilation project targeting the PS2 version.*
 - **Ridge Racer V** — [danisandoval/fukami](https://github.com/danisandoval/fukami)
@@ -309,6 +312,8 @@
 - **Xenosaga Episode I: Der Wille zur Macht** — [OpokXeno/xsg-i-decomp](https://github.com/OpokXeno/xsg-i-decomp)
 - **Xenosaga Episode I: Der Wille zur Macht** — [ValakTurtle/Xenosaga-I-Decomp](https://github.com/ValakTurtle/Xenosaga-I-Decomp)
 - **Xenosaga Episode II** — [OpokXeno/xsg-ii-decomp](https://github.com/OpokXeno/xsg-ii-decomp)
+- **Xenosaga Episode II (xenosagaport)** — [xenosagaport/xenosaga-ep2-port](https://github.com/xenosagaport/xenosaga-ep2-port) — *Native PC port based on the OpokXeno decompilation.*
+- **Xenosaga Episode III (xenosagaport)** — [xenosagaport/xenosaga-ep3-port](https://github.com/xenosagaport/xenosaga-ep3-port) — *Native PC port based on the OpokXeno decompilation.*
 - **Xenosaga Trilogy (Linux port)** — [xenosagaport/xenosaga-trilogy-port](https://github.com/xenosagaport/xenosaga-trilogy-port) — *Native Linux port based on the OpokXeno decompilations.*
 - **Yakuza** — [hamzaxx370/ogre-decomp](https://github.com/hamzaxx370/ogre-decomp)
 - **Ys VI** — [GrantBenR/YsViDecomp](https://github.com/GrantBenR/YsViDecomp)

@@ -2,7 +2,7 @@
 
 # Xbox 360
 
-> 📦 **481 projects**
+> 📦 **482 projects**
 
 - **'Splosion Man** — [thefixinhixon/SplosionManRecomp](https://github.com/thefixinhixon/SplosionManRecomp) — *Static recompilation.*
 - **11eyes CrossOver** — [ThePlayer14/project-eleven-recomp](https://github.com/ThePlayer14/project-eleven-recomp) — *Static recompilation.*
@@ -42,6 +42,7 @@
 - **The Bigs 2** — [mdomangue26/thebigs2](https://github.com/mdomangue26/thebigs2) — *Static recompilation.*
 - **The Bigs 2** — [mdomangue26/The-Bigs-2-Recompiled](https://github.com/mdomangue26/The-Bigs-2-Recompiled) — *Static recompilation.*
 - **BioShock (bioshock1-native-recomp)** — [EddyGameDev/bioshock1-native-recomp](https://github.com/EddyGameDev/bioshock1-native-recomp) — *Static recompilation of the Xbox 360 release for Windows and Android. Experimental.*
+- **Black Knight Sword (neuralcheckpoint)** — [neuralcheckpoint/black-knight-sword-recomp](https://github.com/neuralcheckpoint/black-knight-sword-recomp) — *Static recompilation of the Xbox Live Arcade release for PC.*
 - **Blitz: The League (Blitz-TheLeague-Recomp)** — [nacholuver1/Blitz-TheLeague-Recomp](https://github.com/nacholuver1/Blitz-TheLeague-Recomp) — *Static recompilation.*
 - **Blitz: The League II (Blitz-TheLeague-II-Recomp)** — [nacholuver1/Blitz-TheLeague-II-Recomp](https://github.com/nacholuver1/Blitz-TheLeague-II-Recomp) — *Static recompilation.*
 - **Blue Dragon** — [zolaware/reblue](https://github.com/zolaware/reblue)
